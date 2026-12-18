@@ -1,12 +1,544 @@
 {
-  "updated_at": "2026-12-18T08:52:15.756852+00:00",
+  "updated_at": "2026-12-18T15:46:32.562316+00:00",
   "items": [
+    {
+      "title": "ファミマ、コピー機連動のスマホサービスに不正アクセス 最大36万件、印刷情報漏えいか - サンスポ",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xX0dua09kSExzbjdQRkZSRXNpSVFiSmlNdzR0OFJOWUhxaGxPSHVaRm4xWjVHdWh0V3BvTEJkVjMwQXJUaE91dWpkSWNZN2F6MlN1UUQzRDY0OExNNTdxdHFjdTJiQzNzZmJTNVZSNm9mZ0ZLcXc?oc=5",
+      "date": "Fri, 18 Dec 2026 15:34:23 GMT",
+      "source": "サンスポ",
+      "description": "ファミマ、コピー機連動のスマホサービスに不正アクセス 最大36万件、印刷情報漏えいか サンスポ"
+    },
+    {
+      "title": "菓子メーカー「カバヤ食品」に不正アクセス 製品出荷など停止 - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44S2FmNV9INmo1RTFwT3otNkRoM2JZZU52c0lnMDZpNHM0RkQ2MjZtemZsQlUzM3ZuQWtkR2tFOUhZclo2WnFqZnp6Z2lsWFVkTHUzSFpHdHc5RmVtbFdr?oc=5",
+      "date": "Fri, 18 Dec 2026 15:05:04 GMT",
+      "source": "NHKニュース",
+      "description": "菓子メーカー「カバヤ食品」に不正アクセス 製品出荷など停止 NHKニュース"
+    },
+    {
+      "title": "ファミマ印刷情報漏えいか - 下野新聞社",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1seWk1ZjVEZ3pYVzFwRE5fVzczNVFfeWVqNFoyYm1lTGowbzBiZXBHUV80TGtyVVRFY3lQUE5weVJhM3V2d0NvSjlVcEo3VjByWE53WFRLMVk3M19pZHc?oc=5",
+      "date": "Fri, 18 Dec 2026 14:54:14 GMT",
+      "source": "下野新聞社",
+      "description": "ファミマ印刷情報漏えいか 下野新聞社"
+    },
+    {
+      "title": "ファミマ印刷情報漏えいか 最大36万件、不正アクセス - 北海道新聞デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKOVFObThSdVp6NTdEVkY2STV6OXZXQmFlem5QcVUwSm04VFlVa1pqUGIxNk5RVXN5cklycmlMLTNJLUtobVd4WVFMZjdldXlBUTVPeUM2UGV4QQ?oc=5",
+      "date": "Fri, 18 Dec 2026 14:49:17 GMT",
+      "source": "北海道新聞デジタル",
+      "description": "ファミマ印刷情報漏えいか 最大36万件、不正アクセス 北海道新聞デジタル"
+    },
+    {
+      "title": "ファミマ印刷情報漏えいか 最大36万件、不正アクセス（共同通信） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hZDRhaFdkbEtFM2J2eGFFS0VoZ1lxVEd4T0VydkRWOUM4dGdVU0VJM3RVUnEyR1hGN1pFMThxRnFPMlFfeWZMSXlzZWJaQnA5TUtfazdqYm42d0s1U1hLN3g5a3ZYTGltdG80YUtyMDI4NWpHNEFPSDctLVlxeWM?oc=5",
+      "date": "Fri, 18 Dec 2026 14:43:18 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "ファミマ印刷情報漏えいか 最大36万件、不正アクセス（共同通信） Yahoo!ニュース"
+    },
+    {
+      "title": "ファミマ印刷情報漏えいか 最大３６万件、不正アクセス | | 全国のニュース - 佐賀新聞",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ckxiRmFLWUhLck1SaG9xb1JNMWNmSW5GQlB0Zm5FRFBQSFlhbmpDLW9iaDNIN1h2VC1takctZzdJbmdnczhDR280cUV5NWhNVzhCNTh3?oc=5",
+      "date": "Fri, 18 Dec 2026 14:43:00 GMT",
+      "source": "佐賀新聞",
+      "description": "ファミマ印刷情報漏えいか 最大３６万件、不正アクセス | | 全国のニュース 佐賀新聞"
+    },
+    {
+      "title": "カバヤ食品に不正アクセス、「タフグミ」など全商品を出荷停止 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wTkdwb3VqMUpaZWZlRjBnSXJqOGN0OXZ6bnNtVXItdWRSNlZocThrYWkxdmMwR3FuaUN0ZWNJeXZJaHR3cHVBdUdkT0ROdnJaZTZEOHBudjhKYlhsVjJZVFBia0JnUHdBSlc0aA?oc=5",
+      "date": "Fri, 18 Dec 2026 14:16:57 GMT",
+      "source": "日本経済新聞",
+      "description": "カバヤ食品に不正アクセス、「タフグミ」など全商品を出荷停止 日本経済新聞"
+    },
+    {
+      "title": "カバヤ食品 全商品の出荷停止 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91YmlETTBrR2dOaTQ2QjRPTDBrMFJXYVp6VHJ6alBFQk1vaDgtV3QyZE45RkJaVkhqbmh4elRaZkFSSmRDSkN3VXo4NS1YdzRV?oc=5",
+      "date": "Fri, 18 Dec 2026 14:13:27 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "カバヤ食品 全商品の出荷停止 Yahoo!ニュース"
+    },
+    {
+      "title": "【速報】ファミマ不正アクセスで情報36万件流出か - 47NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5neWFZZ3I5UlFQbW5nUmEtOEtkUHZabW53eVp6U2RBQldIWWlCVXdYODg1SDFaa2JPNUk1YVR2ZXIxRmdHY3BsOUtHTQ?oc=5",
+      "date": "Fri, 18 Dec 2026 14:09:17 GMT",
+      "source": "47NEWS",
+      "description": "【速報】ファミマ不正アクセスで情報36万件流出か 47NEWS"
+    },
+    {
+      "title": "ファミマ不正アクセスで情報３６万件流出か - 沖縄タイムス社",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zZEZCQjFhVFo3UEFrdnpudUtNUXNwQVAwLUZzdlZPUk5tT21kZlN4angxQjlFYnpJd1dqd0t3ZXprQXNHY1ZXV3dHU0VDVkg4cHpyR1pkSUdyR2ZCZGc?oc=5",
+      "date": "Fri, 18 Dec 2026 14:09:17 GMT",
+      "source": "沖縄タイムス社",
+      "description": "ファミマ不正アクセスで情報３６万件流出か 沖縄タイムス社"
+    },
+    {
+      "title": "ファミマ不正アクセスで情報３６万件流出か - 京都新聞デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jWUpDQ2NPRHNFeWY4Uk5jc1R6amQ5aW1FVlp3eG56TWNSalk2YW13Y1VZX2tXWnRweXlSOElyN0N1WlFqZmVRTFhVd2NyUmJVX2FsSGV5WkY?oc=5",
+      "date": "Fri, 18 Dec 2026 14:09:17 GMT",
+      "source": "京都新聞デジタル",
+      "description": "ファミマ不正アクセスで情報３６万件流出か 京都新聞デジタル"
+    },
+    {
+      "title": "カバヤ食品に不正アクセス - 下野新聞社",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fbzJpNVI2ODJ4UEdmRFF0bWQ4NFp5ckFPZU5nN1pRMlRVU1czMm1QdHlyeEN6NVRMMUp2ZkYwMVlTVXB2Y3BMSHhSWGU2djJnbUhxZUVsUGJNQmFYMmc?oc=5",
+      "date": "Fri, 18 Dec 2026 14:05:33 GMT",
+      "source": "下野新聞社",
+      "description": "カバヤ食品に不正アクセス 下野新聞社"
+    },
+    {
+      "title": "JR東日本 えきねっとでID使ったログイン停止 不正アクセスで - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16NU9TaThMLVRSWFBCVmJQMzNaNzRoUUFKM3NRUWluM3N1LXFEYzhUZUxHREcwalljZUMyeHJpZl9PWUp3N0RrYXllX3Z4d2drQWVfcmFKZ1gyWDZUc3dF?oc=5",
+      "date": "Fri, 18 Dec 2026 14:02:05 GMT",
+      "source": "NHKニュース",
+      "description": "JR東日本 えきねっとでID使ったログイン停止 不正アクセスで NHKニュース"
+    },
+    {
+      "title": "カバヤ食品に不正アクセス 全商品の出荷停止（共同通信） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tYjRqTjF5WDd0MmUyTXAycWlXaDFhenk5NTdZQW5CUjh2R1NmNXI4dGlHbFNTN05KZ3FHV1ZqM0dTNkZ6T0dxSGZqWG82ZHRLNzlqRW5RNGRXVVdCYzFGYzJNbC1jY3M4QlYyendYUmFWcXNLeHJEaHJ5OFRiQXM?oc=5",
+      "date": "Fri, 18 Dec 2026 13:59:31 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "カバヤ食品に不正アクセス 全商品の出荷停止（共同通信） Yahoo!ニュース"
+    },
+    {
+      "title": "カバヤ食品に不正アクセス 全商品の出荷停止 - 47NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wQlZxMkt3YV9MM0F1a1dXWlFKV0pWejdzZWxNLUNySU9SLXAwNFRUN2NSbWpWLW4ydHBOa1FmT1NMYmZsOXg0djVHcw?oc=5",
+      "date": "Fri, 18 Dec 2026 13:59:31 GMT",
+      "source": "47NEWS",
+      "description": "カバヤ食品に不正アクセス 全商品の出荷停止 47NEWS"
+    },
+    {
+      "title": "カバヤ食品に不正アクセス 全商品の出荷停止 | | 全国のニュース - 佐賀新聞",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qV0ptbXp4dE84dmhkODRZc19hSnZOTGlfRm1sbTUzV3hPNDhLa0NIU0xLMXM4Q1NYNVczTV9TdlRKeWIyempRWVEtOTQ3MUkteUwtSURR?oc=5",
+      "date": "Fri, 18 Dec 2026 13:59:00 GMT",
+      "source": "佐賀新聞",
+      "description": "カバヤ食品に不正アクセス 全商品の出荷停止 | | 全国のニュース 佐賀新聞"
+    },
+    {
+      "title": "「コナミスタイル」、登録者や配送先が流出した可能性",
+      "link": "https://www.security-next.com/194414",
+      "date": "Fri, 18 Dec 2026 13:58:35 +0000",
+      "source": "Security NEXT",
+      "description": "コナミデジタルエンタテインメントが運営する通販サイト「コナミスタイル」が不正アクセスを受け、顧客の個人情報が流出した可能性があることがわかった。"
+    },
+    {
+      "title": "AMP銀行、第三者への不正アクセスで約4,950人分の住宅ローン情報が流出 - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OZGZjRkhONjUwS0NrcFp1UjF2dXk2ekZzVERYNUFYaHdCa2dtZ3dBRGZTNS1NbUhxa0RfNlE0S1pWckJ0YmhoaU9TQmRUQ3RfNkJkajZXQWZFVHVmX2NkeEE1aEk4dDUyeUF3ekhOUU1nd1Qy?oc=5",
+      "date": "Fri, 18 Dec 2026 13:55:00 GMT",
+      "source": "BigGo ファイナンス",
+      "description": "AMP銀行、第三者への不正アクセスで約4,950人分の住宅ローン情報が流出 BigGo ファイナンス"
+    },
+    {
+      "title": "「ＫＤＤＩサミット」参加者の情報、最大１万２８８７件流出の恐れ…委託先に不正アクセス - 読売新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BNjhMUVJDYW9uSmtTOTdYY3FNbG9oSGtJaVQ4OGVDRWFDRzZYdm13b0l5d2t6eWt4RjA0OElXWldUd3U1d1VuZm5saXhITnJtT2VfZUlqRnE4TXlGMUFweDRZQk4?oc=5",
+      "date": "Fri, 18 Dec 2026 13:44:00 GMT",
+      "source": "読売新聞",
+      "description": "「ＫＤＤＩサミット」参加者の情報、最大１万２８８７件流出の恐れ…委託先に不正アクセス 読売新聞"
+    },
+    {
+      "title": "VMware製品にKubernetes由来のクリティカル脆弱性 - 回避策を案内",
+      "link": "https://www.security-next.com/194446",
+      "date": "Fri, 18 Dec 2026 13:36:01 +0000",
+      "source": "Security NEXT",
+      "description": "Broadcomは、コンテナ管理基盤「Kubernetes」の脆弱性がVMwareの複数製品に影響を及ぼすことを明らかにした。修正パッチの提供に先立ち、回避策を案内している。"
+    },
+    {
+      "title": "【速報】カバヤ食品、不正アクセスで出荷停止 - 47NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvSkQwN2RMSF9qbWFBWUtHU3ZCOC1UX2RXRHFnQlFxLUk5MkhaSnM4OVZZWGM4dTJyZW5JTXBlaDhIWWFkN09zQTJmaw?oc=5",
+      "date": "Fri, 18 Dec 2026 13:29:58 GMT",
+      "source": "47NEWS",
+      "description": "【速報】カバヤ食品、不正アクセスで出荷停止 47NEWS"
+    },
+    {
+      "title": "カバヤ食品、不正アクセスで出荷停止（共同通信） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QMlkwX2JGQlNIclF5WXNIMFVMbHpJQ1lZZlhjekUzaExPaDlIdk5zWFhIVVV4MzJTbF90SVNBVTZ6NVk3QUVxUXJtYVFsaVc2WDZoRzBaU0FTYmNZdnM4bDdBc0tPb01uWGI5TzVuTFB1eWZhcGxoamd2elotYkU?oc=5",
+      "date": "Fri, 18 Dec 2026 13:29:58 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "カバヤ食品、不正アクセスで出荷停止（共同通信） Yahoo!ニュース"
+    },
+    {
+      "title": "カバヤ食品、不正アクセスで出荷停止 - 沖縄タイムス社",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WSkJKdGxzMkE2Nlp6Z2h0aGdTY3Fac1FRNUlDMW41QzJVc05jSjROMGVHYmJKNlpOa2xVTjViS19neGRVeTlIWU5lMHlDR2wtcnlFaHhmS1VNaTFGcnc?oc=5",
+      "date": "Fri, 18 Dec 2026 13:29:58 GMT",
+      "source": "沖縄タイムス社",
+      "description": "カバヤ食品、不正アクセスで出荷停止 沖縄タイムス社"
+    },
+    {
+      "title": "カバヤ食品、不正アクセスで出荷停止 - 京都新聞デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tdzJhdEcxMm8zYmtOdldTV0QyRU5ORDQ0bW5UelEwcFRWV1I1RTB1dURvaTNUc2dYWlI2ZzZjaUtsLW5tQWFtTmFXZndHSE0wNDhXYk92cko?oc=5",
+      "date": "Fri, 18 Dec 2026 13:29:58 GMT",
+      "source": "京都新聞デジタル",
+      "description": "カバヤ食品、不正アクセスで出荷停止 京都新聞デジタル"
+    },
+    {
+      "title": "ファミマ、コピー機サービスで36万件の情報漏洩か 印刷情報が流出 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jYzhvWktYQVdVdjJ2c1VRaTJqSUJjenhjcEFjRjRieE15TjUwcE16d3VHMmF0bWk2dW5aOFdiUUJaeTdkYmlZTWtqb2RlbFJnTGE5eW9iYmVoVnhfMGlDMHhBZ2lSd3daeDM2SQ?oc=5",
+      "date": "Fri, 18 Dec 2026 13:06:30 GMT",
+      "source": "日本経済新聞",
+      "description": "ファミマ、コピー機サービスで36万件の情報漏洩か 印刷情報が流出 日本経済新聞"
+    },
+    {
+      "title": "福利厚生サービスに不正アクセス、金券コード2161人分が流出・不正利用の疑い - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KSTlWQXQyOGhvSFFZTV9PdkdzVHVrVlFIV3VmeEFwT25FVmVfNHktRnRWQWd0dTNaMEFlX3hhelUwdE5GbE5MZDBTTHRMdGJESXJxUXVNMnFESFNTS2hEeTRiNkhTMlN5LWM0OTZLZmZxWWVR?oc=5",
+      "date": "Fri, 18 Dec 2026 12:55:00 GMT",
+      "source": "BigGo ファイナンス",
+      "description": "福利厚生サービスに不正アクセス、金券コード2161人分が流出・不正利用の疑い BigGo ファイナンス"
+    },
+    {
+      "title": "「ベネフィット・ステーション」に不正アクセス 金券コード漏えいで不正利用も - テレ朝NEWS",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MNjliN2UwRnpjV2ZtRGNpNWM1ZjcwX3BPQ2Z3YVdqNTdDSEh6aXd5WVdBN0MtLUhXcDlRZ1lJcWVsRUFFU1VHZ19ZaDRQR1BqSmo0Q1REN0FsNkpqMWx1T3VrYUtjYjNnejQtcjJhRlctUQ?oc=5",
+      "date": "Fri, 18 Dec 2026 12:36:34 GMT",
+      "source": "テレ朝NEWS",
+      "description": "「ベネフィット・ステーション」に不正アクセス 金券コード漏えいで不正利用も テレ朝NEWS"
+    },
+    {
+      "title": "SBIネオバンキングシステムへの不正アクセスで個人情報漏えい、一部の銀行でアプリ停止 - AppBank",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxbTZXUVFPb3hBdGV3QnpNZGh6VWFWVW5PMTllbHhzeXdEX1VBY2JLTmxMQXQ3SGpuT2t3UjZ5VEpicW1FOFBzb1VIZnNyVmp3cGZxaWlPaGFoX1RTRmlFU2tPODBMMWtjN3c?oc=5",
+      "date": "Fri, 18 Dec 2026 12:35:00 GMT",
+      "source": "AppBank",
+      "description": "SBIネオバンキングシステムへの不正アクセスで個人情報漏えい、一部の銀行でアプリ停止 AppBank"
+    },
+    {
+      "title": "ドコモ、情報流出の見舞金は1000円 - すまほん!!",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmZmVyaEd2TVFJM1BSMUFBTDFYNkdOTjl2TXZBZ0FYMlIwNWY3dHQyMlpYMWNkWjVXSmt6V2IxV2wyS2p2OUJYaFcyWmE2WE92alBla0U0LUYyVjEtcVpFdkZva1pTY2FReGVqcGFORTRaUi1P0gF6QVVfeXFMTlpvX0psQmhralBLOXhqNHM3eEFHTUdmcjZFajkwQnBUNkVUN0gtYU51TUhtVnc5ekZZZUdXaE9mblpFTXNBZnVKNUpleGZOTXUtc0YzVWd3Yk96YWRhQjFFSmRwT0xvWjc3SDdpbFhTX1p1aUk1a1FjdHc?oc=5",
+      "date": "Fri, 18 Dec 2026 12:34:27 GMT",
+      "source": "すまほん!!",
+      "description": "ドコモ、情報流出の見舞金は1000円 すまほん!!"
+    },
+    {
+      "title": "電子ギフト券1億円分も被害か 医療サイト子会社に不正アクセス - テレ朝NEWS",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvYS1lbkQzeHpmS0JFWFFQZTJqZWNmSHI2cERnNGNWN3FPVXFPTE94d0hMWDhXMUNpVWQzQVFBSmFzclp4RzNMY2ptMFRjcmpqZTRZRVNoajRuQ21ock5teTlwOHV3clk3M1hDR2RCaUZfQQ?oc=5",
+      "date": "Fri, 18 Dec 2026 12:05:46 GMT",
+      "source": "テレ朝NEWS",
+      "description": "電子ギフト券1億円分も被害か 医療サイト子会社に不正アクセス テレ朝NEWS"
+    },
+    {
+      "title": "大阪府委託イベントで個人情報流出のおそれ 15人の氏名や住所など - 朝日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVLTAtVlhNLXp2WlYyeTNFSnFGOGdTY0RCY05KYzNrZmd1QUlGOFdBaDJlbFBTY0NpY3NoLVhZeVRMZjUzNzVmR25NZVpWUldyVFZQdDFTX1RWVmFyX1NCS2hyelJ5b00?oc=5",
+      "date": "Fri, 18 Dec 2026 12:00:00 GMT",
+      "source": "朝日新聞",
+      "description": "大阪府委託イベントで個人情報流出のおそれ 15人の氏名や住所など 朝日新聞"
+    },
+    {
+      "title": "長岡市議会のネット中継システム、不正アクセス受け停止 12月定例会最終日の生中継取りやめ - 新潟日報",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96bTY5ZXBoU2xFQjcyTkhxWGZZTGhrVTJyeVhoSVkxUVRfT2o4VFlsb3JYd2lVOEZJVTRwSXdQbWRZZjhCcVVzNGhWblJERG9sUERSN3BvaWo5OTd5T2c?oc=5",
+      "date": "Fri, 18 Dec 2026 11:45:00 GMT",
+      "source": "新潟日報",
+      "description": "長岡市議会のネット中継システム、不正アクセス受け停止 12月定例会最終日の生中継取りやめ 新潟日報"
+    },
+    {
+      "title": "岡山県の介護研修申込者個人情報漏えいか 東京の委託財団法人システムに不正アクセス（山陽新聞デジタル） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MdzhyQl95Nl82aExkaTA2NUNGLTZqcVEwV2ZVYndzX0dBQ3h4Qk9XdmFmSU5kbXdTSXRJXzRIckRTYzhHS2F1bXRfMWtDNFJXLUJIMlFyLUZqa1lNX1V5ZzU5TkZ6cHNtenNUdUVPOUdxRFlMOU9GbnRLNU9jaHc?oc=5",
+      "date": "Fri, 18 Dec 2026 11:31:56 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "岡山県の介護研修申込者個人情報漏えいか 東京の委託財団法人システムに不正アクセス（山陽新聞デジタル） Yahoo!ニュース"
+    },
+    {
+      "title": "県委託の介護未経験者向け入門研修の予約システムに不正アクセス 個人情報漏えいの可能性（山形）（テレビユー山形） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fWHVJZmd6eXVwV09tUTNwSGt1Xzg2aVdVZlhrYkh0MHBURXJHc1ItbGYwSGpuTVMxQTB1Z2FsUkx0NG9qWG90cWNUNjhoM0FhZDVJLXpXVy1FdXJod3Z3emRPaUlJUXVRdzA3OFpHLXZOV19wZTJjUUsxUmR0UXM?oc=5",
+      "date": "Fri, 18 Dec 2026 11:22:15 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "県委託の介護未経験者向け入門研修の予約システムに不正アクセス 個人情報漏えいの可能性（山形）（テレビユー山形） Yahoo!ニュース"
+    },
+    {
+      "title": "県委託の介護未経験者向け入門研修の予約システムに不正アクセス 個人情報漏えいの可能性（山形）（テレビユー山形） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY0dqX3JaYjRVZ21pbG5tWGR5TWFCZG5jVFF1ZThmUkVYdTBKY0lfQmNzdldENE9vQmtGcHIwWTU2UG4tQ3NnU3RuYnp2b2I0aHJnRFJRUlVGUDluQ1pvTWVZQzhrWi1IRURRZWk2bmNQMkROWm1jeE92T1YzdWcwOUZNUEFVNmFFS3ltMjZR?oc=5",
+      "date": "Fri, 18 Dec 2026 11:22:15 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "県委託の介護未経験者向け入門研修の予約システムに不正アクセス 個人情報漏えいの可能性（山形）（テレビユー山形） Yahoo!ニュース"
+    },
+    {
+      "title": "【速報】マイナ普及事業事務局で個人情報漏えい - 47NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92VVRiNTZXTWJRbkxROG9OLTU2TXhtSWJITWJIVTV5ZTIwOF9HVll6Vm9feVFYQlVWRTUtemx1LTJoT2Npcll4Tklodw?oc=5",
+      "date": "Fri, 18 Dec 2026 11:21:56 GMT",
+      "source": "47NEWS",
+      "description": "【速報】マイナ普及事業事務局で個人情報漏えい 47NEWS"
+    },
+    {
+      "title": "マイナ普及事業事務局で個人情報漏えい - 京都新聞デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xcE5qSFd1NzEtaTRhOVN0OHNVM3J6c3RuZDk1VU02VE9QOFdYb01zNTc2elNyWU13SHdQTVpoYjNCd1daX1ZyeFZkUExZLTJFSlBTbFFzY1M?oc=5",
+      "date": "Fri, 18 Dec 2026 11:21:56 GMT",
+      "source": "京都新聞デジタル",
+      "description": "マイナ普及事業事務局で個人情報漏えい 京都新聞デジタル"
+    },
+    {
+      "title": "マイナ普及事業事務局で個人情報漏えい（共同通信） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zNGZIWkxCdHNQZGc5SllsM2picU1yNVQzVEVqN3U4WHBIbnhic3BsU0FSUUtZc1czZnJyYVBkU3hYUzVqelV2VlV1RWtQZ3FWQ2FRV0VKYjdCak9EMm9uR0h2dG9TUldjU1BLeFVBRDZaU3hPX09ZVVlDWVdTMW8?oc=5",
+      "date": "Fri, 18 Dec 2026 11:21:56 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "マイナ普及事業事務局で個人情報漏えい（共同通信） Yahoo!ニュース"
+    },
+    {
+      "title": "マイナ普及事業事務局で個人情報漏えい - 徳島新聞デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92V2h3aTdEQ0V3UlFMMGZmNUtuVk9HNm5EckVNcjBtNTdpcWNSRjQxM3p5bGt2cHAxVUMxR1BrMU84OTlrUzdFWTdXVk9Ga2h0N2NLNkVR?oc=5",
+      "date": "Fri, 18 Dec 2026 11:21:56 GMT",
+      "source": "徳島新聞デジタル",
+      "description": "マイナ普及事業事務局で個人情報漏えい 徳島新聞デジタル"
+    },
+    {
+      "title": "西武プリンス、約1800件の個人情報流出か パスポート番号など - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIWE40MGFkMjNSZnVrUG0zU1dONmR1QVZfY0diQXhQV0xUYzNyd0xmVkhBM0tJbVl6VTZSel9DX1VQSlNSSWFHNkl4YzgzSEx0dWVtMy1Bd2pONUY1dzNZVzFmLURnTkdWalFndQ?oc=5",
+      "date": "Fri, 18 Dec 2026 11:20:54 GMT",
+      "source": "日本経済新聞",
+      "description": "西武プリンス、約1800件の個人情報流出か パスポート番号など 日本経済新聞"
+    },
+    {
+      "title": "NTTドコモ 情報流出で1000円分クオカード送付へ - ABEMA",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLWlmRTJJcWNaUDBzUXVwcWRYWmlockU0c3A0dnhoLTMyaEVfN1FDaTJ3Q1EzUEs1MEZFakJQQ216bUxReURuVFB4VTlySGp5T2cyWlZfOE8yaV9TTTZTTGJQc1drbUJFUkY3aTJmdjMxWEpGY1ZOVXZ2T0tzWFdLOExnUTNhZmZIMThTTDhCRkluYWx5SDk3cF8zMFh3UWhQY1V4S25HeHBZOTE4aktkbVpEQ05mWGRiQ3NhTGxTUzBMWGM5cFBYclVXcDFZMmpRLTRaXzhSX25obXA5RXhVclVZNnpOZGhn?oc=5",
+      "date": "Fri, 18 Dec 2026 11:18:48 GMT",
+      "source": "ABEMA",
+      "description": "NTTドコモ 情報流出で1000円分クオカード送付へ ABEMA"
+    },
+    {
+      "title": "四国ガス サイト委託会社に不正アクセス 個人情報流出の可能性 - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50RnpXV2lGS3ZtVE5NR01RQi0zeHp1UXNxUE0yNjZqcEVQQy12NFYzdGdmZGNqOFE4bXdTbndYSkYzRjl6T1BtdlFFMmxMaHlYTndpWmZqOFE0Sms0TUo0?oc=5",
+      "date": "Fri, 18 Dec 2026 11:12:00 GMT",
+      "source": "NHKニュース",
+      "description": "四国ガス サイト委託会社に不正アクセス 個人情報流出の可能性 NHKニュース"
+    },
+    {
+      "title": "介護研修申込者の個人情報漏えいか 不正アクセスで岡山県 - 47NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56M3dRSXU5a210SjJCQmdOenlJSnFCYzVSdGRTVm1RWWlXOVpOck1XWjhRZEcyZWJsWFNpN1ZVeGVYRWlXWC1hdnpmaw?oc=5",
+      "date": "Fri, 18 Dec 2026 11:11:55 GMT",
+      "source": "47NEWS",
+      "description": "介護研修申込者の個人情報漏えいか 不正アクセスで岡山県 47NEWS"
+    },
+    {
+      "title": "婚活システム「ハートマッチにいがた」、新たに62人の情報流出の可能性 - 47NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zYnpRTXVrVlRzbC11dVVqQzRTR0ExcF9UaU15WjdiMGJWX2pqTXVPd3FmWllXc0JBQ25MVlQ1SGZNdVY4SEdxVmVYZw?oc=5",
+      "date": "Fri, 18 Dec 2026 11:10:00 GMT",
+      "source": "47NEWS",
+      "description": "婚活システム「ハートマッチにいがた」、新たに62人の情報流出の可能性 47NEWS"
+    },
+    {
+      "title": "コナミ通販サイトに不正アクセス 個人情報流出のおそれ - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GbXdkUjM2TG50ZThpc3pEY2swcC1iSDloNHFnUE5hTE5TcWVUdDFPSk1fbDE2NkJvczgwQW5LNm1vdmxpanNGX1ZJOXlFRG1JYzF5Y1g3ZHlGaWVmbVgw?oc=5",
+      "date": "Fri, 18 Dec 2026 11:08:13 GMT",
+      "source": "NHKニュース",
+      "description": "コナミ通販サイトに不正アクセス 個人情報流出のおそれ NHKニュース"
+    },
+    {
+      "title": "婚活システム「ハートマッチにいがた」、新たに62人の情報流出の可能性 - 新潟日報",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kWTVacUlQb3I4VWMteEw1WDZRMkVTRWxLLS1HSndkUmRfbVoyakh6cm1aZU4zd3hheGFKY0JFb0FtSmlGUU4yMzIzMkNrU2xQTlV1TTlmQkJYSWpfUXc?oc=5",
+      "date": "Fri, 18 Dec 2026 11:00:00 GMT",
+      "source": "新潟日報",
+      "description": "婚活システム「ハートマッチにいがた」、新たに62人の情報流出の可能性 新潟日報"
+    },
+    {
+      "title": "中部電力系、大崎電気工業へのランサム攻撃で個人情報流出のおそれ - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mMlo4ajFVRzdNZlFVbDdSZExWcmk5czJvRlRNWDAtU2VYakVXWUkzRm1GVXU5UmlTMU4teUczZjAtOGo2OW1rTVhHd0xQY2xvbzJMUDhsZXYyTTdfTXViQVdBSTlOcWktRmFYcA?oc=5",
+      "date": "Fri, 18 Dec 2026 10:51:32 GMT",
+      "source": "日本経済新聞",
+      "description": "中部電力系、大崎電気工業へのランサム攻撃で個人情報流出のおそれ 日本経済新聞"
+    },
+    {
+      "title": "西武・プリンスホテルズ、パスポート番号など１８００件漏えいの可能性…委託先に不正アクセス - 読売新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xa1VyMXZ3Z3JNd0ctSHJpSGVrR1lGMlg0R0hwN3lPN0cyemc4QzVjWXlmaUYtWEdFNGlvdGg3TXJURUhndk9hdVhjazMtLU0weGxzWUNJTEM3TXRueXVzUlpweHZZUQ?oc=5",
+      "date": "Fri, 18 Dec 2026 10:30:00 GMT",
+      "source": "読売新聞",
+      "description": "西武・プリンスホテルズ、パスポート番号など１８００件漏えいの可能性…委託先に不正アクセス 読売新聞"
+    },
+    {
+      "title": "釧路市へのふるさと納税寄付者5730人分、情報流出か 業者に不正アクセス - 北海道新聞デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Wd3FLVE5zLUVtZVBBTkc5WnpxZlJRTFNxcUtxYnVXektDVDNEVkhJcGl2bUZwYUlaY1ZvODlnb0pyaEtZTmhOLTFqc2M3c1ZrV1Zqa1VQYnVodw?oc=5",
+      "date": "Fri, 18 Dec 2026 10:29:17 GMT",
+      "source": "北海道新聞デジタル",
+      "description": "釧路市へのふるさと納税寄付者5730人分、情報流出か 業者に不正アクセス 北海道新聞デジタル"
+    },
+    {
+      "title": "釧路市へのふるさと納税寄付者5730人分、情報流出か 業者に不正アクセス - 47NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tQkdyeFRMUE9DTVB2WlRJcTBVTUdOUTMwR05QblZLNTlVRDhhdXVJTG04dVBGZDhqYkxSTTdrX3FLV1A0YVoyRkl3UQ?oc=5",
+      "date": "Fri, 18 Dec 2026 10:29:17 GMT",
+      "source": "47NEWS",
+      "description": "釧路市へのふるさと納税寄付者5730人分、情報流出か 業者に不正アクセス 47NEWS"
+    },
+    {
+      "title": "山口FG傘下の銀行アプリ不正アクセスで顧客情報流出か - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DZGNKT3hielV3U2dOczJ6bEdtUWlabi1RY3hLZWhmUWtpVV80YnYyWnJJdmxBNUcxeXBiU0t6SVNmU0pKTWFnZjljbjAxUVItMGJvc3pDMmxFVjd2RlNn?oc=5",
+      "date": "Fri, 18 Dec 2026 10:22:52 GMT",
+      "source": "NHKニュース",
+      "description": "山口FG傘下の銀行アプリ不正アクセスで顧客情報流出か NHKニュース"
+    },
+    {
+      "title": "四国ガスのサイト「ガポタ」運営委託先に不正アクセス 会員の個人情報流出か - 47NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03aHhzbHkyN0NzU25aVU5JLTRHQks5a19RLVNXdDMxVTUxVGJscW55NUoxSUs3c1ZHZ1Nvd1RDOHB6YWx1MVVIMUZfYw?oc=5",
+      "date": "Fri, 18 Dec 2026 10:12:00 GMT",
+      "source": "47NEWS",
+      "description": "四国ガスのサイト「ガポタ」運営委託先に不正アクセス 会員の個人情報流出か 47NEWS"
+    },
+    {
+      "title": "個人情報流出でのブロッキング、「緊急避難」で容認案 総務省が提示 - 朝日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFdDRhSFI0OU1xeEhjaE03M2ZfZTM3aWpsV0FTeld0QkZoclB5ZEs3RDZ3VG5fckU0RWxSMXdVemZ3Zjk4WHBheGZuTnJ1V2FwZ3VWRXQ1MldpTHk1VWhXcnZCNDU3WjA?oc=5",
+      "date": "Fri, 18 Dec 2026 10:11:32 GMT",
+      "source": "朝日新聞",
+      "description": "個人情報流出でのブロッキング、「緊急避難」で容認案 総務省が提示 朝日新聞"
+    },
+    {
+      "title": "四国ガスのサイト「ガポタ」運営委託先に不正アクセス 会員の個人情報流出か（愛媛）（愛媛新聞ONLINE） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zVWloR2xxRlZUSjJ1Nk83WjFXZWxwMTBNLTB3TV9aZXppcld4VEZLZzlzTmVDOVF5ZFk0SGFGX0VpcUVvM0pUM0xuVV9NRnQxbzZtdmtsSzJ3c3MzeUwtNVFZQVcwcWNlM0VYdUFCVFpIcmYyTVhUdlN3a2JseHc?oc=5",
+      "date": "Fri, 18 Dec 2026 10:11:00 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "四国ガスのサイト「ガポタ」運営委託先に不正アクセス 会員の個人情報流出か（愛媛）（愛媛新聞ONLINE） Yahoo!ニュース"
+    },
+    {
+      "title": "タイムズカー情報漏えい、行政指導に運営会社が異議 具体的な相違点は説明せず（J-CASTニュース） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52aUxyQXZTYXpHZUFlNjRyOEdUUmo2Nlp4RlQ5VkJmNmNqOUROam9aM2tMc3lrNzlwT3NtYXVSaUdleDExU1k2R1NfeXlYYlRLMnRQTVJtZGZHNnQzMFBKa1FwSzgxZVZZYnBrSE41TFo4c1VwOW5YbHctM2x2NFk?oc=5",
+      "date": "Fri, 18 Dec 2026 10:09:27 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "タイムズカー情報漏えい、行政指導に運営会社が異議 具体的な相違点は説明せず（J-CASTニュース） Yahoo!ニュース"
+    },
+    {
+      "title": "エムスリー、海外子会社で不正アクセス 謝礼の振込先口座や疾患情報も漏洩の恐れ | 日刊薬業 - 医薬品産業の総合情報サイト - 日刊薬業",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1tNmJkaGJXSGlSQkhqUU96R1gzZ0I4OFpWZGdaM09nQU1MMTFNbF9pV2VsX1M2UzlOcVR0dFZYYnAwbEstdzhYbA?oc=5",
+      "date": "Fri, 18 Dec 2026 10:06:11 GMT",
+      "source": "日刊薬業",
+      "description": "エムスリー、海外子会社で不正アクセス 謝礼の振込先口座や疾患情報も漏洩の恐れ | 日刊薬業 - 医薬品産業の総合情報サイト 日刊薬業"
+    },
+    {
+      "title": "メルカリやメルペイなどの顧客情報流出か 7216人分の氏名や住所など APIの設定ミスで（画像）（2/2枚目） - ITmedia",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qWlFlMkNxOTNkTHlzZ01aSTd1QUtNc0xvTnlleTdhZ2lsaW9TaWJmV2VoNTdla0piRjJxMFJSaDE4QlRmWG54Y25LSHZPbEpZaG5NMk1lZmxMdU1XcFZSSkFTN2dFZVBTV2VCazd0OVVoX1oxUk4xQ3lBd0pLQQ?oc=5",
+      "date": "Fri, 18 Dec 2026 10:02:09 GMT",
+      "source": "ITmedia",
+      "description": "メルカリやメルペイなどの顧客情報流出か 7216人分の氏名や住所など APIの設定ミスで（画像）（2/2枚目） ITmedia"
+    },
+    {
+      "title": "四国ガスのポイントサイト「ガポタ」で会員情報流出の可能性 不正アクセス受け調査 - 高知新聞",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14ZXExVDFRc2Y2T1lRZEJ6ekRtdDVtU2lIeWlNVFBsazkwdFZua2dpc1ZJemZWZW9hbUtiUjhCa2NLUWlyMTVYcVFtcEJOeGRpZVNkcTZqTWgxUmtVOHNJ?oc=5",
+      "date": "Fri, 18 Dec 2026 10:01:00 GMT",
+      "source": "高知新聞",
+      "description": "四国ガスのポイントサイト「ガポタ」で会員情報流出の可能性 不正アクセス受け調査 高知新聞"
+    },
+    {
+      "title": "コレックホールディングス[6578]：当社グループサーバーへの不正アクセスに関するお知らせ 2026年12月18日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVdXY5VEFUWHhCajhuUV9RRzE3eXYtbUZwMW1IT3NRcDBhX1pvbFc0dWJ3eGw0a1FWUURqVmxxRkdJVXNFRDg0ZnlfOVpFNkJaaFBTUGgyVlVvM0ZHb05LNlRZZUV1WGw1R3c?oc=5",
+      "date": "Fri, 18 Dec 2026 10:00:00 GMT",
+      "source": "日本経済新聞",
+      "description": "コレックホールディングス[6578]：当社グループサーバーへの不正アクセスに関するお知らせ 2026年12月18日(適時開示) ：日経会社情報DIGITAL 日本経済新聞"
+    },
+    {
+      "title": "風俗店の申請書類など公文書409点を誤廃棄 個人情報流出の恐れなし 三重県警（中京テレビＮＥＷＳ） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4TXdfc3ZsVTBDekM4UWhiNVBDV3YzTFp1bU9uOXBVNWo5dDFFSGZBYTlKajAyOGxEeHhlMHFFNWE4U0VDcFFGZ29GNVI2ZlFJWlBLZ1puaWlpLWFrcEpndUt2WmNGdjNyQVV6b21RbGlGUl9pN3dyRTk0YUoxY1k?oc=5",
+      "date": "Fri, 18 Dec 2026 09:59:00 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "風俗店の申請書類など公文書409点を誤廃棄 個人情報流出の恐れなし 三重県警（中京テレビＮＥＷＳ） Yahoo!ニュース"
+    },
+    {
+      "title": "「えきねっと」不正アクセスで1万3336人分のID流出 | スマートニュース - SmartNews",
+      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPdFhYd2NlSWdsTVpGTERSdnhwZ3ZvZjM0a2ZNSkhJREN0N05TNkZfeElYNEk5X0F6RE12M2JpRVNGSHZRYXRqTjYzMlVZSTJlOEl2Vjd3WUxoSFRWMU51UzItOUhmQWd4WWhEWlR6ZjFKYVJGVXNOZUNMdUxqMFJPY29HLUdBT1FndlRybnZfRUFhNlBIYTJfb0tMY3d0aGxuRnlKZ1IyUTh2Wms0OGVIaWxrUFpwNHdPQzBadUdiVVlxZ1NCcWJvVExwVzlXdXhMQVJERThhN2dRVlp3Zmt3dmJJNFNlclpNX195WjJuNWNNSHhsZFhXcTZFeWp2eXdiSG4tVUdGeWNOR2pKRDlPaUYwUWJIdTY5ZERZQ2phT3lkbThrMG5jUE5FdnRPdVpQWUQxa3M3SS02TURVQjFvNUNuSVZxODZWZ2tUVXBWTEQ5MXJOYXRyYzdUN3QyNkZWQWp3Zw?oc=5",
+      "date": "Fri, 18 Dec 2026 09:45:00 GMT",
+      "source": "SmartNews",
+      "description": "「えきねっと」不正アクセスで1万3336人分のID流出 | スマートニュース SmartNews"
+    },
+    {
+      "title": "エムスリー、不正アクセスで最大1億円分被害 子会社で情報漏洩 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4eHNLSjVNTkpucWczd19TOE5lOXRWMTNERnkwaVFRTHQ1RUxhMnNpOHhIQjMtTzJIQV9rUTN4QlE4TkVxU3Zwc0RxY0w0QzlCcVdPajFHSXdnWEZQTlRlaGV0d29hbFljNWV5bg?oc=5",
+      "date": "Fri, 18 Dec 2026 09:36:40 GMT",
+      "source": "日本経済新聞",
+      "description": "エムスリー、不正アクセスで最大1億円分被害 子会社で情報漏洩 日本経済新聞"
+    },
+    {
+      "title": "メルカリやメルペイなどの顧客情報流出か 7216人分の氏名や住所など APIの設定ミスで - ITmedia",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tOWpJdDJfakEzYmJpRHRSY21vSEZheE50TGNtTU9EdnluNXR3eDlxOVJ3TXhBWG9mZG5LM3hneGM2cnllbzZnbWpjZUVvelV4QkdBU3ZnOHB5TU1iVEpFYTZ5RkpYT254a1E?oc=5",
+      "date": "Fri, 18 Dec 2026 09:36:06 GMT",
+      "source": "ITmedia",
+      "description": "メルカリやメルペイなどの顧客情報流出か 7216人分の氏名や住所など APIの設定ミスで ITmedia"
+    },
+    {
+      "title": "四国ガス ポイントサービス委託会社に不正アクセス 顧客情報漏えいの可能性 愛媛県内3万8000人 ポイントサービス等利用停止【愛媛】（2026年12月18日掲載）｜南海放送NEWS NNN - 日テレNEWS NNN",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaE5ESUtQSmdEUks5cmFiN29xZW9PMDFZUWkxSTQ5cFhxSTNmSzJGVk9oaXdhWnZRQ3BiR3VBeF9XQVBZN29iRThkN2l3cmJCV2VaTVFKMkgxRXVQbEtEay1ZVkVtZHZRTm1ucGpVZUZXMDFieE5nVXdGNXUwSDlNTERoOWRINkU?oc=5",
+      "date": "Fri, 18 Dec 2026 09:33:00 GMT",
+      "source": "日テレNEWS NNN",
+      "description": "四国ガス ポイントサービス委託会社に不正アクセス 顧客情報漏えいの可能性 愛媛県内3万8000人 ポイントサービス等利用停止【愛媛】（2026年12月18日掲載）｜南海放送NEWS NNN 日テレNEWS NNN"
+    },
+    {
+      "title": "NTT西日本の証明書発行サービスにおける情報漏洩について - 東京大学",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tQUU4TEVKTXVETnhqTmF2UzJtano3NFgxTHVadU5Sd0RTU0hKUk1mQ0RqaDJBeDd3WVlOQWRxc2E1Nkx3ZkxwT0FxcmhmdTAtRndpeDhyUFl5bGNQZ085M1ZsWUpVRGVsWmdjWQ?oc=5",
+      "date": "Fri, 18 Dec 2026 09:30:36 GMT",
+      "source": "東京大学",
+      "description": "NTT西日本の証明書発行サービスにおける情報漏洩について 東京大学"
+    },
+    {
+      "title": "大崎電気工業[6644]：不正アクセスによる情報漏えいに関するお詫びとお知らせ 2026年12月18日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0TmZld1EtREV2UzZwWlUwX1g3UW5USGJ1RnV4amh0dm1sYkNGMGFIQkVobzN0bFhQblNSVEVyN19ZY0pyNUdlVjZRV1dFTjd3OF9YcG9MazZ2b0tDTFd2OEZiSFRKTGxicEE?oc=5",
+      "date": "Fri, 18 Dec 2026 09:20:00 GMT",
+      "source": "日本経済新聞",
+      "description": "大崎電気工業[6644]：不正アクセスによる情報漏えいに関するお詫びとお知らせ 2026年12月18日(適時開示) ：日経会社情報DIGITAL 日本経済新聞"
+    },
+    {
+      "title": "チャットプラス、不正アクセスで対象者への案内開始 導入先サイトのチャット履歴にも漏えいのおそれ - NOVAIST",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lcDcybFI2TGt6SjJWNFBPZHd5WlpJRjRKMGN6WERsTXVuVzNPMDVTZUpMajFXWURfVjBFU0JudzU3RGYtdGhXX1BZQkM2TUJvUlJsczlzSUpZdFJPYlE?oc=5",
+      "date": "Fri, 18 Dec 2026 09:19:03 GMT",
+      "source": "NOVAIST",
+      "description": "チャットプラス、不正アクセスで対象者への案内開始 導入先サイトのチャット履歴にも漏えいのおそれ NOVAIST"
+    },
+    {
+      "title": "プレミアムバンダイ、会場受取利用者の個人情報漏えい 委託先への不正アクセスで最大4万1807人 - NOVAIST",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94cUdYUFBqQ0lCZ2loVXFtWkkyUi00OEJ6Y016b0ZaN3Z6UmROcFZLdHhvaDRMeWY4ellsZEVib1pDYlBfZnRfRUp0TDVMemppcnNNZFF5UUFiR0dMSXZKN1ZVbw?oc=5",
+      "date": "Fri, 18 Dec 2026 09:12:55 GMT",
+      "source": "NOVAIST",
+      "description": "プレミアムバンダイ、会場受取利用者の個人情報漏えい 委託先への不正アクセスで最大4万1807人 NOVAIST"
+    },
+    {
+      "title": "愛媛銀行、委託先への不正アクセスで顧客情報漏えい ひめぎんアプリの全機能を停止 - NOVAIST",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZTXV3NGYzYkJTRFRhYlQybFBsY0JVMjRjMUpUVy1RS2VkZHIzN3BvM0ZYcEZmOTR5WXZ0UFFZZFJNZlZxb2ZjXzl3WktYcV8zUVVUZERvWTN5X2w0clcwYmVxY0FjZw?oc=5",
+      "date": "Fri, 18 Dec 2026 09:08:06 GMT",
+      "source": "NOVAIST",
+      "description": "愛媛銀行、委託先への不正アクセスで顧客情報漏えい ひめぎんアプリの全機能を停止 NOVAIST"
+    },
+    {
+      "title": "相次ぐ不正アクセス 中国総合通信局長が呼びかけ サイバーセキュリティー対策や被害に備えた対応整備を（RCC中国放送） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBRkRVMTBlZ3RqUmctcGF6VW1tM05wcUlMbVM0QjVqbEtPSVotd1pISFNjSGoxbmdaZ1ZhREgtSktaR2xueENkS1hTRTVjcUdXdkRoVEdoYmhFdGcxMm1WdTFfcUlnQUdrMGhVT2xNTWJDbENfUlVwd19TTTVYSkU?oc=5",
+      "date": "Fri, 18 Dec 2026 09:07:13 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "相次ぐ不正アクセス 中国総合通信局長が呼びかけ サイバーセキュリティー対策や被害に備えた対応整備を（RCC中国放送） Yahoo!ニュース"
+    },
+    {
+      "title": "KDDI、イベント参加者1万2000人の情報漏洩 委託先に不正アクセス - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OX0ZlTkQ5UTlZM1NoaEE5MEtVSmIxYk5xVDdjVFpnR3pUTmljMGZfUGt6RFRJWTNWTUIyUVg4ZGtHbktqNm83WWlIc2F5LXNuQWY0aVRNZFRTZV9UNzR0dzA0bmxZMU5VM3ZZWA?oc=5",
+      "date": "Fri, 18 Dec 2026 09:04:30 GMT",
+      "source": "日本経済新聞",
+      "description": "KDDI、イベント参加者1万2000人の情報漏洩 委託先に不正アクセス 日本経済新聞"
+    },
+    {
+      "title": "厚労省の委託事業の予約システムに不正アクセス、９９２人分の氏名や電話番号など漏えい - 読売新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82QWZlUDdHWHluTXdOMzNQMlBvZFVDdkN6UzFwQWVOdUh2d1IwR2hRWEtKM28tUC1PSGx1N1ZfaGF3T3hvTnJPRTM5Y0dxS3liSHgtOV9QWmx1Ykg3ZGxhX0J1NzlVUQ?oc=5",
+      "date": "Fri, 18 Dec 2026 08:58:00 GMT",
+      "source": "読売新聞",
+      "description": "厚労省の委託事業の予約システムに不正アクセス、９９２人分の氏名や電話番号など漏えい 読売新聞"
+    },
+    {
+      "title": "相次ぐ不正アクセス 中国総合通信局長が呼びかけ サイバーセキュリティー対策や被害に備えた対応整備を - TBS NEWS DIG",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVQ2t1UWRQSm5HaEhKOWZlM2xYQjJiOUFfaUMxU0lpRUwxdW9kMmdWajJhSE52SXptekpZbzRXUFgxT1Mta0t3amRTU1NZaDJ4NzE0cGprWQ?oc=5",
+      "date": "Fri, 18 Dec 2026 08:54:00 GMT",
+      "source": "TBS NEWS DIG",
+      "description": "相次ぐ不正アクセス 中国総合通信局長が呼びかけ サイバーセキュリティー対策や被害に備えた対応整備を TBS NEWS DIG"
+    },
+    {
+      "title": "ドコモ 見舞金1000円分のクオカード送付へ 個人情報流出した20万人が対象 法人顧客は個別に対応へ - FNNプライムオンライン",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WRUZVbE5LMnE0UEFBYkY5Y2FaNkhtYnNIb3lhbTVQcGpvbWVzTkNNZzc3OURBTERGSVlTNVl4M1cwa29ZeGx2ZzltRWlKQQ?oc=5",
+      "date": "Fri, 18 Dec 2026 08:54:00 GMT",
+      "source": "FNNプライムオンライン",
+      "description": "ドコモ 見舞金1000円分のクオカード送付へ 個人情報流出した20万人が対象 法人顧客は個別に対応へ FNNプライムオンライン"
+    },
+    {
+      "title": "ソディックにサイバー攻撃、サプライWeb注文システムを停止 FAX・電話で注文受付、情報漏洩の有無を調査 - 合同会社ロケットボーイズ",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzQycmlPV3lERnJrV3JhX1ZPQlJ2UTVIclp3V2ZhMDhMa2YteThSZHI0TENNSGQ0d1J6RmZpM0F5ZkVzUHRwTmZwMzBKeUhYRmlGSmN6UG5oYkpzb2NHaTZjNDRiNUFlb1BhRy1IVlpFdXdDV3k4QzN0cjFPNDMza2VSclc5M1pBWld6bjNlS3pVZE9MMmxmZVgtNlBaRnM1Znc?oc=5",
+      "date": "Fri, 18 Dec 2026 08:49:43 GMT",
+      "source": "合同会社ロケットボーイズ",
+      "description": "ソディックにサイバー攻撃、サプライWeb注文システムを停止 FAX・電話で注文受付、情報漏洩の有無を調査 合同会社ロケットボーイズ"
+    },
     {
       "title": "サントリーHD、10月発覚の情報漏洩は計11万6677人分に拡大 - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ra2I2aV9ONFpYdjN4VDVkVmFSY1o5TzVmY2dPZkRSUFN5YXg5bzNPNlNQZ3ljU1B2OEhBOXpjLUpPaFBEOWx2UVJ6OFhPVzV6NDlKRnNfMXNFbHV5UW1DZ2JtZ3RHdWZtMnJTOA?oc=5",
       "date": "Fri, 18 Dec 2026 08:33:10 GMT",
       "source": "日本経済新聞",
       "description": "サントリーHD、10月発覚の情報漏洩は計11万6677人分に拡大 日本経済新聞"
+    },
+    {
+      "title": "JR東日本「えきねっと」に不正アクセス JRE IDログインを一時停止（Impress Watch） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqTUtVb2VYNW5VNzI5SU1hamlzaUxRZHNuT2NvOThLbnZQdFpXYURPNnVMX19fTEFJN2JCZXN4aGRoRGU3bzA4aDQtV1QyLVFhVGpjc1ZOWXJTMGs4cVdqaHE1QlQxWmVzS01KMG9RMU9NYXdpeDVtR0xBSllfRDg?oc=5",
+      "date": "Fri, 18 Dec 2026 08:32:27 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "JR東日本「えきねっと」に不正アクセス JRE IDログインを一時停止（Impress Watch） Yahoo!ニュース"
     },
     {
       "title": "JR東日本「えきねっと」に不正アクセス JRE IDログインを一時停止 - Impress Watch",
@@ -37,13 +569,6 @@
       "description": "JR東日本「えきねっと」に不正アクセス 1万3336人分の「JRE ID」流出 CNET Japan"
     },
     {
-      "title": "SBI系の銀行アプリ基盤に不正アクセス 南都銀行も口座番号の漏えいを公表し計6行に - Iolite（アイオライト）",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtYVlOclZfblFHSjFqR3BUUjQycG00cGRwZUJnWG9LcEFUekhLTVUxbGpnM2xReExoN1hPa1BTeGkydGJxdjBEZGVYQ191YzVOdHZSR0FyQktWNlFmODZnbUhGRjJYV0NndTZZZ0o0UzZRZw?oc=5",
-      "date": "Fri, 18 Dec 2026 08:18:00 GMT",
-      "source": "Iolite（アイオライト）",
-      "description": "SBI系の銀行アプリ基盤に不正アクセス 南都銀行も口座番号の漏えいを公表し計6行に Iolite（アイオライト）"
-    },
-    {
       "title": "ニッスイの公式通販「海の元気倶楽部」で最大約96万件のメールアドレスと最終購入日が情報漏洩の恐れ-約96万件が登録されたメール配信システム「MMDS」にサイバー攻撃|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaTQ2WGYxVjBqMHJJZGF3bW1mbHRRNkhfaWRzODJnVVVZSVNpOHpEWlI5RktZWmxVN3U4RzJwakJTRzF1dHBmNVd3akljX3FpYXFBOXBVand3amdiNVp2VlFyMUNQTmdxWWxkRUhzdnVWTTMyZjFkQjBKbUZjY3JjdENPdEF4MC1FYmM0YTIwSFRtVGpfVGhjNzJ4QjA3OVR6eTRRdHNUVmpKQQ?oc=5",
       "date": "Fri, 18 Dec 2026 08:15:12 GMT",
@@ -51,18 +576,18 @@
       "description": "ニッスイの公式通販「海の元気倶楽部」で最大約96万件のメールアドレスと最終購入日が情報漏洩の恐れ-約96万件が登録されたメール配信システム「MMDS」にサイバー攻撃|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
     },
     {
-      "title": "コナミスタイルに不正アクセス、約23年分の登録情報が最大約224万件流出のおそれ 配送情報は延べ約600万件 - テクノエッジ TechnoEdge",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hZXl6QTR6Sk8wTlVfOVB2TTJhWm40aVFTSWlLbk9QZjdVYlkweGZtXzRZLWxDZ3Y4Nko5TkN1aE9uWkJJai0wRkxTdHp4N1UwN2V0NTVVZURqSjBHVmF0TmxNQVlhOGs?oc=5",
-      "date": "Fri, 18 Dec 2026 07:56:37 GMT",
-      "source": "テクノエッジ TechnoEdge",
-      "description": "コナミスタイルに不正アクセス、約23年分の登録情報が最大約224万件流出のおそれ 配送情報は延べ約600万件 テクノエッジ TechnoEdge"
+      "title": "香川県実施のセミナー 申し込みのシステムに不正アクセス 個人情報が漏えいか（KSB瀬戸内海放送） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTcHRRekE2MlVKVmxwWkQ0Y1BXY0g2T1F4QVpPamlQZ0E3bG1VTzZnaEpYODBPLVJFUWx3OGhLUnlHRkpNUGg2MmNEMnNCc3l1dWMzNDBudkdOZ0ozemRIQWFVVFlLay13M28tUE10ODA5Wkhma3l4UzFET3hQcUU?oc=5",
+      "date": "Fri, 18 Dec 2026 07:57:06 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "香川県実施のセミナー 申し込みのシステムに不正アクセス 個人情報が漏えいか（KSB瀬戸内海放送） Yahoo!ニュース"
     },
     {
-      "title": "JR東日本「えきねっと」不正アクセス、JRE ID1万3336人分が流出 - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ObDNlVzlGR3ZUMi1PajBtNktrYXVaY1VvcGY2SjlCUlNZM1RzMDhYekNRZkl2UE5qai10NUxrLU93b2hBN1RIOExZQURhVmhMaDRzOWdLMGx2Tzk2RHRWakRrVFJpcHllUFVhUF94Rm1YVmdx?oc=5",
-      "date": "Fri, 18 Dec 2026 07:55:00 GMT",
-      "source": "BigGo ファイナンス",
-      "description": "JR東日本「えきねっと」不正アクセス、JRE ID1万3336人分が流出 BigGo ファイナンス"
+      "title": "コナミスタイルに不正アクセス、約23年分の登録情報が最大約224万件流出のおそれ 配送情報は延べ約600万件（テクノエッジ） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAybFRBd2pJTkkzSmRCS0RoWEIzcW1PMWxHdzk5SUtpZm1vY1RmN2dnMXNCWmcybWVpci1SU1NESGY4RVo2dnBNSU9zbmNwRWhJUlNXUWk0Mk8tVnFIMmJaR1RYdTd5MXh3VUZiTEY3VnBUU2k3YTFxVFJnaWRWMW8?oc=5",
+      "date": "Fri, 18 Dec 2026 07:56:37 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "コナミスタイルに不正アクセス、約23年分の登録情報が最大約224万件流出のおそれ 配送情報は延べ約600万件（テクノエッジ） Yahoo!ニュース"
     },
     {
       "title": "ドコモ、情報流出の顧客に見舞金1000円分のQUOカード送付へ | スマートニュース - SmartNews",
@@ -72,18 +597,18 @@
       "description": "ドコモ、情報流出の顧客に見舞金1000円分のQUOカード送付へ | スマートニュース SmartNews"
     },
     {
-      "title": "ドコモが約29万件情報流出で見舞金1人千円 1月末までに送付 (2026年12月18日掲載) - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtZWtpQ09CdDVjc2tuWXkxc2VrdEprY29jbWVLXzZlT2xWenV6Z0V4UjVScFc0U0paUGRNaDBndjRjcURWZ1hlRWRudlFzd2prTzRXRVhxd1J0ZUJJSGc?oc=5",
-      "date": "Fri, 18 Dec 2026 07:46:12 GMT",
-      "source": "ライブドアニュース",
-      "description": "ドコモが約29万件情報流出で見舞金1人千円 1月末までに送付 (2026年12月18日掲載) ライブドアニュース"
-    },
-    {
       "title": "フリューの公式フィギュア通販サイト「FURYU HOBBY MALL」で約12万9,000名の個人情報漏洩、商品レビュー・ポイント関連の外部サービスにサイバー攻撃|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHloZGRmSkNPcVN1NG1BY1hxaEs2YXBPMXV5ZmdYQ2NUSXlvbF9kM0tlb0FuUGFYZVF1TW9fY3BZM3FyeVNGQVZ5bGlrc0VESE91MUdTSld6X1BrM182aEpoWnVTMm5mQXI5T3lWRTlyT2RkZFl2UlhCT19wVC00bDE3NmliNENSekRBSjVWd05fQlNzdXVhMA?oc=5",
       "date": "Fri, 18 Dec 2026 07:37:48 GMT",
       "source": "合同会社ロケットボーイズ",
       "description": "フリューの公式フィギュア通販サイト「FURYU HOBBY MALL」で約12万9,000名の個人情報漏洩、商品レビュー・ポイント関連の外部サービスにサイバー攻撃|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
+    },
+    {
+      "title": "メルカリ、一部APIが意図せず外部からアクセスできる状態だった。ユーザー情報流出の可能性 - INTERNET Watch",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oTGNsWXBHTHVaeGFoSUJOYXc2STJOR0lNUjZUM0JUMHd3Q1U0cWR2RlVYbXRaLUozNXhuRV9pa2ktT290dE8xdzQ3TERxaEdtRmIzLVZIdmNLcVB5YjlFYThjODNJRGZNemMw?oc=5",
+      "date": "Fri, 18 Dec 2026 07:36:44 GMT",
+      "source": "INTERNET Watch",
+      "description": "メルカリ、一部APIが意図せず外部からアクセスできる状態だった。ユーザー情報流出の可能性 INTERNET Watch"
     },
     {
       "title": "IPA、NCOと連名で年末年始のセキュリティ対策を公開 相次ぐ情報漏えい受け対策を呼びかけ - EnterpriseZine",
@@ -107,11 +632,11 @@
       "description": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい JRE IDによるログインや一部機能が停止中 INTERNET Watch"
     },
     {
-      "title": "オープンロジ／不正アクセスで配送先マスタなどの流出も確認 - LOGI-BIZ online",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JRXkzN0RvRnkyaTI4Tjd0aUNxZ3NoNHhrT3ZrR1lEd1lqbDdabWJsdjZDOUdBT0pJYTVGaTJKTzcwbmEwZGRfWFBZWQ?oc=5",
-      "date": "Fri, 18 Dec 2026 07:30:13 GMT",
-      "source": "LOGI-BIZ online",
-      "description": "オープンロジ／不正アクセスで配送先マスタなどの流出も確認 LOGI-BIZ online"
+      "title": "【マイナンバーカード交付予約・管理システム】メール配信サービスに対する不正アクセスによる個人情報の漏えいについて - 恵庭市",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVlR6UFF5a296bzJnMFBOQjNIbHVKREkySGIwc3gxd1NJaDdLMFpIMGxCdUlQZV9sbGhsYUVwd2dzNVZmZWpldFp5RzNoRUkweVcxcTIwbzlNc08zVEdlakZnT2tfN0FRWmxjZjAwYV9RWG9oR0ZHaTFpUnVTckRZOTBKV3JGQ3NzV0wySW9KTkIzWmg4UVdZ?oc=5",
+      "date": "Fri, 18 Dec 2026 07:32:34 GMT",
+      "source": "恵庭市",
+      "description": "【マイナンバーカード交付予約・管理システム】メール配信サービスに対する不正アクセスによる個人情報の漏えいについて 恵庭市"
     },
     {
       "title": "エムスリー[2413]：当社連結子会社における不正アクセスの発生および個人情報の漏えいに関するお詫びとお知らせ 2026年12月18日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
@@ -121,13 +646,6 @@
       "description": "エムスリー[2413]：当社連結子会社における不正アクセスの発生および個人情報の漏えいに関するお詫びとお知らせ 2026年12月18日(適時開示) ：日経会社情報DIGITAL 日本経済新聞"
     },
     {
-      "title": "SBIのアプリ利用銀行、13行で利用停止 サイバー攻撃受け予防的措置 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jSGNGOGU3aTUyN0kzNmpBZnRab1pTYUxrX0oxWXc4d0gwdEoyUlZReFdVQnhYTFRXdkZEWEE5S01Bd1cwZDdQSWFhcU1RS2tCZ0ZUWnNRVG9rS0VDVUMyYWhOZE1Fa3BUb0xlSA?oc=5",
-      "date": "Fri, 18 Dec 2026 07:30:00 GMT",
-      "source": "日本経済新聞",
-      "description": "SBIのアプリ利用銀行、13行で利用停止 サイバー攻撃受け予防的措置 日本経済新聞"
-    },
-    {
       "title": "サイバー攻撃に悪用された家庭用機器を追跡 総務省、対策強化へ [情報漏洩・個人情報流出の最新ニュース] - 朝日新聞",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lcFlYeW9TOHRxcnVNa2Z6WUpfNjdoQzgzOUliSUFmMXpCY2MxWDFPZlprdUVFSEJzTFdUamlSM3hwV1dOWEJ5NmhnNkRwai1hM2ptdzlPLXkwTG9XeHhCNXRjZU9oSnc?oc=5",
       "date": "Fri, 18 Dec 2026 07:30:00 GMT",
@@ -135,53 +653,11 @@
       "description": "サイバー攻撃に悪用された家庭用機器を追跡 総務省、対策強化へ [情報漏洩・個人情報流出の最新ニュース] 朝日新聞"
     },
     {
-      "title": "サイバー攻撃中継点対策へ 機器を特定する調査権限拡大、総務省が取りまとめ案 - 産経ニュース",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tX2hIVjltdFdFdDZXdjM5ODVBNm93WFAtaG00M3BxM18zNWdaYTlIaDNxMjQ3TE16U1NsOGE4bnhQRi02YTF0Sk4yTjRZMF8tZ3BQaGk2SlUtRHk5TVUwSkowWE1ibm5GVW5Nc2Y5VTF2SnhidXc?oc=5",
-      "date": "Fri, 18 Dec 2026 07:24:45 GMT",
-      "source": "産経ニュース",
-      "description": "サイバー攻撃中継点対策へ 機器を特定する調査権限拡大、総務省が取りまとめ案 産経ニュース"
-    },
-    {
-      "title": "NTTドコモ 不正アクセスうけ対象顧客に1000円分… - テレ朝NEWS",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WNEl6eFVGR3NrVnZNV1BWLXRmZ0lYcUZ1TGc0aHR5M056YlNnNEtDcmpJd0cxQXlaSFZfMVVIWVBYRk9uSjg4d3N2MVNRUS1GMW1DVHpzYWFBc2gtZFBkMS1jUTZ0R1ZUeU1XYkg5azJyUQ?oc=5",
-      "date": "Fri, 18 Dec 2026 07:24:08 GMT",
-      "source": "テレ朝NEWS",
-      "description": "NTTドコモ 不正アクセスうけ対象顧客に1000円分… テレ朝NEWS"
-    },
-    {
-      "title": "【マイナンバーカード交付予約・管理システム】メール配信サービスに対する不正アクセスによる個人情報の漏えいについて - 恵庭市",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWWlWOVlrVzVXaHdrSzQ1NVE3U1ppLVVEWFB6dVR3bGo4WDUtRXdDUjQ4WlloM2VmTXB0Y04yT3FuVFRLQWJRYUZ3MjRuRDZvdzlwM0dNZ0FaRm5HMUVFdWR5ajdCaEZweExwc1A4ZFZkeUt5dkdjNjFfWmVZTEZ4dk5LQ3BYdU0?oc=5",
-      "date": "Fri, 18 Dec 2026 07:23:05 GMT",
-      "source": "恵庭市",
-      "description": "【マイナンバーカード交付予約・管理システム】メール配信サービスに対する不正アクセスによる個人情報の漏えいについて 恵庭市"
-    },
-    {
-      "title": "JR東の「JRE ID」1.3万人分漏洩 えきねっとに不正アクセス - 日本経済新聞",
+      "title": "JR東日本の「JRE ID」1.3万人分漏洩 えきねっとに不正アクセス - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nb2pDR2N4bUJfeW9QbmxoN1ZRZ1Y4a1k2VHdWXzVKOFhmRVNsN3pQMVlVREJCWHZ0VG9HNTlPbWJlTTVJNndXM0MxOHdqMmJoSnl0NS1mRVBpdXcwSnVwd1hEQ090eFZTMFNKZQ?oc=5",
       "date": "Fri, 18 Dec 2026 07:20:47 GMT",
       "source": "日本経済新聞",
-      "description": "JR東の「JRE ID」1.3万人分漏洩 えきねっとに不正アクセス 日本経済新聞"
-    },
-    {
-      "title": "豪ウールワース、サイバー攻撃から10日 供給網の復旧に苦戦 - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN1lJR0JFMXhyV0kyd256NTR2b1RiTUdCWWJIRUF4TDBnYmVTSGxhNEFaTm9TVjlZbEhNYy1IMXFQYzBxbW42YzdFYnJrRW9yNjVUWXh2bXhjSk9DSEtFcEJYblprQTIyQXh4bkxGei1Xc2ZuQ0RrUnF4MTBWWVREaFFVdjhKRDBCbVA1Ykd3?oc=5",
-      "date": "Fri, 18 Dec 2026 07:12:23 GMT",
-      "source": "Reuters",
-      "description": "豪ウールワース、サイバー攻撃から10日 供給網の復旧に苦戦 Reuters"
-    },
-    {
-      "title": "豪ウールワース、サイバー攻撃から10日 供給網の復旧に苦戦（ロイター） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kaXlYdDNYamloVzc3WmtQandGVXJNSkdzY0FTdU0xZU9EWFNmajFqck5zUnhmcDVfTHZPNDlVX0ZVRV9tUXdvemlSeEpMcXRzUnhMb280ZHhIZzVtOFBHZXlZX0JJZmdkWktNUGhVVGVpVS1qZkYwcEFNMDE1WG8?oc=5",
-      "date": "Fri, 18 Dec 2026 07:08:25 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "豪ウールワース、サイバー攻撃から10日 供給網の復旧に苦戦（ロイター） Yahoo!ニュース"
-    },
-    {
-      "title": "豪ウールワース、サイバー攻撃から10日 供給網の復旧に苦戦 - ニューズウィーク日本版",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5McFRjSW1FS05tdkdLUkdPSEZMVUJKSnZCekRQaDFZRUQ1RXFTM24xRkJXYmFNVTlBa0I4ZDRCLWRsVGl2TmlZdHd2ellGVWdIaFNhQ19hWC1JQQ?oc=5",
-      "date": "Fri, 18 Dec 2026 07:08:00 GMT",
-      "source": "ニューズウィーク日本版",
-      "description": "豪ウールワース、サイバー攻撃から10日 供給網の復旧に苦戦 ニューズウィーク日本版"
+      "description": "JR東日本の「JRE ID」1.3万人分漏洩 えきねっとに不正アクセス 日本経済新聞"
     },
     {
       "title": "ドコモ、個人情報流出で1人1000円分のクオカード送付 - 毎日新聞",
@@ -191,11 +667,11 @@
       "description": "ドコモ、個人情報流出で1人1000円分のクオカード送付 毎日新聞"
     },
     {
-      "title": "「えきねっと」に不正アクセス、1万3336人分のJRE IDが漏えい ログイン方法も一時変更（アスキー） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PaUxDdzFCNzBkVkJnYjdZU2ZMN25wdG93OE8zNEx2SmQybW5pX21ETDFOd0dfNmtrUmRlNVdzd2dkbjRnYml6b1ZVOWg3Nm16T0dncVc3dHNyLUZobjdYZUd1T3JKcktFMnV5SUtubmV0czIyWmxJQm9BaGpIT2c?oc=5",
+      "title": "「えきねっと」に不正アクセス、1万3336人分のJRE IDが漏えい ログイン方法も一時変更 - 週刊アスキー",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2b3pBTFUyN0g1TjVmMkhDb0dPLThCMTJmWXV4c0VfZEFud0k2d1JGZjJPM1Bwa3hxcFNkY2pnZWhEVGp4Vk5Ha1Z0QmpJd3ZpdW9wbjN3SkNCd25FLVE?oc=5",
       "date": "Fri, 18 Dec 2026 07:05:00 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "「えきねっと」に不正アクセス、1万3336人分のJRE IDが漏えい ログイン方法も一時変更（アスキー） Yahoo!ニュース"
+      "source": "週刊アスキー",
+      "description": "「えきねっと」に不正アクセス、1万3336人分のJRE IDが漏えい ログイン方法も一時変更 週刊アスキー"
     },
     {
       "title": "チームスピリット[4397]：不正アクセスによる情報漏えいに関する調査の状況と再発防止策について（続報） 2026年12月18日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
@@ -203,13 +679,6 @@
       "date": "Fri, 18 Dec 2026 07:00:00 GMT",
       "source": "日本経済新聞",
       "description": "チームスピリット[4397]：不正アクセスによる情報漏えいに関する調査の状況と再発防止策について（続報） 2026年12月18日(適時開示) ：日経会社情報DIGITAL 日本経済新聞"
-    },
-    {
-      "title": "サイバー攻撃対策 官民連携で対策強化 山梨 - NHKニュース",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwNXpPZUNHUXdXMXhQVlFGcmR4MUo1cVFmMDRqdjc0UEMtZGdHY0labjNLejRJdnJYN0dJemZCTmtHMFkwbW5CM1ZSV1BJaHNpWE1QU1FGTVJuTUd5TEZJ?oc=5",
-      "date": "Fri, 18 Dec 2026 06:59:03 GMT",
-      "source": "NHKニュース",
-      "description": "サイバー攻撃対策 官民連携で対策強化 山梨 NHKニュース"
     },
     {
       "title": "「岡山県森林クラウド」の利用停止 不正アクセスの影響 （KSB瀬戸内海放送） - Yahoo!ニュース",
@@ -233,25 +702,11 @@
       "description": "求人サービスのエン、開発環境に不正アクセス 約22万件の個人情報が漏えいのおそれ 過去の本番データが残っていた ASCII.jp"
     },
     {
-      "title": "厚生労働省の介護関連システムにサイバー攻撃、384のIDで不正アクセスを確認 介護報酬の振込口座変更申請の形跡も、8システムが停止|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOazRTUzZZcGFiZ3FCLTNVTFZnSzJsOTRPem1hS3FLRklHME1TbVlIdzBrQVNTNGdYQUJxZEhpODdCcW9rcG5hZHBIT3N4QlYyU1dDcnpreGxPa3dhbUNuaFJNVmxUQWxGWGR1elF3NWZVd3BLSUxrenpULW51RHdObHcxRDhJNFVQaUV2eWg4N2w3TU5PN05Da1FnYWRSSnBKYU1FdFlSeEJ0V1hQRFJkVHlLMkdaZlZZUXdTZmt1ZGpqbTkwLXc?oc=5",
-      "date": "Fri, 18 Dec 2026 06:42:25 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "厚生労働省の介護関連システムにサイバー攻撃、384のIDで不正アクセスを確認 介護報酬の振込口座変更申請の形跡も、8システムが停止|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
-    },
-    {
       "title": "お知らせ：CyberNewsFlash「PHPにおける複数の脆弱性（CVE-2026-151113など）について」",
       "link": "https://www.jpcert.or.jp/newsflash/2026121801.html",
       "date": "2026-12-18T15:40+09:00",
       "source": "JPCERT/CC",
       "description": ""
-    },
-    {
-      "title": "年末年始のサイバー攻撃に警戒を 国家サイバー統括室らが注意喚起 - ABEMA",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM09vQUdGS09tV3QzSnUyU2FhMTdOWnFuNGpYb1U4RnRWSWNqSFdmUDl4WXJpVENxRG9lZTZ5S09ha2JWbktGNWJFR2FFNmNUZUJfZDJWZW5CNkJMRUNjMnltRk5CeDhpU2RWUEJ4dG9pNGxiV0tfN05OSWR1RWNyQ3F2cEZYdFVtcnNhcWtDakZ0a01JVW1BSzdESS1LQjBRVHhqU29RbjJ1NW8zc1lFRThZMWFOMmVrV2ZSM0J0U1NPZE1EY1UxQnpNNzUxRVY5NndIeEw0cFhXR0lKQmlfNVgwU0VWNml5?oc=5",
-      "date": "Fri, 18 Dec 2026 06:31:53 GMT",
-      "source": "ABEMA",
-      "description": "年末年始のサイバー攻撃に警戒を 国家サイバー統括室らが注意喚起 ABEMA"
     },
     {
       "title": "ドコモ不正アクセス 見舞金1000円分のプリペイドカード送付へ - NHKニュース",
@@ -268,32 +723,11 @@
       "description": ""
     },
     {
-      "title": "山口銀行、もみじ銀行、北九州銀行で顧客情報漏えいのおそれ 提携先のSBIネオバンキングシステムに不正アクセス - ASCII.jp",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yTU1EZ2tvamlFbjFrMVZteUJyMHZyNFBkd2RsaTNIcFFnUWVENFRNVGdBdkkwU3lCQklPZ3kxalpPRXNmMGpERFJSeWVZcmh1OXlXYg?oc=5",
+      "title": "山口銀行、もみじ銀行、北九州銀行で顧客情報漏えいのおそれ 提携先のSBIネオバンキングシステムに不正アクセス（アスキー） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBabnY3QVdtNTg2aUZjNEx4YjZXTEJTam1KRUhfemFYdjNaQkIyaHgyaFVrdkxncWxVamV5TjNXM0d5TFdqVlJuMWlFT0xUSGQ4Uk1Lc1p6TkZJZ1A5a1lLWm0yUVNUQm1WdlpseVJPNUlIUnkxb0RiS2FyaV93ZFE?oc=5",
       "date": "Fri, 18 Dec 2026 06:30:00 GMT",
-      "source": "ASCII.jp",
-      "description": "山口銀行、もみじ銀行、北九州銀行で顧客情報漏えいのおそれ 提携先のSBIネオバンキングシステムに不正アクセス ASCII.jp"
-    },
-    {
-      "title": "ローソン銀行「ぽんたまATM」とATMスタンプカードのシステムに不正アクセス Pontaポイント付与など5サービスを停止 - 株式会社アクト",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xRklYS1FIa2xabFRCMVJjQWZjNUZfTlZUQ1FpcVdCWEYyUjVfaWF6UUpjMmVjOFZfbm9WZEtsd3JsQk5Va0JBZQ?oc=5",
-      "date": "Fri, 18 Dec 2026 06:29:53 GMT",
-      "source": "株式会社アクト",
-      "description": "ローソン銀行「ぽんたまATM」とATMスタンプカードのシステムに不正アクセス Pontaポイント付与など5サービスを停止 株式会社アクト"
-    },
-    {
-      "title": "「プレミアムバンダイ」のイベント会場受取機能で委託先に不正アクセス 最大4万1807人の会員IDや生年月日が漏えい - 株式会社アクト",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAtQ0IxSU1GWFlNTjhwdkVLQU9uVC1iajMteXl3a1V1a0xQZm5qTXFIeXdHVWcxTklaaTh3aG5mRnhWUUFBMkctdQ?oc=5",
-      "date": "Fri, 18 Dec 2026 06:29:40 GMT",
-      "source": "株式会社アクト",
-      "description": "「プレミアムバンダイ」のイベント会場受取機能で委託先に不正アクセス 最大4万1807人の会員IDや生年月日が漏えい 株式会社アクト"
-    },
-    {
-      "title": "厚労省委託事業の予約システム「リザエン」に不正アクセス 992人分漏えい - 株式会社アクト",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBvVU1mc05ld3hnaGlzMGJBZDJIR3R1MTIzZGRaUHF2MUZKeGRIaU13Mi0wN0F1OWkzNmVPUW4telFXTHV5cmpvOQ?oc=5",
-      "date": "Fri, 18 Dec 2026 06:29:27 GMT",
-      "source": "株式会社アクト",
-      "description": "厚労省委託事業の予約システム「リザエン」に不正アクセス 992人分漏えい 株式会社アクト"
+      "source": "Yahoo!ニュース",
+      "description": "山口銀行、もみじ銀行、北九州銀行で顧客情報漏えいのおそれ 提携先のSBIネオバンキングシステムに不正アクセス（アスキー） Yahoo!ニュース"
     },
     {
       "title": "不正アクセス急増で「自衛策」 パスワード手帳が人気、重要書類の紙保存 - 北海道新聞デジタル",
@@ -301,13 +735,6 @@
       "date": "Fri, 18 Dec 2026 06:29:15 GMT",
       "source": "北海道新聞デジタル",
       "description": "不正アクセス急増で「自衛策」 パスワード手帳が人気、重要書類の紙保存 北海道新聞デジタル"
-    },
-    {
-      "title": "NTT西日本の大学向け「証明書発行サービス」に不正アクセス 9大学・約12万人分の成績証明書などのPDFの一部が漏えい - 株式会社アクト",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTSUFfeFdYQy1teTZwX2JTNWh5bGNZQ0kyZC1tTk90Y3JsTlFVYXB1QmFIeG4yQi1MSGc1ajFHc2R6RzJxZktNNA?oc=5",
-      "date": "Fri, 18 Dec 2026 06:29:13 GMT",
-      "source": "株式会社アクト",
-      "description": "NTT西日本の大学向け「証明書発行サービス」に不正アクセス 9大学・約12万人分の成績証明書などのPDFの一部が漏えい 株式会社アクト"
     },
     {
       "title": "明光ネットワークジャパン子会社「Japany」に不正アクセス 3万人分漏えいか - 株式会社アクト",
@@ -359,18 +786,11 @@
       "description": "外為どっとコムで再び不正アクセス、FX積立・CFDなど4サービスを一時停止中 対象口座の個人情報への影響を調査 合同会社ロケットボーイズ"
     },
     {
-      "title": "サバンネットで個人情報流出、APIキー窃取で不正アクセス - Chosunbiz",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TXzVzV09tSk9hcWQzZVAyUTJ0SERYSjVRbU1QbkNyX3Jpc2VoTzU0OGNVSG5BX2liQ3JhX1BXdENRS3dYZHhVZWxYR3YycUtJcHdOcmhIS2MzRGNSdWZVRzhNWUQzLVlpRVJfTVFTeDlSYkhrM2lyZUFR0gGOAUFVX3lxTE9PV3E0djFaa2N1dWxlenVEcW5SNkZfZnowMU45QmpCVUN2WXV5cVhCS1NkRFdzdUNwTWMzWVRTc001cW1qZkNaemx5RmxHX2dPUTNycDBIYkhoNFdkN19YYm9jM0hOQXliLVBsUHJsR0xrbndlYlI5UnpaNllubUEyVEo2d0tnX1Y5NFNPN1E?oc=5",
-      "date": "Fri, 18 Dec 2026 06:05:00 GMT",
-      "source": "Chosunbiz",
-      "description": "サバンネットで個人情報流出、APIキー窃取で不正アクセス Chosunbiz"
-    },
-    {
-      "title": "不正アクセス、年末年始の対策を - 日刊薬業",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA4ajY1Wk5lTmlrTXJPbVY3OVZCbUFOY3VoWDZxZURESzRxbTdaRnpFbEtJV0llNWNRT1VGTkFQQ2FHekRNWFdQTg?oc=5",
-      "date": "Fri, 18 Dec 2026 05:52:08 GMT",
-      "source": "日刊薬業",
-      "description": "不正アクセス、年末年始の対策を 日刊薬業"
+      "title": "NTTドコモ 不正アクセスうけ対象顧客に1000円分クオカードを送付へ - テレ朝NEWS",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WNEl6eFVGR3NrVnZNV1BWLXRmZ0lYcUZ1TGc0aHR5M056YlNnNEtDcmpJd0cxQXlaSFZfMVVIWVBYRk9uSjg4d3N2MVNRUS1GMW1DVHpzYWFBc2gtZFBkMS1jUTZ0R1ZUeU1XYkg5azJyUQ?oc=5",
+      "date": "Fri, 18 Dec 2026 06:05:38 GMT",
+      "source": "テレ朝NEWS",
+      "description": "NTTドコモ 不正アクセスうけ対象顧客に1000円分クオカードを送付へ テレ朝NEWS"
     },
     {
       "title": "「すだちくんメール」配信サーバーへの不正アクセスについて｜安心とくしま - 徳島県ホームページ",
@@ -394,13 +814,6 @@
       "description": "豪小売業界に広がるサイバー被害、共通の外部業者ヨットポに攻撃 Bloomberg.com"
     },
     {
-      "title": "自動車販売店向けのシステム事業のJCM、メールアドレス1万6,656件が漏洩 解約済みの「メール商人」に個人情報が残存、契約終了から約4カ月半後にサイバー攻撃|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYm9feHhWV2l2blJON3RsekNQcUNSRWJBWHE3VzZKaGVHYV9vUzFrNWpPekdyZnM0bjNXTFI3U0V0eTEzaE0xWDFUejhHdDFNUzhxR3haUlJWbU9mUVNpaVdLcWtCbG80azFMV2Etak9TcXd3WHQ5X1VOb2NuSW9RUTdsbU53dk9zdXc4MVdzM0hyWFl5MFJCQ2xNQTBfR3FHaWZDMi0yeVNWazdpSWc?oc=5",
-      "date": "Fri, 18 Dec 2026 05:29:48 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "自動車販売店向けのシステム事業のJCM、メールアドレス1万6,656件が漏洩 解約済みの「メール商人」に個人情報が残存、契約終了から約4カ月半後にサイバー攻撃|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
-    },
-    {
       "title": "SonicWall「SMA 1000」に認証回避の脆弱性 - すでに悪用か",
       "link": "https://www.security-next.com/194436",
       "date": "Fri, 18 Dec 2026 05:29:02 +0000",
@@ -415,39 +828,11 @@
       "description": "オプロ、メールアドレス2万180件の情報漏洩事案で最終報 アララへのSQLインジェクション攻撃が原因、Amazon SESへの移行と再委託先管理の強化を公表|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
     },
     {
-      "title": "〈中小企業の情報セキュリティ対策の実態〉上場企業の個人情報漏えいが過去最多のなか、大企業の情報流出の報道後も、中小企業の59.4％が情報セキュリティへの取り組みに「変化なし」 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56TUFrcWJGVXZtQUNURlZ5ejJpS2pCWlNEaDViZWVtMmt5bHhUZDdOYk1DTUdPMXdqck5NSVIzcTRTZGtFU2ZaRFhvYXpXRlY5Vl9IaFFNTFdJVUJPY1V1SkpWQmgzT292bjVjbGE4cEZNWm13X0REWA?oc=5",
-      "date": "Fri, 18 Dec 2026 05:15:16 GMT",
-      "source": "ニコニコニュース",
-      "description": "〈中小企業の情報セキュリティ対策の実態〉上場企業の個人情報漏えいが過去最多のなか、大企業の情報流出の報道後も、中小企業の59.4％が情報セキュリティへの取り組みに「変化なし」 ニコニコニュース"
-    },
-    {
       "title": "委託事業に係る不正アクセスによる個人情報の漏えいについて - 厚生労働省",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1naWZmdG05Q0NtUUpmNWsxZmxMaVZEY25nZkFFazR2OTFjaVRtb3B4ZEctZXdUSlZ2NTc1SnhZRkM3RjVpZDAteU5hWGdwY2RnZGRBb0lpMHo?oc=5",
       "date": "Fri, 18 Dec 2026 05:09:46 GMT",
       "source": "厚生労働省",
       "description": "委託事業に係る不正アクセスによる個人情報の漏えいについて 厚生労働省"
-    },
-    {
-      "title": "総務省 サイバー攻撃への対策取りまとめ案公表 攻撃力の弱体化の取り組み強化 - テレ朝NEWS",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UbkFCNVJBdVVDYkN1cDN4OWk5blpWNkxGdlpFMkpzQ1RhX29NY0huc3dQMjBnMDdYcUU4NnBDalBneGs3alFwMDFma1hhUEVsVVBaRm8tSzdwSmFQdS1DbHdHNUpDR1RqY19GMFZoeV9kdw?oc=5",
-      "date": "Fri, 18 Dec 2026 05:00:59 GMT",
-      "source": "テレ朝NEWS",
-      "description": "総務省 サイバー攻撃への対策取りまとめ案公表 攻撃力の弱体化の取り組み強化 テレ朝NEWS"
-    },
-    {
-      "title": "総務省 サイバー攻撃への対策取りまとめ案公表 攻撃力の弱体化の取り組み強化｜Quebee キュエビー - QAB 琉球朝日放送",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zVm0ycU1ocE1HeWkxQmRBbmgwSHhEcTJIZjcwM1VueUF6WVVmZ0hfeWc2c1kwUktkd0Q4Si1lbWhnMUhGWkoxd1NhaHZZWXZNOE1Za3AxWlY?oc=5",
-      "date": "Fri, 18 Dec 2026 05:00:59 GMT",
-      "source": "QAB 琉球朝日放送",
-      "description": "総務省 サイバー攻撃への対策取りまとめ案公表 攻撃力の弱体化の取り組み強化｜Quebee キュエビー QAB 琉球朝日放送"
-    },
-    {
-      "title": "米損保大手オールステート、AIを使ったサイバー攻撃が数週間続いたと公表 防御のためシステムを順次停止、保険料の支払いや新規契約に影響|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZklQZzBOMlh6X1luMkR3OGVTTzktemlaS0duX2JPdkFhMjBGb1FsWmNiclAyblo4UnJkVHVOQzVPRXZ5bHZ3V2FwNVBneWFrUHBWeVFjV1RNbGQ4OTBtMExCVi1VaVJtV0EwdjdzM1BNUkItdDZyb3lveVk3bjQ3akphckhoQS04UlkwMkNRTEE2MlFNYjVPUk1JeDhMalc2Tk1ZWDF2clE0RHBIeWwwVS16LXE?oc=5",
-      "date": "Fri, 18 Dec 2026 05:00:14 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "米損保大手オールステート、AIを使ったサイバー攻撃が数週間続いたと公表 防御のためシステムを順次停止、保険料の支払いや新規契約に影響|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
     },
     {
       "title": "明光ネットワークジャパン[4668]：当社連結子会社における不正アクセスによる個人情報漏えいに関するお知らせ 2026年12月18日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
@@ -457,18 +842,11 @@
       "description": "明光ネットワークジャパン[4668]：当社連結子会社における不正アクセスによる個人情報漏えいに関するお知らせ 2026年12月18日(適時開示) ：日経会社情報DIGITAL 日本経済新聞"
     },
     {
-      "title": "年末年始は「サービスを止める」 相次ぐサイバー攻撃受け「計画停止」広がる - ITmedia",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VOW9WazJEQ29jc3dGWWI3T29vZWxEU3p5Z3d4WTB4eG1MNXhtU0pxVXczMDJTWUNldjNvSFpzWHdfS2lhNFhzLVFXYnJNWTJudklYRXY5Q3lJMlB2a3dLUlAxbkdfVzJZeVE?oc=5",
-      "date": "Fri, 18 Dec 2026 04:55:19 GMT",
-      "source": "ITmedia",
-      "description": "年末年始は「サービスを止める」 相次ぐサイバー攻撃受け「計画停止」広がる ITmedia"
-    },
-    {
-      "title": "アプリ委託先のシステムに不正アクセス…山口銀行など3銀行の顧客情報が流出の可能性（ＫＲＹ山口放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yNm15T0FETmZEb2pTM2tPa2tWa3ZDWmwtNjd4SGl0eXp1ZXNIdGRXRmdfaWd2ZkU1MlR1a1drdk10VXdWbjN2M1ZPUHJDbTZTcW5qamtOUF9Gb1Q4cUZDV280ZEVzRlE2WkRpdjRzU2R4aWJpenBIbHFmQl9BVjg?oc=5",
+      "title": "アプリ委託先のシステムに不正アクセス…山口銀行など3銀行の顧客情報が流出の可能性 - 日テレNEWS NNN",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZloyQzBIdVBhRDhjZFhaVjB3SzBCa005NUpmSTY4U2oyOFJXenRoUnlDLUJ6bVdZYUFPSy12QUhkVl8zeUUtbUR4M3BlblZrZTE0WFFaVWpyY04xWkNjQUY5U3ljMU1tcjh2OHlCVTdNZGVaU3JlSDlnRkVNZ25STkVJRnNQc2s?oc=5",
       "date": "Fri, 18 Dec 2026 04:55:00 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "アプリ委託先のシステムに不正アクセス…山口銀行など3銀行の顧客情報が流出の可能性（ＫＲＹ山口放送） Yahoo!ニュース"
+      "source": "日テレNEWS NNN",
+      "description": "アプリ委託先のシステムに不正アクセス…山口銀行など3銀行の顧客情報が流出の可能性 日テレNEWS NNN"
     },
     {
       "title": "【速報】大阪ガス不正アクセス問題で“個人情報の漏えい”確認 法人向けサービスの顧客情報など1816件流出（読売テレビ） - Yahoo!ニュース",
@@ -476,13 +854,6 @@
       "date": "Fri, 18 Dec 2026 04:37:08 GMT",
       "source": "Yahoo!ニュース",
       "description": "【速報】大阪ガス不正アクセス問題で“個人情報の漏えい”確認 法人向けサービスの顧客情報など1816件流出（読売テレビ） Yahoo!ニュース"
-    },
-    {
-      "title": "アクア（AQUA）にサイバー攻撃、コインランドリーのキャッシュレス決済や売上管理が停止 12月22日の復旧を目指す - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM3dMM00wZ040ekk5eXczV0Qxd05QYW5VSUJIeC1ucWNpOEswZDdnWUhQaDhqcmtya25VWmF1X0xHWmt6NC0wSHBDN0pVQTN0dnAtdXh6U1U1NVB5V2NISzNWdEwxSHNrUTZwU0pJWi1ueTRUOVp4VFIwWFVUWDJReXJmMWZ1X0VoTlJtM29OMzlZUzV3aEYyVUQ4TTByZkx0by12VkV0Y1FOdFFfemdOY2lzMV82dw?oc=5",
-      "date": "Fri, 18 Dec 2026 04:30:57 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "アクア（AQUA）にサイバー攻撃、コインランドリーのキャッシュレス決済や売上管理が停止 12月22日の復旧を目指す 合同会社ロケットボーイズ"
     },
     {
       "title": "購入済み金券が不正利用された可能性 ベネフィット・ステーションで情報流出（アスキー） - Yahoo!ニュース",
@@ -497,13 +868,6 @@
       "date": "Fri, 18 Dec 2026 04:30:00 GMT",
       "source": "ASCII.jp",
       "description": "購入済み金券が不正利用された可能性 ベネフィット・ステーションで情報流出 ASCII.jp"
-    },
-    {
-      "title": "年末年始、サイバー攻撃に警戒を 担当相、企業へ呼びかけ - サンスポ",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SRUY1MnAzY1RtTEQtblZjQ04xMTFHRHo5NXdVbndjcHRpLUdUNVNXRF9qRG9MaWhXckh1eENLR05QdG44UlR3V2I4V2pQZm9fMlNEVnU4cDBlaDBFZktTZXV1aGdMUE50Y1JjQ3k5MWxFdWRPNFE?oc=5",
-      "date": "Fri, 18 Dec 2026 04:13:16 GMT",
-      "source": "サンスポ",
-      "description": "年末年始、サイバー攻撃に警戒を 担当相、企業へ呼びかけ サンスポ"
     },
     {
       "title": "米メットライフにサイバー攻撃、団体保険ポータルで情報漏洩を公表 米国の保険・年金業界で相次ぐインシデント - 合同会社ロケットボーイズ",
@@ -527,13 +891,6 @@
       "description": "大企業の情報流出が相次ぐも、中小企業の約6割がセキュリティ対策に「変化なし」 マイナビニュース"
     },
     {
-      "title": "ドコモ、顧客情報流出で見舞金 1000円分のQUOカード 共同通信報道 - 千葉テレビ放送株式会社",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YVUhlSjBOVHQ0VEdueXBaNDZHNENET084aThzazZSNU5MQmR6WXZ2STdQUjMxVktCQWdPNVJSYkNsamJYVWsyTDVkcElTU1I3TktlVldNZzF0QnhRMkdR?oc=5",
-      "date": "Fri, 18 Dec 2026 03:57:18 GMT",
-      "source": "千葉テレビ放送株式会社",
-      "description": "ドコモ、顧客情報流出で見舞金 1000円分のQUOカード 共同通信報道 千葉テレビ放送株式会社"
-    },
-    {
       "title": "名鉄観光サービスの個人情報漏えい、岐阜県主催イベントでも情報漏れの可能性 - 47NEWS",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9OalptR2VGdDdtUjJVOExIWlEtMjdjN19JUUwzVWZpSTRHLVpoNFNnS2k2WTR0NDhGbkUxeXJXY1pCUlFFOEpkSVhsdw?oc=5",
       "date": "Fri, 18 Dec 2026 03:47:08 GMT",
@@ -541,11 +898,11 @@
       "description": "名鉄観光サービスの個人情報漏えい、岐阜県主催イベントでも情報漏れの可能性 47NEWS"
     },
     {
-      "title": "ドコモ、顧客情報流出で見舞金 1000円分のQUOカード 共同通信報道 - CNET Japan",
+      "title": "ドコモ、顧客情報流出で見舞金 1000円分のQUOカード 共同通信報道 - CNET",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wRk9KaDRxWTRMVnpYNFhVQkZUOXVob1RQV285YjFuLVpmem53SEVRQU82UWJhUU1OMDJKcnN3aHVubFJ0by1aYTRaUzdxUmk3ZWc?oc=5",
       "date": "Fri, 18 Dec 2026 03:40:00 GMT",
-      "source": "CNET Japan",
-      "description": "ドコモ、顧客情報流出で見舞金 1000円分のQUOカード 共同通信報道 CNET Japan"
+      "source": "CNET",
+      "description": "ドコモ、顧客情報流出で見舞金 1000円分のQUOカード 共同通信報道 CNET"
     },
     {
       "title": "香港で情報漏洩止まらず、12月中旬の被害まとめ - 香港BS",
@@ -555,39 +912,11 @@
       "description": "香港で情報漏洩止まらず、12月中旬の被害まとめ 香港BS"
     },
     {
-      "title": "富山県の地域決済アプリ「TOYAMA ONE Wallet（トヤマワンウォレット）」が全面停止、累計登録者6万6,769人・加盟店2,362店舗 フェリカポケットマーケティングへのサイバー攻撃の影響|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeFZ5eGxtdEMwdFAtMW5PN3BnZW5WS3FZbWh0WmdRaHFEbVhTdkdXWDdxa2c5Rk1VZnlSbjJrYjIwZmZzV1U2WE43Y2ZKcHpibVFadFJfNzdEZTY5aktfVW1JVWx2ekFxanAtRDNzQ2YwdzFhQTdPaWc3cFpnalBaMVhHT2txSHVMeWROdWZEOTVWRTd4Nnp1M2dSeFdCeWlYTXZQQnoxMW5zUU1TaWxBckwyN2s?oc=5",
-      "date": "Fri, 18 Dec 2026 03:32:33 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "富山県の地域決済アプリ「TOYAMA ONE Wallet（トヤマワンウォレット）」が全面停止、累計登録者6万6,769人・加盟店2,362店舗 フェリカポケットマーケティングへのサイバー攻撃の影響|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
-    },
-    {
       "title": "ドコモ、情報流出の個人に1000円分クオカード 1月末までに送付 - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fNGliNEQ1ZGp3eVdSLUJWV3RKR3FpZFBJanB2SHpTaHVlU2l4NkNGRXlReXFIZV9DZHF4UjdJT1JqaElqTU1lalhvb2tYZnJuRzFGb1pmSUwxNlE4Ry0wMkhJSHdQSkFMdlIyUA?oc=5",
       "date": "Fri, 18 Dec 2026 03:27:56 GMT",
       "source": "日本経済新聞",
       "description": "ドコモ、情報流出の個人に1000円分クオカード 1月末までに送付 日本経済新聞"
-    },
-    {
-      "title": "年末年始のサイバー攻撃に警戒を 国家サイバー統括室らが注意喚起 - Impress Watch",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2S2dXN09nZi1mZ3Z2anhyRERqaWlMNlM0Q1ExTVBvWGpFZzV6RnVaS0xMcHdoTVRTalZZbWRCbkZUbWdLeHhkNlVGS3ltX1o5U0VJSUtjYUJObEozbXYyNk1ZN0U?oc=5",
-      "date": "Fri, 18 Dec 2026 03:26:32 GMT",
-      "source": "Impress Watch",
-      "description": "年末年始のサイバー攻撃に警戒を 国家サイバー統括室らが注意喚起 Impress Watch"
-    },
-    {
-      "title": "1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UQTktcndDb1hnYW4zdDBHZFpheWpSWnhnSjJIQ1NZSGZWUmVjT09FU19JUVBWXzl2RnRxbTd5VUFfOHpnX0VKQmFoWHFXZVBDeFNwS2FGOEJQZVNVeFZNYkpn?oc=5",
-      "date": "Fri, 18 Dec 2026 03:20:00 GMT",
-      "source": "Infoseek",
-      "description": "1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を Infoseek"
-    },
-    {
-      "title": "米国約40州の失業保険事務所、サイバー攻撃の標的に - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVVZfVzl6N3VMRUgzVTFSSFVXbWctcTI2QWZKUUw1MEM1dHl4U2hWNHc0SlZQZ01tRmZBOU0tdWJUM005SWVYU05TVDItbEg1RXdHQ0pIZnVVMVRwZzlwTEw4UjIyR0pWRDFlQXpuZEI0SXJoLVUzQmptTHd0M0VaaWU0U1NsZUcyaVR4aUxoSEI1TlFPWGFjYg?oc=5",
-      "date": "Fri, 18 Dec 2026 03:19:00 GMT",
-      "source": "WSJ",
-      "description": "米国約40州の失業保険事務所、サイバー攻撃の標的に WSJ"
     },
     {
       "title": "共立女子大学・共立女子短期大学、学内ポータル「kyonet」へのサイバー攻撃で個人情報漏洩の恐れ 授業が休講、1日分の課題提出データなども消失|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
@@ -597,25 +926,11 @@
       "description": "共立女子大学・共立女子短期大学、学内ポータル「kyonet」へのサイバー攻撃で個人情報漏洩の恐れ 授業が休講、1日分の課題提出データなども消失|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
     },
     {
-      "title": "高度化するAI技術悪用で自治体へのサイバー攻撃に危機感 全国知事会が国に支援要請 「穴があってはいけない」 - au Webポータル",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84UTEtV0x4Qkc1SHBfNmpvNmwySWJ5dUNIOGJEV3R0YndjOW1WbUxTdkZ4Z2d4dXBydEZUN3NMX0trMC1UTnBWclFlSDFQN3hjc25XVVZpREZORFhBZVFmLVdHNDhrTnlCN0hkRWFn?oc=5",
-      "date": "Fri, 18 Dec 2026 03:08:21 GMT",
-      "source": "au Webポータル",
-      "description": "高度化するAI技術悪用で自治体へのサイバー攻撃に危機感 全国知事会が国に支援要請 「穴があってはいけない」 au Webポータル"
-    },
-    {
       "title": "ダークパターン対策協会、年末商戦期に向けて「個人情報漏洩の二次被害」注意喚起 - ECのミカタ",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NUXBfMk9KVEZnM1RSajN2VzJwQmx0YmY0NEV6MDl2b1BvaU5zZ0VYOXdpajA5dlYxWlhHa0w1ZF9kdU1ya041aWduQzJhNTBibHZvTDVpSE1lQQ?oc=5",
       "date": "Fri, 18 Dec 2026 03:00:00 GMT",
       "source": "ECのミカタ",
       "description": "ダークパターン対策協会、年末商戦期に向けて「個人情報漏洩の二次被害」注意喚起 ECのミカタ"
-    },
-    {
-      "title": "9大学の在学証明書など約12万人分流出 NTT西日本の発行サービスに不正アクセス - CNET Japan",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qbmhReVZTWGhCRTA3ZG0wYm5JbFFrLTI2MXhnVE9Dam92djVYRW92ZWVHZlpSaFBybTZxOTF2eURVZGRNdFBkcktUUUVpZTNLNGc?oc=5",
-      "date": "Fri, 18 Dec 2026 02:56:00 GMT",
-      "source": "CNET Japan",
-      "description": "9大学の在学証明書など約12万人分流出 NTT西日本の発行サービスに不正アクセス CNET Japan"
     },
     {
       "title": "防犯グッズ通販「ボディーガード」にサイバー攻撃、634名のクレジットカード情報漏洩の恐れ セキュリティコードも対象、公表まで132日|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
@@ -639,46 +954,11 @@
       "description": "プレミアムバンダイ、最大4万1,807人の情報漏洩 イベント会場受取機能の委託先に不正アクセス、会員IDや生年月日が流出 合同会社ロケットボーイズ"
     },
     {
-      "title": "アスクル株が大幅反発 5〜11月最終黒字、サイバー攻撃から利益回復 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GTzFLTHRKc1NHUDJpUWJjSzZYTy1KQlhNc3R6WXpkMHNocWJXcml0MmllTEdYNzJLRlptMGpQdjFoOTZkdllmaVU3RUh3UHhvX1JGWDNPYUdvZnpZZkxKMDF6cS1VQUtEcXAxWQ?oc=5",
-      "date": "Fri, 18 Dec 2026 02:30:48 GMT",
-      "source": "日本経済新聞",
-      "description": "アスクル株が大幅反発 5〜11月最終黒字、サイバー攻撃から利益回復 日本経済新聞"
-    },
-    {
-      "title": "【オーストラリア】サイバー攻撃、経済界がコロナ禍並み対応要求（NNA） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lWHc2M0NnazZ0UXhOOGdBd0xnbVhDYXlxZ1BYOGhQdkJsUFJaM2pMNy1yYVJrY1hYU1p1R1NWSERiNWZ4aVM0YkNOUjFzWmQ3d0F0R2xJcGtXMkw1aWZiSGJwTlZyRkhVNmYtSDR4SGRVYXNsc3JJZVpUOFk4TUU?oc=5",
-      "date": "Fri, 18 Dec 2026 02:30:37 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "【オーストラリア】サイバー攻撃、経済界がコロナ禍並み対応要求（NNA） Yahoo!ニュース"
-    },
-    {
-      "title": "ドコモ、不正アクセスで流出の顧客情報巡り見舞金 対象20万人にクオカード1000円分 - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QWHNaY0M1enB0R3RDWkhOZER5U1RDV3Y1YUJhRm16d0NpVjk4UWFjVlFWeXYxZHI3ai12enBRT3NOb0FaOURpWXJSTjg4bm1SbGNfbVBLOHJ2MERDdFdNQTJNeWZ3TGRiSXhsQTBQUzB1UFJi?oc=5",
-      "date": "Fri, 18 Dec 2026 02:26:00 GMT",
-      "source": "BigGo ファイナンス",
-      "description": "ドコモ、不正アクセスで流出の顧客情報巡り見舞金 対象20万人にクオカード1000円分 BigGo ファイナンス"
-    },
-    {
       "title": "「Node.js」に深刻なRCE脆弱性 - 早急に更新を",
       "link": "https://www.security-next.com/194426",
       "date": "Fri, 18 Dec 2026 02:19:21 +0000",
       "source": "Security NEXT",
       "description": "「JavaScript」の実行環境である「Node.js」に深刻な脆弱性が明らかとなった。開発チームは早急なアップデートを実施するよう呼びかけている。"
-    },
-    {
-      "title": "豪NAB、オンライン銀行サービスの障害解消－サイバー攻撃ではない - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcXNzR2JHRVFpbERqLU1mZm5kdDdoZ0F0SEtGMS1UTWJQZnlDMElUemg3VS1pV1d2TEhPUm9JOFBBUUdEemh5R2UxcXI1dktCY3hWWE4ya0U4RURwM2RjVDVGZWx1ZGptMWMwZTlpWG5yaVNOd252UlhscW9Qem5WRmc3cDFwa3JPaFoxMmlB?oc=5",
-      "date": "Fri, 18 Dec 2026 02:18:00 GMT",
-      "source": "Bloomberg",
-      "description": "豪NAB、オンライン銀行サービスの障害解消－サイバー攻撃ではない Bloomberg"
-    },
-    {
-      "title": "ドコモ、見舞金１人千円 不正アクセスで情報流出 - Howl.Link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8wdFEwYmw1X1ROa0lQY1lxZzJFRWthNVlQdVZfWGtjM1ozRng4ZzJsYk1zOUJvaEQ0Z1BR?oc=5",
-      "date": "Fri, 18 Dec 2026 02:17:59 GMT",
-      "source": "Howl.Link",
-      "description": "ドコモ、見舞金１人千円 不正アクセスで情報流出 Howl.Link"
     },
     {
       "title": "ドコモ、見舞金１人千円 不正アクセスで情報流出 | 全国のニュース - 福井新聞社",
@@ -688,18 +968,25 @@
       "description": "ドコモ、見舞金１人千円 不正アクセスで情報流出 | 全国のニュース 福井新聞社"
     },
     {
-      "title": "ドコモ、見舞金1人千円 不正アクセスで情報流出 - NEWSjp",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QY0xxZHA5SExUNlhjSFpsbTVkcHpjc1l1ZDI2QTA1OHdKSU83cFowbnNPUy1zWXhFMHJpY05BaGFfcDVTSXZPYVJkZktyUQ?oc=5",
-      "date": "Fri, 18 Dec 2026 02:16:03 GMT",
-      "source": "NEWSjp",
-      "description": "ドコモ、見舞金1人千円 不正アクセスで情報流出 NEWSjp"
-    },
-    {
       "title": "「macOS」にアップデート、200件超の脆弱性を修正",
       "link": "https://www.security-next.com/194391",
       "date": "Fri, 18 Dec 2026 02:13:34 +0000",
       "source": "Security NEXT",
       "description": "Appleは現地時間2026年12月14日、「macOS」のセキュリティアップデートを提供した。200件以上の脆弱性に対処している。"
+    },
+    {
+      "title": "ドコモ、情報流出の見舞金として１人千円 - 京都新聞デジタル",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZ0RPWl9JbmlxNWdfaXFqc0xRWlBJblJQVURlU09Rd0xXX0dlanF5V2V2Nk1yVURBRlFrcUxBektzeFhjT0hLSnU4UGgyTEd4NnVkTUlEMVlmSWc?oc=5",
+      "date": "Fri, 18 Dec 2026 02:10:30 GMT",
+      "source": "京都新聞デジタル",
+      "description": "ドコモ、情報流出の見舞金として１人千円 京都新聞デジタル"
+    },
+    {
+      "title": "ドコモ、情報流出の見舞金として１人千円 - 沖縄タイムス社",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMSFMzajRyMG5aLUt4aTc0V195dlN1OHRPNzFsbThPTlU2eHBja1g3R2ZkOTdmaVo2b05VMmp4RW15T0RERzFLb3M4VnNReFMzbWlpaG5Sbk5ibHpxakE?oc=5",
+      "date": "Fri, 18 Dec 2026 02:10:30 GMT",
+      "source": "沖縄タイムス社",
+      "description": "ドコモ、情報流出の見舞金として１人千円 沖縄タイムス社"
     },
     {
       "title": "【速報】ドコモ、情報流出の見舞金として1人千円 - 47NEWS",
@@ -716,25 +1003,11 @@
       "description": "ドコモ、情報流出の見舞金として１人千円 京都新聞デジタル"
     },
     {
-      "title": "ドコモ、情報流出の見舞金として１人千円 - 沖縄タイムス社",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMSFMzajRyMG5aLUt4aTc0V195dlN1OHRPNzFsbThPTlU2eHBja1g3R2ZkOTdmaVo2b05VMmp4RW15T0RERzFLb3M4VnNReFMzbWlpaG5Sbk5ibHpxakE?oc=5",
-      "date": "Fri, 18 Dec 2026 02:10:30 GMT",
-      "source": "沖縄タイムス社",
-      "description": "ドコモ、情報流出の見舞金として１人千円 沖縄タイムス社"
-    },
-    {
-      "title": "ドコモ、情報流出の見舞金として1人千円（共同通信） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10dTI4blE5eEYxaG54ek5yYTEwNTRUMGI4N1pqNHgxdzNKLWZqcTRUS18xSEFPWVh2MFRKSFNaTjZ5RlBpcFJnclpUZmtCSzZjNlYycVhPZnNWa05VY1JZdWJDUGRvdTE1NjByQWRQU040ZGNUb2Fnd2hVZkhfNmc?oc=5",
-      "date": "Fri, 18 Dec 2026 02:10:30 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "ドコモ、情報流出の見舞金として1人千円（共同通信） Yahoo!ニュース"
-    },
-    {
-      "title": "ドコモ、情報流出の見舞金として１人千円 - 徳島新聞デジタル",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKMS1aOFZvOVRfczdDaDR6OUMtbG5kdDVuVU9mZDdBVjZ5YWxyT1ZUNlY1UFQ0ZFVjazJIU3VSakNaejYtS3ZxUjZvdkRaVmkzMEU4SXBR?oc=5",
-      "date": "Fri, 18 Dec 2026 02:10:30 GMT",
-      "source": "徳島新聞デジタル",
-      "description": "ドコモ、情報流出の見舞金として１人千円 徳島新聞デジタル"
+      "title": "ドコモ、情報流出の見舞金として１人千円 - 佐賀新聞",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByYXpFSDhocUxHdXczMWFpRGlNTW1zMUhkc3ZzUFdUSUJHenNSN0o5OGVmeHdyQ2tMTVd3UlIwMTRVRFM5cDNaMEdxN0lZQ3dNXzVfTERR?oc=5",
+      "date": "Fri, 18 Dec 2026 02:10:00 GMT",
+      "source": "佐賀新聞",
+      "description": "ドコモ、情報流出の見舞金として１人千円 佐賀新聞"
     },
     {
       "title": "楽天証券の情報漏洩、片山金融相「不安解消へ真摯に対応を」 - 日本経済新聞",
@@ -765,32 +1038,18 @@
       "description": "大阪市、PDFの黒塗り処理に不備で障がい福祉関連2,060件の情報漏洩 複数人で確認するも秘匿情報が残存 合同会社ロケットボーイズ"
     },
     {
-      "title": "NTT西日本の証明書発行サービスに不正アクセス、9大学で約12万人の成績証明書などが漏えい 12月10日から停止 - テクノエッジ TechnoEdge",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jeGdvUnBiNmRTUkk1b0NRSG1UUDlIWC1wcUdfYmx5V2d2YWYzN0VveTlmYmlUMWw2QVI2S3lnZThSNjdoSDFQaDVxdFNOMW9DbU1PNEx1RG5Ed2h2VEw1UE0wZ2tLUjQ?oc=5",
+      "title": "山口ＦＧのスマホ向け口座アプリの委託システムに不正アクセス、サービス停止…氏名や口座番号など流出か - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yS0ZpaVBveDFvZGRQNTNwM19YR1NpM2RsR2hiR0NCMW5hQVdocXlCWkRnb2JKYTBiaXJ4ZGZJWHVISE90NnhzbTZRcE03TjloMGN1TXJIQjF3V1JtS2N6cmJ1VWdnTndEQnMwSmNUZlVGWm9QYW5XaEJpaHdBUkk?oc=5",
+      "date": "Fri, 18 Dec 2026 01:58:33 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "山口ＦＧのスマホ向け口座アプリの委託システムに不正アクセス、サービス停止…氏名や口座番号など流出か Yahoo!ニュース"
+    },
+    {
+      "title": "NTT西日本の証明書発行サービスに不正アクセス、9大学で約12万人の成績証明書などが漏えい 12月10日から停止 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TTWl6TWRSczhxTllEM2lHTWpZMFRoLVZ2WW1lNXhfME1Nc19HNVVUcUVLcFRrMUdtaDlvWjNjVGRDaXFiN0M4d3dCNHFnRklyOW91bTNZdWotR3RxM1p3eWk0NjZPY0FHSVZkRzdVT0hPLXVEYnp3N0ZhaWJPenc?oc=5",
       "date": "Fri, 18 Dec 2026 01:57:45 GMT",
-      "source": "テクノエッジ TechnoEdge",
-      "description": "NTT西日本の証明書発行サービスに不正アクセス、9大学で約12万人の成績証明書などが漏えい 12月10日から停止 テクノエッジ TechnoEdge"
-    },
-    {
-      "title": "米銀に対しAI駆使したサイバー攻撃 中国などの関与浮上 - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdklLY2Z6WXdObFpxTmZTODRGMGJTTGhLamRtT0hRR09ZNGdhNm13eTFzVndNcnVMYzk1NnVMUUlxdWkyTU5nN2hSc29pS2pPN2RoNU5xVGlnZWhpRUFhV3VUaDNINjdmV3BOOGs2WmFfVDhzOVdYMGlnMFM5eEpfMFNUaWg2bS1UNHpUTWpxMWZtS3dTSmJKTk5ieW9ROXZUU2FJUDY1OWVGQQ?oc=5",
-      "date": "Fri, 18 Dec 2026 01:55:00 GMT",
-      "source": "WSJ",
-      "description": "米銀に対しAI駆使したサイバー攻撃 中国などの関与浮上 WSJ"
-    },
-    {
-      "title": "WSJ日本版：米銀に対しAI駆使したサイバー攻撃 中国などの関与浮上 - 毎日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuN0owWnpzQUlIY0hUeEtfRjZRSmJwSlpwSXROZ1YwVVRFVi1QVDB2SHBBZXZqSjNyV25PYWNSV1ZjS0xGT3NkUWxOVTZZaXR5MndxNDQ3QmtkbjhQcWlGMWVSVktrN2RP?oc=5",
-      "date": "Fri, 18 Dec 2026 01:55:00 GMT",
-      "source": "毎日新聞",
-      "description": "WSJ日本版：米銀に対しAI駆使したサイバー攻撃 中国などの関与浮上 毎日新聞"
-    },
-    {
-      "title": "『ADの防御・バックアップだけで、ランサムウェアに備えられるか？』というテーマのウェビナーを開催（PR TIMES） - 毎日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54M29ITFlxT0ktRFl2NE5ZNTNyclVJazg5U2g1NEFsVHEyRnB4TDI3MExwQ09ETzZLM3gzOE9fQ0o4Smxabm1RRExUdWlyWHNPMFFJLS1WVTB6cC16bGtNWWI5ZUFpWkkt?oc=5",
-      "date": "Fri, 18 Dec 2026 01:53:23 GMT",
-      "source": "毎日新聞",
-      "description": "『ADの防御・バックアップだけで、ランサムウェアに備えられるか？』というテーマのウェビナーを開催（PR TIMES） 毎日新聞"
+      "source": "Yahoo!ニュース",
+      "description": "NTT西日本の証明書発行サービスに不正アクセス、9大学で約12万人の成績証明書などが漏えい 12月10日から停止 Yahoo!ニュース"
     },
     {
       "title": "ドコモ、顧客情報流出で20万人に見舞金 1千円分のクオカード - 朝日新聞",
@@ -814,11 +1073,11 @@
       "description": "高級時計「オメガ」の公式通販サイトに不正アクセス 2017～2021年の注文者の氏名や購入金額などが情報漏洩 合同会社ロケットボーイズ"
     },
     {
-      "title": "不正アクセス、年末年始の対策を＝古川担当相 - 時事通信ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50ejRUOW9xT1VKZ1U4MGNRSHRxRGdUWEZYTGVqM3dscWUyZUVrZHctRVlKbWI0cWE2UV9DUkJEdzJodGNxeWhXZGtmaFRfM1pkNEd6cQ?oc=5",
-      "date": "Fri, 18 Dec 2026 01:20:00 GMT",
-      "source": "時事通信ニュース",
-      "description": "不正アクセス、年末年始の対策を＝古川担当相 時事通信ニュース"
+      "title": "コナミ通販サイトに不正アクセス、224万件の顧客情報流出か 23年分の住所・購入履歴 - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VQ0tNcmJZc0VUVG1HUXpDOFlrZkEtei01UWZlWS1oR2JKeVhLUnpNamZzRnhrdE1BUEVQcU5sWU5LRzgwWWRnTmt2SG1Yd2UwV1ZHX3ZEaWFLTjFNS3ppSGh4SF9ncTFpUWI1cDA0MlpTRkt4?oc=5",
+      "date": "Fri, 18 Dec 2026 01:25:00 GMT",
+      "source": "BigGo ファイナンス",
+      "description": "コナミ通販サイトに不正アクセス、224万件の顧客情報流出か 23年分の住所・購入履歴 BigGo ファイナンス"
     },
     {
       "title": "不正アクセス、年末年始の対策を 古川担当相：時事ドットコム - 時事ドットコム",
@@ -828,32 +1087,11 @@
       "description": "不正アクセス、年末年始の対策を 古川担当相：時事ドットコム 時事ドットコム"
     },
     {
-      "title": "Viteの脆弱性「CVE-2026-140097」、CVE公開の14日前にサイバー攻撃への悪用の試みを観測 - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONG1XN1NxMkN3Z1pTemE4dkVwNkRjUjFjcFhBcTZpLXlEZlJ6ZUlpelR1UG5jNmZ1NVpTU3BDaTdua1JMckw3c29aTWpaOWo5QUFnU2dUOFVneFRocy1KZ3BLQjZFQ2h0WTlKYWRSaUE0blNmRnhxcVkwNFE2QTNLTnhlOUtPSlBEU1VnNTdzVVNGREk2Z0pjRG1kMGJBbDQ4djB0Z0VEWUc?oc=5",
-      "date": "Fri, 18 Dec 2026 01:00:46 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "Viteの脆弱性「CVE-2026-140097」、CVE公開の14日前にサイバー攻撃への悪用の試みを観測 合同会社ロケットボーイズ"
-    },
-    {
       "title": "個人情報流出で企業は何を問われる？個人情報保護法と裁判例から見る法的責任 - レバテック",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vcTM5THVLdkdrOXVydVJJZjlVNW9pUEVEWUV5SE0yU0tpR1pFXy1hWS1MZWhBZV95dVNNY2taVGZQa0gwWmM2VlFtT0E?oc=5",
       "date": "Fri, 18 Dec 2026 01:00:00 GMT",
       "source": "レバテック",
       "description": "個人情報流出で企業は何を問われる？個人情報保護法と裁判例から見る法的責任 レバテック"
-    },
-    {
-      "title": "【Q&Aで解説】ランサムウェアの侵入口「VPN」を網屋の「Verona」でふさぐ 少人数の情シス担当者でも運用を任せてゼロトラストへ - ITmedia",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYY0JpLUxhQ245Q0szdzJNcTRpanUydUR1elA5NU5BSWwzZWNsaHZKbERwaHI3R2I4b3JMdF9DbWZ1ZUNBOXVzLTFCcXZSVDNFZmNjX3V6YnZxWC1rZlNHN0xCM3ZwMFlkX1BsV1RiTTF4WDRQ?oc=5",
-      "date": "Fri, 18 Dec 2026 01:00:00 GMT",
-      "source": "ITmedia",
-      "description": "【Q&Aで解説】ランサムウェアの侵入口「VPN」を網屋の「Verona」でふさぐ 少人数の情シス担当者でも運用を任せてゼロトラストへ ITmedia"
-    },
-    {
-      "title": "アスクル中間期、前年のランサムウェア攻撃の影響で増収増益に - 通販通信ECMO",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11aFIzdUFEb25INkIwZTIzWlFRY0ROZ0s2dExzLW9peUF2NUVKdzloeWVOM2ZiYWRXeWJ3RWE5b0tRSGV2N3h5S01TVE5KWm9PdkdCOUt3?oc=5",
-      "date": "Fri, 18 Dec 2026 01:00:00 GMT",
-      "source": "通販通信ECMO",
-      "description": "アスクル中間期、前年のランサムウェア攻撃の影響で増収増益に 通販通信ECMO"
     },
     {
       "title": "JVN: SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性",
@@ -863,46 +1101,18 @@
       "description": "ソフトバンク株式会社が提供するAirターミナル6には、OSコマンドインジェクションの脆弱性が存在します。"
     },
     {
-      "title": "ドコモ、利用者情報流出に見舞金…クオカード１０００円分を来年１月末までに対象者に送付（読売新聞オンライン） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqQ1k3T1hWdTNvb1hNOWxmMm5BUWoxNGtOUEctejdCQ1dUYUd1WmJTSjB6ZENXekJMMWVUdldyQjBVQnd5RS1ubkFmdnBueTc0TmY3RmRZeTF0RzZGYkx1WXhjUEVqN3dvdTJjZTdyZVhsYzNoV3JJRDloZlJUVzQ?oc=5",
-      "date": "Fri, 18 Dec 2026 00:55:59 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "ドコモ、利用者情報流出に見舞金…クオカード１０００円分を来年１月末までに対象者に送付（読売新聞オンライン） Yahoo!ニュース"
-    },
-    {
-      "title": "コナミの通販サイトで顧客情報最大224万件流出の恐れ、23年分の住所と購入履歴が対象（ビジネス＋IT） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nb1I2RHhGcWRWTFU4UExTSVFUWmc4aktXYmpjY1F6Z3E4QmFFcHVKYUVNazNXTlN3VjVPTGpqcjdQaVdnZjJueVE0eU42dmk3UjVUY0V4bXlkR2JRVG00cFhPbUxhYUVJSENBQ1R4Si0wam1hVVBIR2ZtSHVvYlk?oc=5",
-      "date": "Fri, 18 Dec 2026 00:55:06 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "コナミの通販サイトで顧客情報最大224万件流出の恐れ、23年分の住所と購入履歴が対象（ビジネス＋IT） Yahoo!ニュース"
-    },
-    {
-      "title": "ドコモ 情報流出の対象者へ見舞金 クオカード1000円分を送付 (2026年12月18日掲載) - ライブドアニュース",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14aDBxdlJFUW10NDZqMHFKUU03OWNZS19nSldfZHVzWFRzZWhCd3dMT01lZUVUV1NGWExtV1pUTGpYZGhuMEVWOVhCOEw3V0lFaWhRRk42S1ZfZWJiRmc?oc=5",
+      "title": "ドコモ、利用者情報流出に見舞金…クオカード１０００円分を来年１月末までに対象者に送付 - 読売新聞",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fY09OYTZfMFlRSlhFckp1RG9JOE1QOWlZdzVHczVidlZhVkhUUHhLNzNEWnhDM09WSmgyeFc2dzdQRmdGOGhuY25HUFNWQkZJUWRjcTJLWlJEZ1RsS3V5X28wSnM?oc=5",
       "date": "Fri, 18 Dec 2026 00:55:00 GMT",
-      "source": "ライブドアニュース",
-      "description": "ドコモ 情報流出の対象者へ見舞金 クオカード1000円分を送付 (2026年12月18日掲載) ライブドアニュース"
+      "source": "読売新聞",
+      "description": "ドコモ、利用者情報流出に見舞金…クオカード１０００円分を来年１月末までに対象者に送付 読売新聞"
     },
     {
-      "title": "アスクル 6～11月期1.3億円の最終黒字に転換して着地、サイバー攻撃からの反動で - 日経CNBC online",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GRkljR0xkRlRtZGI0X2xUWmNfOS1EU3QweV83OWpnUU5iWmhWMlRVXzl2SXFaNXVBS1BqTGF5QldVcGZHSU1neGFkeGNLYWhGUUFwRg?oc=5",
-      "date": "Fri, 18 Dec 2026 00:53:29 GMT",
-      "source": "日経CNBC online",
-      "description": "アスクル 6～11月期1.3億円の最終黒字に転換して着地、サイバー攻撃からの反動で 日経CNBC online"
-    },
-    {
-      "title": "不動産証券化協会にサイバー攻撃、認定マスター資格更新対象者約4,800名分の個人情報が漏洩 受講者約600名分のレポートも流出|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZV84NzJCeHVRSWt3VE4yd0VldkJlbVY1TmFIU2M4MnA1TVdoVFFlV0FzelA2bXpjTXdQS255TFdOTFgyNEFTT0xQbHVsY2dnWjFBMlFSbzJWcWxsODBWVHhYRE5TN04zcEJPYnBQM21peFNxZDhPdkFwRzdtbHd4VHdzTWF1ZlNIU0NSa0dMdWFaNlZyMjlaT05ia19Iam91ejB6YTIyUEx5UQ?oc=5",
-      "date": "Fri, 18 Dec 2026 00:45:45 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "不動産証券化協会にサイバー攻撃、認定マスター資格更新対象者約4,800名分の個人情報が漏洩 受講者約600名分のレポートも流出|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
-    },
-    {
-      "title": "ビザスクにサイバー攻撃、国内外約6,900名の個人情報が漏洩した可能性が高い 262名の流出を確認、役職員・退職者約2,200名の氏名も流出|情報漏洩のニュース-セキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORFBhdkQwU1V2cldSbi1NWllvZjg5SmRRSTlGLUtTX3oxQmpXZ2ZCbENlanAyZlVGQ2VDNThjaEhGS093cEpKbTJHYUt3Q1FGeGNuYVluOEpMY1JITE1tRHlnbUs5SFNGR2tPNk1qUURsMXplaXhDblphZEZhVmhXejVxTVRsNFpJc3lhOW1JM1ZjUDExdTJoN2JURzYtRGtoWmZQR1RyZGlGRXM?oc=5",
-      "date": "Fri, 18 Dec 2026 00:31:33 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "ビザスクにサイバー攻撃、国内外約6,900名の個人情報が漏洩した可能性が高い 262名の流出を確認、役職員・退職者約2,200名の氏名も流出|情報漏洩のニュース-セキュリティ対策Lab 合同会社ロケットボーイズ"
+      "title": "証明書発行サービスへの不正アクセスに伴う本学在学生および卒業生への影響について - 成城大学",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jajFkSmpRT3Y0WGF5NDJ0ZG11OXczU1lZamVuOTVPN2g0aDItWlJ3eFJ0Q2ZQVThkaWtlTUNZSUowYjd5Q0ZiVDJIcWRBd1U4V1dEX1pIQl84THlxM3Rr?oc=5",
+      "date": "Fri, 18 Dec 2026 00:50:42 GMT",
+      "source": "成城大学",
+      "description": "証明書発行サービスへの不正アクセスに伴う本学在学生および卒業生への影響について 成城大学"
     },
     {
       "title": "宿泊予約管理システム「Check Inn」へのサイバー攻撃・個人情報漏洩のまとめ ほてる小栁津など20施設・施設ブランドが影響を公表、3施設で計1,033件の予約が対象|セキュリティ対策Lab - 合同会社ロケットボーイズ",
@@ -912,39 +1122,11 @@
       "description": "宿泊予約管理システム「Check Inn」へのサイバー攻撃・個人情報漏洩のまとめ ほてる小栁津など20施設・施設ブランドが影響を公表、3施設で計1,033件の予約が対象|セキュリティ対策Lab 合同会社ロケットボーイズ"
     },
     {
-      "title": "サッポロビール、グループWebサイトに不正アクセスの可能性 4サイトの停止続く - 株式会社アクト",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PTk5nOUVBZ2FvYXNmYXJZcnJPZFp0ZjIwcjNacE54WnpOcTU5c2JGOTh4TVNuMHZkSVZlS3BwX0tEamRrSUczSQ?oc=5",
-      "date": "Fri, 18 Dec 2026 00:27:56 GMT",
-      "source": "株式会社アクト",
-      "description": "サッポロビール、グループWebサイトに不正アクセスの可能性 4サイトの停止続く 株式会社アクト"
-    },
-    {
       "title": "宮崎銀行のみやぎんアプリで情報漏えい 委託先SBI系に不正アクセス - 株式会社アクト",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBadm42S0ZXc3dmMGU2NGFwdS1Pbl84dmlNcE9pSlhUbGU2WVdWV05kSlAwWEtYZFVYdXMxNlhmbmVSNEV2VFhFaw?oc=5",
       "date": "Fri, 18 Dec 2026 00:26:12 GMT",
       "source": "株式会社アクト",
       "description": "宮崎銀行のみやぎんアプリで情報漏えい 委託先SBI系に不正アクセス 株式会社アクト"
-    },
-    {
-      "title": "SBI系に不正アクセス、地銀5行がアプリ停止 口座番号や生年月日など流出 - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQckFxcDV1TDZRUkF2cVhXR09Cd1ZmTGYzN1RTbnJ2WW5QZk04NDB4WU85QUczVHdsXzdWYlg5T1hsa25wSC0xQVpFZk5HbUVfMFdQYkNXWTRKLUlQU2dBTVFIWWI5dHprLV9NOXhOSU94Z1ROaXc2RkFMeEN3bjc4a3NMVnNjYy1qcVJmampB?oc=5",
-      "date": "Fri, 18 Dec 2026 00:23:43 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "SBI系に不正アクセス、地銀5行がアプリ停止 口座番号や生年月日など流出 Yahoo!ニュース"
-    },
-    {
-      "title": "コナミスタイルに不正アクセス 2003年以降の顧客情報最大約224万件が流出か - 株式会社アクト",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5qcWxHN3A0RGoxdzRLSXFyZ0RDa0xubm4tWDJsN0poc1dIZTVMRDJJVzJwUmRkOVB2QkpRNm9UWV9POHh0cDRBLQ?oc=5",
-      "date": "Fri, 18 Dec 2026 00:22:08 GMT",
-      "source": "株式会社アクト",
-      "description": "コナミスタイルに不正アクセス 2003年以降の顧客情報最大約224万件が流出か 株式会社アクト"
-    },
-    {
-      "title": "ビデオリサーチにサイバー攻撃、視聴率などのデータ提供システム「VR-CIP」の全関連サービスを停止 情報漏洩の有無を調査 - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT2hwcGh2WU5GWmtMQndaSjY0QmRzRFJZQ21TeEMyZDBweng3WkMzQUF5bE9IUk11LUNabUtIR2E3a1ctSnMyd0hQRmp3QmNMY0tpMDlUQW5WSnRZbkN3bGdqTWZobkJpN095THN0My0tMkJhcjFmM2ZmUWx0ekUtQ0VCOXliWTI3YVdZNEpwNlhHNkw0MWtaM3hBNXNsYzlEOFBjcWFtRkU3LVJXUF8w?oc=5",
-      "date": "Fri, 18 Dec 2026 00:15:54 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "ビデオリサーチにサイバー攻撃、視聴率などのデータ提供システム「VR-CIP」の全関連サービスを停止 情報漏洩の有無を調査 合同会社ロケットボーイズ"
     },
     {
       "title": "「VMware ESX」など複数製品にクリティカル脆弱性 - 修正版公開",
@@ -961,27 +1143,6 @@
       "description": "NTTタウンページ、14万2,126件の情報漏洩を受けアララ「repica」の利用を終了 新たなメール配信サービスへ移行 合同会社ロケットボーイズ"
     },
     {
-      "title": "『ADの防御・バックアップだけで、ランサムウェアに備えられるか？』というテーマのウェビナーを開催 - PR EDGE",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE16ZTdLeEhBSWFVdm9aQXktNUtnZDZJRktNNDVmNlJZdEZDbDc5MzhZNTRaeG1KdDhwYnkyb0J1WlZndw?oc=5",
-      "date": "Fri, 18 Dec 2026 00:00:01 GMT",
-      "source": "PR EDGE",
-      "description": "『ADの防御・バックアップだけで、ランサムウェアに備えられるか？』というテーマのウェビナーを開催 PR EDGE"
-    },
-    {
-      "title": "AIを活用したサイバー攻撃はどのように動作するのか テスト環境で検証 - ASCII.jp",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxLXdwS194VlRDTGdyOHYzNGpWZ2NneWphVWhjVGJ5TzVNNFZOcjlUcWlfUm9xSmtQbHE2ZHVQR01kRmVxVWQ2YUdaMTRKMGtIalRRVg?oc=5",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "source": "ASCII.jp",
-      "description": "AIを活用したサイバー攻撃はどのように動作するのか テスト環境で検証 ASCII.jp"
-    },
-    {
-      "title": "AIエージェントの時代。Muse・サイバー攻撃・革ジャン問題 2026年を振り返る【1】 - Impress Watch",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15UktrN0thajVhS0ZmRjRoLXpaV0RsbWMtVDhvZ1BFX2JDWmpSSkZnQ2tlSDZPQUJwa0JrNllES3pTcTYwa3pFU1VBYXJETWtNZlVFYVhWUVJCcmVDRUg5TC1KLVJSQXpMVkJV?oc=5",
-      "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "source": "Impress Watch",
-      "description": "AIエージェントの時代。Muse・サイバー攻撃・革ジャン問題 2026年を振り返る【1】 Impress Watch"
-    },
-    {
       "title": "JVN: Siemens製品に対するアップデート（2026年12月）",
       "link": "https://jvn.jp/vu/JVNVU94213869/",
       "date": "2026-12-18T09:00:00+09:00",
@@ -996,18 +1157,18 @@
       "description": "副作用等報告の受付システムを再開 PHARMACY NEWSBREAK"
     },
     {
-      "title": "インメモリデータストア「Redis」にサイバー攻撃、顧客26データベースのバックアップ8.4MBが流出 GitHub上の開発環境も侵害、APT・RPM署名鍵を交換|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZTdnTWUzMFdHakduMXhxeUZJR29zUHI2dXlBWFkwZ2F6WTBoTWdENjlqWER5ZGRCLXIycHhISGhZcXZpdEk2bE1XZ09zVUEzbmd5ejNXdkllamEwcXBBaV9DTjhRWGdjUkRVcWRXU1hmX2l1dElVMFIydzhmQl9kZFVSZWd5OVV4TnRJZ0gxNFFXMlphelhqcWVVbjh2Mmo0TTFLbjJ0bEJadlpBcHJKcDhMMVRuVDhHMzhaaVhRWklWbERkWThuNw?oc=5",
-      "date": "Thu, 17 Dec 2026 23:45:20 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "インメモリデータストア「Redis」にサイバー攻撃、顧客26データベースのバックアップ8.4MBが流出 GitHub上の開発環境も侵害、APT・RPM署名鍵を交換|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
-    },
-    {
       "title": "通販「プレミアムバンダイ」、最大4万1807人の個人情報流出 - CNET Japan",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNcU9mcmxZTUxxOXNDQXl2NzYzdUpyaUNfZnlvNXgzZHN2bFAtTThGUTlGNnFNMFFDS0xPUWlnMlY5SHBkVVdFWm1YczV0UlRQeFE?oc=5",
       "date": "Thu, 17 Dec 2026 23:45:00 GMT",
       "source": "CNET Japan",
       "description": "通販「プレミアムバンダイ」、最大4万1807人の個人情報流出 CNET Japan"
+    },
+    {
+      "title": "通販「プレミアムバンダイ」、最大4万1807人の個人情報流出 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZnBVSXFJZ2xNaWY5ejVrMmxyQldNMkNEX1A4MW5kcFA4YmF0TzcxLU5IQTJKS3I2bDVHWmxpY1ZVTUEwQmtYMkJtNGZRc0FPYVI5MTd6a1VDWmV4ZHpXcXp2aWlkUVItcEVZYXBjczZRTGZvS0phOFAxaEZack5yY24xd2gxQmdKRUMxSGtn?oc=5",
+      "date": "Thu, 17 Dec 2026 23:45:00 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "通販「プレミアムバンダイ」、最大4万1807人の個人情報流出 Yahoo!ニュース"
     },
     {
       "title": "通販「プレミアムバンダイ」、最大4万1807人の個人情報流出 - au Webポータル",
@@ -1024,13 +1185,6 @@
       "description": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。"
     },
     {
-      "title": "オーストラリアでサイバー攻撃の影響広がる 銀行のシステム障害、スーパーの供給にも波及 クリスマス商戦に懸念 - NICHIGO PRESS",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zb1BHcng1VmNGZHZTdVFJMmJFWXB4ZnJ0ekhnM1lNWEpEblZyTHpoRk8zcmVrZEp5NE1uU1JMcEZFWEZmeG92eXRKYjB6dS13YU1v?oc=5",
-      "date": "Thu, 17 Dec 2026 23:42:11 GMT",
-      "source": "NICHIGO PRESS",
-      "description": "オーストラリアでサイバー攻撃の影響広がる 銀行のシステム障害、スーパーの供給にも波及 クリスマス商戦に懸念 NICHIGO PRESS"
-    },
-    {
       "title": "「PHP」脆弱性15件を修正 - 5件が「クリティカル」",
       "link": "https://www.security-next.com/194396",
       "date": "Thu, 17 Dec 2026 23:38:27 +0000",
@@ -1045,27 +1199,6 @@
       "description": "ウィルゲート「エディトル」に不正アクセス、最大2,300件のユーザー情報流出の恐れ 管理者機能のアクセス制御不備が原因 合同会社ロケットボーイズ"
     },
     {
-      "title": "米大手保険Allstateが「AI駆動型サイバー攻撃」でシステム停止 — SEC開示文書に「AI-driven」と明記 - ai.freelance-job.com",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTbXBrUGIxS1dndG5sa3BRVklZZVk0Vm5nSEI1amRoYUZzd3VJa3BqaFpjVTJLbUFwdkpCSFVDQkxnNU1vbTRRdHdGdUNtUmQzcFRnU0NoMHhmX1JfYTFMRW43cmF4WWRmWEJFZTdB?oc=5",
-      "date": "Thu, 17 Dec 2026 23:35:14 GMT",
-      "source": "ai.freelance-job.com",
-      "description": "米大手保険Allstateが「AI駆動型サイバー攻撃」でシステム停止 — SEC開示文書に「AI-driven」と明記 ai.freelance-job.com"
-    },
-    {
-      "title": "サイバー攻撃6分に1件、AIの脅威はまだ序章－重大事件待つ余裕なし - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWHNhQnR6VGVYM3QzUnlDRWFMTlkwUkQwZ3lIN1VXWldjMnRrcXpJX0tUYWFBRnFfaTZQTHZlc0RYZjZYMm8tUERMdnFYbTdRLTdObWZsUElmaTFkT3VEQk1ic3Q1aWxXWi1teDJ4cktBNDNuVGVlLXN0TTFGaExFMy1WSVVWaUNqeVBkNFN3?oc=5",
-      "date": "Thu, 17 Dec 2026 23:34:34 GMT",
-      "source": "Bloomberg.com",
-      "description": "サイバー攻撃6分に1件、AIの脅威はまだ序章－重大事件待つ余裕なし Bloomberg.com"
-    },
-    {
-      "title": "SBI系に不正アクセス、地銀5行がアプリ停止 口座番号や生年月日など流出 - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRb09FNWljN21KVUphbWZfRmk4SnNDektlQ3lQNVRVajdHblBlZF9nSGtWVTl2OWN6YzVYVGtvcng3ZERBQjNHNERwNExVaUxFUHFVYWljQWpDRVJTdHBiMUV0YktvSXdVcVhBSFA4ZVd1WFA2ZDh2aGYxSmluQ1U?oc=5",
-      "date": "Thu, 17 Dec 2026 23:30:00 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "SBI系に不正アクセス、地銀5行がアプリ停止 口座番号や生年月日など流出 Yahoo!ニュース SBI系提供の銀行アプリに不正アクセス 脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか ITmedia 山口FG、情報流出か 銀行アプリに不正アクセス「4桁の暗証番号、絶対に教えないで」 中国新聞デジタル"
-    },
-    {
       "title": "SBI系に不正アクセス、地銀5行がアプリ停止 口座番号や生年月日など流出 - CNET Japan",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91VVdpSEZrR1ZXb1FpM1dWWng3UzhKRlVzMVZjdTVKR0o1VDBrTXQ4cTA1UHhIVlhCQlZraVBFT0t1cW9nQUVUTUdxNklxbENJY0E?oc=5",
       "date": "Thu, 17 Dec 2026 23:30:00 GMT",
@@ -1073,60 +1206,11 @@
       "description": "SBI系に不正アクセス、地銀5行がアプリ停止 口座番号や生年月日など流出 CNET Japan"
     },
     {
-      "title": "ビザスク[4490]：当社グループサービスへの不正アクセスに関するお知らせ（第二報） 2026年12月18日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zNXpadzFDU1d2QWtla3BLOTZDMHREQ2ZKZnF3N0pwZHpWR3FwMm1udTNwUWp4OVRFM1hoSEFlZUk5WlVDMER3NHV1YlJrdTFHZUlueEtCelZhVjNxaGlFeWR1RnZWRy1jX2c?oc=5",
-      "date": "Thu, 17 Dec 2026 23:30:00 GMT",
-      "source": "日本経済新聞",
-      "description": "ビザスク[4490]：当社グループサービスへの不正アクセスに関するお知らせ（第二報） 2026年12月18日(適時開示) ：日経会社情報DIGITAL 日本経済新聞"
-    },
-    {
-      "title": "IPA、サイバー攻撃からサプライチェーンを守る実証事業を実施、企業の参加申込みを受付 - INTERNET Watch",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85XzJpZ2lCWVhwVjJ6SDhYVzI5cFhIM1RVOFdoeFRsZXZkaXJEcmpyalNRaEQ2N052em5CaDdkUFhod1JoLVhSODZjdmQwYmlraXNtV0VEcHM0QXVENG9qMUFOaG1IY05OWE1J?oc=5",
-      "date": "Thu, 17 Dec 2026 23:30:00 GMT",
-      "source": "INTERNET Watch",
-      "description": "IPA、サイバー攻撃からサプライチェーンを守る実証事業を実施、企業の参加申込みを受付 INTERNET Watch"
-    },
-    {
-      "title": "みやぎんアプリ情報漏えい 委託先に不正アクセス （宮崎日日新聞） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYzhVczVnbWNjV044dGxZd082WHlBSlV5UlN5YU9LY3FFWVgyQTRTUlFrbndxYXlZbXNManBuQTFlX0FVRF9BWjljVm1mR0hFRFBvQUhlM1k1cG1VUG5UaDl6NWFyOThzaE9YTGRtT0VmckxJZkFtbF8zUWNvaElBUi03TmwyV2pmOGtUM0V3?oc=5",
-      "date": "Thu, 17 Dec 2026 23:29:07 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "みやぎんアプリ情報漏えい 委託先に不正アクセス （宮崎日日新聞） Yahoo!ニュース"
-    },
-    {
-      "title": "GMOインターネットへのサイバー攻撃、お名前.com・ConoHa WINGの復旧進捗率は20％で12時間横ばい PHPの脆弱性対策で緊急メンテナンスも実施|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQlRJUndPbE1CT2xMZGhSM3ZEUzcwQTJMSXJjLTVOM2xvb2tpTmtIa1FnS3ZSVmZYckN6c0xLSVJoUjhVRVZlYXlIUW5YRmxmS3NyN3REbHJmNktuWDA3SzM2aHpUckJjZnJ4OXBFNzV5NzZvWXlfQ3Azb3NYRmVKN2kwM1pldnc3S3JYU1IzRlhBNE5pZHBpN2tRLTljd3hSY2c?oc=5",
-      "date": "Thu, 17 Dec 2026 23:21:29 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "GMOインターネットへのサイバー攻撃、お名前.com・ConoHa WINGの復旧進捗率は20％で12時間横ばい PHPの脆弱性対策で緊急メンテナンスも実施|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
-    },
-    {
-      "title": "クロノス「クロッシオン」へのサイバー攻撃、顧客情報の漏洩調査が完了し漏洩は確認されず AWSの機能制限で33時間超のアクセス障害、打刻データの確認を要請|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUUU1SUl3NGpqWTVHRmQ5VmlUOERxLWpuY1pudFdYSUxnazgxRG5SZktvdHdQTzR4ZGlkdUhEQkZNZnA3WllYdUhSZnpZbXZPMTZLOFB6ZHhfNnM4UVZKSHNwVnFxczZLTUdDTTNLaDB6NGEzSjZudS1QMjE1YUVoeG83SzduZ1dIYnpkTm9QbkczWnJaaUsxdm04TlhFSDBMaGN6WXlpNlktWHBhbnc?oc=5",
-      "date": "Thu, 17 Dec 2026 23:20:03 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "クロノス「クロッシオン」へのサイバー攻撃、顧客情報の漏洩調査が完了し漏洩は確認されず AWSの機能制限で33時間超のアクセス障害、打刻データの確認を要請|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
-    },
-    {
-      "title": "東京電力パワーグリッド、外部チャットサービス「M-Talk」へのサイバー攻撃で約240件の個人情報漏洩の恐れ 公式サイトとLINEのチャット窓口を停止|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQXJuZ0FmdHVxWkF0R1UtRHBHc3BWLURTdVdjOG5fd0ZBWm5pZEF3REZtemtJWk9GNExJbGJPQUt4Umpxby1LX0FHUVFjZXo1akl6X3hWSGg5b3k3RnBLMDd3WW5sdUJVSl96bWkxblZVSXZDdzlpZTdZV1lyZkVLcklXSWRibGx4MG9lTFJId0c3bTQ3ZTZDbFAySTdtMXZhLUJuVw?oc=5",
-      "date": "Thu, 17 Dec 2026 23:15:46 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "東京電力パワーグリッド、外部チャットサービス「M-Talk」へのサイバー攻撃で約240件の個人情報漏洩の恐れ 公式サイトとLINEのチャット窓口を停止|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
-    },
-    {
-      "title": "SBI子会社のバンキングアプリに不正アクセス、氏名や口座番号が漏えい 13社に提供、脆弱性の修正が一部で未完了 - テクノエッジ TechnoEdge",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkanRzUkNzNTZ6NEEtNC1SVVV3ZVlvcy02b1laTXFoR0ktQkQ4dWRTbThjMTVyNEtVVFhnaG5nS3FCcDZlX2YwUjVTM05zYmMtVGZWWTY3WFBHbExmcFRRM1huV1Mwanc?oc=5",
+      "title": "SBI子会社のバンキングアプリに不正アクセス、氏名や口座番号が漏えい 13社に提供、脆弱性の修正が一部で未完了 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nbDQtbFd0Q0trTHZDQ3ZJRjBEN0FiV1Q4WUtiSzhrOHRUbjlob2hMQjJubUlkcW50V3ZOUmwzSkdHY2xvMzloT0NZeHl6VW02elg0S0hwZXBrS3A0ZGgwc2xuejIwaU82ZXI5ejBBSmRNeG5pTXVRdVFIRzZDdVk?oc=5",
       "date": "Thu, 17 Dec 2026 23:09:25 GMT",
-      "source": "テクノエッジ TechnoEdge",
-      "description": "SBI子会社のバンキングアプリに不正アクセス、氏名や口座番号が漏えい 13社に提供、脆弱性の修正が一部で未完了 テクノエッジ TechnoEdge"
-    },
-    {
-      "title": "アットホーム「メンバーズポイント」に不正アクセス、9万3,093件のメールアドレス漏洩を確認 委託先はクレアンスメアード、ポイント付与・交換を停止|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZm1BS1JxcU5kWlRzNzdfZV9RZ05DdzVRUUZ6Sk1lZHpDQ2VvQXlDYXQtT2hJZmdYT2NGSEhHZTluTVRieTF2eTFvczk0blRWOFVYcXVjcElhdm53dUlXVzVOZXdrMUdOczNFQTc1dlcxcGtZQ3RHZUs1VEtaYjdRRHE3MG91Si01QlEyaHBEd3JuUjJOZ0twTHhYR0JkN3I4R2NUNmdUcUI1ZDBt?oc=5",
-      "date": "Thu, 17 Dec 2026 23:08:01 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "アットホーム「メンバーズポイント」に不正アクセス、9万3,093件のメールアドレス漏洩を確認 委託先はクレアンスメアード、ポイント付与・交換を停止|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
+      "source": "Yahoo!ニュース",
+      "description": "SBI子会社のバンキングアプリに不正アクセス、氏名や口座番号が漏えい 13社に提供、脆弱性の修正が一部で未完了 Yahoo!ニュース"
     },
     {
       "title": "NHK文化センターに不正アクセス、受講者 約121万人の情報が漏えい - ScanNetSecurity",
@@ -1134,13 +1218,6 @@
       "date": "Thu, 17 Dec 2026 23:05:13 GMT",
       "source": "ScanNetSecurity",
       "description": "NHK文化センターに不正アクセス、受講者 約121万人の情報が漏えい ScanNetSecurity"
-    },
-    {
-      "title": "日本漢字能力検定協会「団体向けWeb書籍注文サイト」委託先に不正アクセス、サービスを一時停止 - ScanNetSecurity",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95bUd0UDNoRHpNY3lScDllQjlzTGN3TnVlQlVNdmRSNHZncGd3QlVpR0pPQzBOLU5YOGUwVE1kemh3Uk1MN054dW8zaTh5eTRNVk1OcndkMWpiejluS3dKeU4xeHZQemFQN2RRSA?oc=5",
-      "date": "Thu, 17 Dec 2026 23:05:09 GMT",
-      "source": "ScanNetSecurity",
-      "description": "日本漢字能力検定協会「団体向けWeb書籍注文サイト」委託先に不正アクセス、サービスを一時停止 ScanNetSecurity"
     },
     {
       "title": "山口銀行・もみじ銀行・北九州銀行で個人情報漏洩の恐れ SBIネオバンキングシステムへのサイバー攻撃で銀行アプリを全面停止、口座番号や認証トークンも対象|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
@@ -1157,18 +1234,18 @@
       "description": "コンタクトレンズ注文サービス「ClickMiru」に不正アクセス、一部顧客の情報が漏えいした可能性 ScanNetSecurity"
     },
     {
-      "title": "コナミスタイルにサイバー攻撃、最大約224万件の個人情報・延べ約600万件の配送情報が漏洩の恐れ 23年以上の購入履歴やゲームのデジタルコードも対象|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWU1KUFRRcHN5T1RtWGtpLW5ocFRWcmJMay1ONFE5WHJnQUNVNTN6Mkh2dG1xXzQ0bTM0cHpZQms1YXJWN0FmWXc0RXQ4UkZDTnVqcmdkNWxSOHJvYktrOVNwVmZxZUU1T0F2MHhtMWNidnhUdzhxQjg1NVNrdXlJUU5wdzE5MzU4eW45YjAtdEo2YnlzQ243T092SFdWVzZrdUU0ZWJBc2JYUTk3akE?oc=5",
-      "date": "Thu, 17 Dec 2026 23:01:34 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "コナミスタイルにサイバー攻撃、最大約224万件の個人情報・延べ約600万件の配送情報が漏洩の恐れ 23年以上の購入履歴やゲームのデジタルコードも対象|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
+      "title": "みやぎんアプリ情報漏えい 委託先に不正アクセス （宮崎日日新聞） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GcE51LVdlQnY5a3FWSHZYc1VOSjc4aEdnQW1BT1RiSnFtSlRabWRybHFqaXlXbGtBYVVORjYwY3Raemh5ZC1XUTRqSjVQanhNT3dHWXpjb3JSM3o3dFgtVTNhYmlHZHNsbjVWN2JHQ1Z4MElHU3RCT0FSMUlNeFk?oc=5",
+      "date": "Thu, 17 Dec 2026 22:59:25 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "みやぎんアプリ情報漏えい 委託先に不正アクセス （宮崎日日新聞） Yahoo!ニュース"
     },
     {
       "title": "SBI系提供の銀行アプリに不正アクセス 脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか - ITmedia",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41d3BVbTY2Uk1iazl6bzU4SV96TjB1S1BQbjh5UnRHWjNyNDV3VU5DVUtRVjRzcTVENy1sVVVveG50YVpCeGFvbXBBRl80OUtSckZKRmxnbmdxb09XcjRrTXh2OGJPSXowQ3c?oc=5",
       "date": "Thu, 17 Dec 2026 22:56:16 GMT",
       "source": "ITmedia",
-      "description": "SBI系提供の銀行アプリに不正アクセス 脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか ITmedia"
+      "description": "SBI系提供の銀行アプリに不正アクセス 脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか ITmedia SBI系に不正アクセス、地銀5行がアプリ停止 口座番号や生年月日など流出（CNET Japan） Yahoo!ニュース 山口FG、情報流出か 銀行アプリに不正アクセス「4桁の暗証番号、絶対に教えないで」 中国新聞デジタル"
     },
     {
       "title": "ユニチカへのサイバー攻撃、9名の個人情報漏洩を確認 最大7,123名に漏洩の恐れ、購買システムの見積書・注文書も流出 - 合同会社ロケットボーイズ",
@@ -1178,13 +1255,6 @@
       "description": "ユニチカへのサイバー攻撃、9名の個人情報漏洩を確認 最大7,123名に漏洩の恐れ、購買システムの見積書・注文書も流出 合同会社ロケットボーイズ"
     },
     {
-      "title": "NTT西日本の「証明書発行サービス」へのサイバー攻撃、9大学・約12万人の証明書漏洩を確認 成績証明書も対象、年内復旧困難との連絡も|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNk02MGlIRFhhcUl4T0VZbUFBOVFMVUxld3hYNC1EYXQ4ZU5ieWQ5Um02NXJwWHRyMTBIWHQ4NE9iSjRZdDJ3OElGZDB2VXBCaVlHajdDTkE4ZEt1cTBoZWxTX1NmbUhMbzhjbHZxOVk2OHR1TmRMblNKYnRNeHFQZVZobVdiai1HTnVac2JPU3pRQVotc09TaTZZUkI4dG95ZmlyYkRtUGYxSmpHTm0tdmEwQmN4cHhJRkdZUVF5aEtmczB4TkxmWUhB?oc=5",
-      "date": "Thu, 17 Dec 2026 22:15:38 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "NTT西日本の「証明書発行サービス」へのサイバー攻撃、9大学・約12万人の証明書漏洩を確認 成績証明書も対象、年内復旧困難との連絡も|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
-    },
-    {
       "title": "コナミの通販サイト、顧客情報23年分・最大224万件流出か 配送情報やゲームのデジタルコードも - ITmedia",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13Q2tJeWZtb18xZTIxUlpzaGRpeld5Y0VrN2duclVzQ1RyNkJET3lON2ZYY1ZvcGFZR1hsYi12bUNQTlVoMXhpOFlVNGd1NHliNlIyRjhWQWtFa1p3S3czMzc2TV9zOVJlZUE?oc=5",
       "date": "Thu, 17 Dec 2026 22:15:28 GMT",
@@ -1192,67 +1262,11 @@
       "description": "コナミの通販サイト、顧客情報23年分・最大224万件流出か 配送情報やゲームのデジタルコードも ITmedia"
     },
     {
-      "title": "パーク24、タイムズカーの情報漏えいで再発防止策を強化 セキュリティ投資25億円を計画、決済・ポイント提携先との契約への影響はなし - ペイメントナビ",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtUmhzWTRKSFNoWmoxWVMwWTZENjJYeXA0UnZteUNaeGUtWnF5ZXVtRWV5dEdIZUVVLUM1Y1lPVWl6dnhvWXFlWXAxdkVRZXU0N2ZlYzZUTWhVZzg?oc=5",
-      "date": "Thu, 17 Dec 2026 22:10:00 GMT",
-      "source": "ペイメントナビ",
-      "description": "パーク24、タイムズカーの情報漏えいで再発防止策を強化 セキュリティ投資25億円を計画、決済・ポイント提携先との契約への影響はなし ペイメントナビ"
-    },
-    {
-      "title": "piyolog運営者が憂う 「サイバー攻撃のお知らせ」の大問題 - キーマンズネット",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ldHRtM2NBaHNfUG12eGdsdTlMcVozT0VFeDJrcmQtbnk4eUJ2UEluaTBHYnNObzlnOEM5ZEozUlNON2xEYTlGT3l6VHJTS09DR280RGZQdzZDc29OTG1nb2l1LWxPZw?oc=5",
-      "date": "Thu, 17 Dec 2026 22:00:00 GMT",
-      "source": "キーマンズネット",
-      "description": "piyolog運営者が憂う 「サイバー攻撃のお知らせ」の大問題 キーマンズネット"
-    },
-    {
-      "title": "AIによるサイバー攻撃が深刻化 11分でゼロデイを発見し悪用 - 日経クロステック",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41ZUhWRjZiX3J2QV9NR2hWYmZQcjJpLUYxNXBRWGx2aVVySnlLZVV5SkdWMVY5RlpWU1hQUlZfX1ZVTzA5RFdKOGNJbGtPNHA5UXc3V2gwcHZIdEFjb1VQODNwZV9aaXBPM2p1V3VqbEFNUQ?oc=5",
-      "date": "Thu, 17 Dec 2026 22:00:00 GMT",
-      "source": "日経クロステック",
-      "description": "AIによるサイバー攻撃が深刻化 11分でゼロデイを発見し悪用 日経クロステック"
-    },
-    {
-      "title": "最先端AIによるサイバー攻撃 非常時は通信サービス停止も - 日経クロステック",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EWjV2ZUhFVHFJMzRvUXRyRFNla2JWeTBQMkZpdFFCcU5XcmVCV05KRnYxYUthR0Z2UlFlZXBBZVJha2I0QTkybXZyZ1lyNWF5NTZYVjdGbTNvdkxaSFMxZ1JuU2FfRmdwbHJWa2VHb0ZmZw?oc=5",
-      "date": "Thu, 17 Dec 2026 22:00:00 GMT",
-      "source": "日経クロステック",
-      "description": "最先端AIによるサイバー攻撃 非常時は通信サービス停止も 日経クロステック"
-    },
-    {
-      "title": "「NemesIIS」悪用が2日で約3000組織に拡大--AIで加速するサイバー攻撃への対応 - ZDNET Japan",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFUjBfOVc5dWZLVHZjc1EtSGpxUVlIbkdlS09YZVYxRW10cjBoQzhSYmVSZlZCcGVzMWNYb0ZKX01TWl9ZLU9IbExzeXZiN2Iwcmcw?oc=5",
-      "date": "Thu, 17 Dec 2026 22:00:00 GMT",
-      "source": "ZDNET Japan",
-      "description": "「NemesIIS」悪用が2日で約3000組織に拡大--AIで加速するサイバー攻撃への対応 ZDNET Japan"
-    },
-    {
-      "title": "ゴールドウイン、サイバー攻撃で停止していた公式ECサイトを再開 業績予想を下方修正、オンライン販売停止も影響 - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdFYtdWJJdGdXc01taVl6WnBmR3U3bG1QeW5ucURPdG92aGxvRHhjSTJxd0YwX3FmUWRzMGJSWmFpejdORWI4Z3o1N2VLODc0UjJfOVBhbHRzQnFZMnRRMEVVR1FNYzl0b2ZueWp1NGd3SnJfTElubkQzTm8xSDNJSVhTYzVBVENwNDRueUEtaUpSZTE5UVkyWGRKTUc1VHhwNHJHMzM1X21USVo1bWxKaVlhSWs?oc=5",
-      "date": "Thu, 17 Dec 2026 21:45:59 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "ゴールドウイン、サイバー攻撃で停止していた公式ECサイトを再開 業績予想を下方修正、オンライン販売停止も影響 合同会社ロケットボーイズ"
-    },
-    {
-      "title": "FXなびへのサイバー攻撃、約619万人分の情報漏洩の恐れ 「株たす」「トウシカ」にも情報取得の試み、グリーンモンスターが最終報告|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUmxibUhwdFVRWFBvVFl5RkV2YjFqNzRnV2FhblNOSXZLNVB1NmZ5TVJMelNuQmRkVUJLZzcwQ2ozUDBvTkZaOVFPQ0hNMk9uNFV3clk5VWtyNlNkd005RWFmNTd1aGpkdjhZWXhLZHU0RGhiLUdaNkRvTWVQR2N2SzlPbHNLdW1FYno1ejFCbFI0bUNPcjlTZ1VLWlNPeWQtdnZFbjJCeEhtQWxISGpR?oc=5",
-      "date": "Thu, 17 Dec 2026 21:00:26 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "FXなびへのサイバー攻撃、約619万人分の情報漏洩の恐れ 「株たす」「トウシカ」にも情報取得の試み、グリーンモンスターが最終報告|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
-    },
-    {
-      "title": "サイバー攻撃から1年、アスクルはどう復活するのか？成松岳志社長が語った再成長への道筋 - ダイヤモンド・チェーンストアオンライン",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11enlBOFNrNi1OSFFFNkloVGJPUjN2TFJsYnhoSjctMmdiVWRWMERzRFE5WEdXdV9xZHR0bkRvMTFfS2NoVkxjZk1rcjNPWF9BVC1B?oc=5",
-      "date": "Thu, 17 Dec 2026 20:57:00 GMT",
-      "source": "ダイヤモンド・チェーンストアオンライン",
-      "description": "サイバー攻撃から1年、アスクルはどう復活するのか？成松岳志社長が語った再成長への道筋 ダイヤモンド・チェーンストアオンライン"
-    },
-    {
-      "title": "「エンジン始動に８万５０００円払え」…現実となった「自動車狙ったランサムウェア」 : 経済 - ハンギョレ新聞",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MVHJUM3k4VzRFZUJLRk12SGtIZFN4SklqQUlVM0ZLMEIwZzdQRFk0S0RoNUxqOW9QYU5RUGVnZHlaRWk4dXl0djRYeFlDUk5uaW9qeGEzaUs2Z2pE?oc=5",
-      "date": "Thu, 17 Dec 2026 20:38:00 GMT",
-      "source": "ハンギョレ新聞",
-      "description": "「エンジン始動に８万５０００円払え」…現実となった「自動車狙ったランサムウェア」 : 経済 ハンギョレ新聞"
+      "title": "不正アクセス多発と攻撃者のAI活用【番外編】｜海外政府はAIによる攻撃をどう見ているか - CTC - 伊藤忠テクノソリューションズ",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9udXRyT09qNjZYdTE1MGZnMTMwNXdxRDFVb0lLX0ZBbGZ3RW1FQkxmVEZNQ0E1dmJaYzhiQ2tpWlJYN0N4eGo1ZnpwUFBKeW1uMUVhLW92NjhObWotTmdsTE4zRlZBamQ5elhZVk5mLU96ZjlwR0drakR3?oc=5",
+      "date": "Thu, 17 Dec 2026 21:28:16 GMT",
+      "source": "CTC - 伊藤忠テクノソリューションズ",
+      "description": "不正アクセス多発と攻撃者のAI活用【番外編】｜海外政府はAIによる攻撃をどう見ているか CTC - 伊藤忠テクノソリューションズ"
     },
     {
       "title": "Hameeの「iFace」で26万7,982件の個人情報漏洩 商品レビューサービス「Yotpo」へのサイバー攻撃で注文情報も流出 - 合同会社ロケットボーイズ",
@@ -1262,102 +1276,11 @@
       "description": "Hameeの「iFace」で26万7,982件の個人情報漏洩 商品レビューサービス「Yotpo」へのサイバー攻撃で注文情報も流出 合同会社ロケットボーイズ"
     },
     {
-      "title": "バイビットで個人情報流出 – カード決済業者へのサイバー攻撃 - BeInCrypto",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TemxoanNFZjQzWjFvdngycDN4NWx0OVotR0NvMjRHU2Z3NmZlZXhMSTB0YndzMUlTSDU4LTBBNHpZaEtGUzkxM2s5QXotM0tiV245VERSb3pzXzY4R0RwOWJIMEpfWkU?oc=5",
-      "date": "Thu, 17 Dec 2026 20:00:00 GMT",
-      "source": "BeInCrypto",
-      "description": "バイビットで個人情報流出 – カード決済業者へのサイバー攻撃 BeInCrypto"
-    },
-    {
-      "title": "サイバー攻撃対応、悪質業者が相場の10倍請求 「データを復元」もワナ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TejZ5M1k3VEtpVm5rX183RzFvN3lYU1hjR0hKc0dzVThFNFhkVE5LakxoNllfYTRRVmdLMmVNRXdMRG91b3pfZElwUmExRlBQTFRPN0pOSGJWeUpNNzRKdmJxOEZkemxScTRIeQ?oc=5",
-      "date": "Thu, 17 Dec 2026 20:00:00 GMT",
-      "source": "日本経済新聞",
-      "description": "サイバー攻撃対応、悪質業者が相場の10倍請求 「データを復元」もワナ 日本経済新聞"
-    },
-    {
-      "title": "サイバー攻撃だけじゃない？ MicrosoftやAppleを止めた“本当の元凶”：相次ぐシステム障害が示す“自ら招いた地獄” - TechTargetジャパン",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CakRlYnZDVFJMdGR2YkoyLXIxUWRFS3FVQnV1TlNDNnJpRjMwdk9SNjRlQTZNdURXbVpNNFpjVm1pNWxsWlAzUUJETVFXQjk4RkFwdWFIT3d0eHd0R1dLdHg5QjRwRGhaTzE3ZjZDLS0?oc=5",
-      "date": "Thu, 17 Dec 2026 20:00:00 GMT",
-      "source": "TechTargetジャパン",
-      "description": "サイバー攻撃だけじゃない？ MicrosoftやAppleを止めた“本当の元凶”：相次ぐシステム障害が示す“自ら招いた地獄” TechTargetジャパン"
-    },
-    {
-      "title": "北朝鮮のサイバー攻撃は「武力行使」か 国際法、日米は新規制に慎重 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZUTgyQ2s3SUN3MHNfV09RNzZGbm9kNTBXaWszTDdyR3FZa3BsNlVEWm42dlVUM3ZudXpzWmVuRlpPdTZocUdscnl1VUplV0E3UWFVZXZpT3otU0JQWmVaX19nWFhYZUp6b0J0Tg?oc=5",
-      "date": "Thu, 17 Dec 2026 20:00:00 GMT",
-      "source": "日本経済新聞",
-      "description": "北朝鮮のサイバー攻撃は「武力行使」か 国際法、日米は新規制に慎重 日本経済新聞"
-    },
-    {
-      "title": "新興SIGQ、サイバー攻撃対応の研修サービス BCP整備を支援 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43WVJGc1drZUpSTzR6bFNqaks4WkpFWGNORHd2M3c5OEJxM2pnRkNMa0lFRkNNYjR1M2RaSnUxcXVJb3FHRTQ2LWdycG9ER1h3UVVycWllYjBnOWx3THJBdGVZeWVEVEs5ajdOcQ?oc=5",
-      "date": "Thu, 17 Dec 2026 20:00:00 GMT",
-      "source": "日本経済新聞",
-      "description": "新興SIGQ、サイバー攻撃対応の研修サービス BCP整備を支援 日本経済新聞"
-    },
-    {
-      "title": "米新規失業保険申請57年超ぶり低水準、サイバー攻撃で減少幅誇張の可能性 | ロイター - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd2F4UHlVa3pyUXFvc00tUU5CYWRlTUVZVVZJdHp5cDZwcm5NMFd0Y04xdDUxMjlIX1d0N1NYWDVQVVlXWnpqT2pyMERXOThxUmJPUy16SXJhVVpOSUM1VTNmbExJTmh3aERzMjBVX3J6S1pRT1Q2OFBTZGl4bjhLcUdBZTRBQQ?oc=5",
-      "date": "Thu, 17 Dec 2026 19:18:47 GMT",
-      "source": "Reuters",
-      "description": "米新規失業保険申請57年超ぶり低水準、サイバー攻撃で減少幅誇張の可能性 | ロイター Reuters"
-    },
-    {
-      "title": "ランサムウエアにさぬき市感染疑い 音声告知放送など停止｜四国新聞WEB朝刊 - 四国新聞",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FMFFJQVQxRnB3VnNFZXNIWjlVNjF1MlNNejN0MVMwTVVQSjg1LS1xRHJaYjloX084U2dSby04WVFCQnctc1ZiN2pHSHBobWxBTGpQOXIxaEZMc0haNGpYcVRsMnNweXI2V181MHIxT0QzTDZvVXZJ0gF8QVVfeXFMTWZMaHRWX0l6RHZkQUczRDdhSHZ6MDl3NXFfNVF6LUNXd1lVaHNaLWRLc0hKZV9EeUluSkQyTFVDdXNEMTRpVkJCb3lCRXoxbWZCa2FzeUI4U00wbVZkYmprdHM2dmQtVUdXTE54SHF1MU9ad1BOWDdrYlRpMQ?oc=5",
-      "date": "Thu, 17 Dec 2026 19:00:12 GMT",
-      "source": "四国新聞",
-      "description": "ランサムウエアにさぬき市感染疑い 音声告知放送など停止｜四国新聞WEB朝刊 四国新聞"
-    },
-    {
       "title": "サイバー攻撃で相次ぐ個人情報漏洩 今後の二次被害と犯人の目的は - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rWUlzZFpzUXJyRDJZZVR1N19LSUFNY2NxN3B4SHpLSHdJNmJhR3Z0bkxZZ1BQc2VMYTU1Q2w2VnhMclgxaV94aEZzRWlUcGRtNDJnM1dzZzk1QlZQOWN0VTZHem1iaVRWdG01Sg?oc=5",
       "date": "Thu, 17 Dec 2026 19:00:00 GMT",
       "source": "日本経済新聞",
       "description": "サイバー攻撃で相次ぐ個人情報漏洩 今後の二次被害と犯人の目的は 日本経済新聞"
-    },
-    {
-      "title": "アスクル、中間営業黒字に転換 ランサムウェアによる前年同期の落ち込みが追い風 - Tokyo Brief",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZEJULTVIWUdPdXdxWEt2ZWc3YXdBX2tuNURveXlpbmZWWlB2aUl1YTlDa18ybkxQMkpQZkxDdF9fNVdQcXZkTEtNOTN5NTh5Z2hSb3FhYnFUV2dZWUFRSzZKb3RKckxRV3NnSGVfQTJhNzZWYWoyNHFfN2RuUXVWR2RrNE5penpE?oc=5",
-      "date": "Thu, 17 Dec 2026 17:21:48 GMT",
-      "source": "Tokyo Brief",
-      "description": "アスクル、中間営業黒字に転換 ランサムウェアによる前年同期の落ち込みが追い風 Tokyo Brief"
-    },
-    {
-      "title": "AIで加速するサイバー攻撃にどう備える？ - NTT Data",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwTHBMb1dYQThQMkRBSENzcG1jSjhGSGZDM1pDMUVjMVVEa05lTHR1b25HMVJGVzhiZm02RlE3QTVFMjRpMHNHdFg0MkJSelJDZEptRWFyWEVlcWtzRkg0RS05bUZ5Sl9rRHk0?oc=5",
-      "date": "Thu, 17 Dec 2026 16:00:00 GMT",
-      "source": "NTT Data",
-      "description": "AIで加速するサイバー攻撃にどう備える？ NTT Data"
-    },
-    {
-      "title": "サイバー攻撃への備えと、オンラインに秘密がなくなったら何が起きるか：Jeff Crume氏に聞く｜Giant Ideas - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2a2VtMmxKY29lVktaYVJncUxNc1dTdDV2dTNwZDRlNzdoSGJUV3QwYnpfNXpzNnh1T0JEVnVMNnF5Q0JFQ293V0hLVVdSSFVxWG5HRW5tQ3RocHVKV0E?oc=5",
-      "date": "Thu, 17 Dec 2026 15:37:08 GMT",
-      "source": "BigGo ファイナンス",
-      "description": "サイバー攻撃への備えと、オンラインに秘密がなくなったら何が起きるか：Jeff Crume氏に聞く｜Giant Ideas BigGo ファイナンス"
-    },
-    {
-      "title": "SBI子会社が情報漏えい 不正アクセス、地銀影響 - 47NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96bmtKemRyVjRjZksxXy1tR0ZVMk15MWFwWlhoTWR1M2NiTmp6d1M1b29PdFNTX0N4TTE2Z2hZak9tSkhJeFJGNExQbw?oc=5",
-      "date": "Thu, 17 Dec 2026 15:37:00 GMT",
-      "source": "47NEWS",
-      "description": "SBI子会社が情報漏えい 不正アクセス、地銀影響 47NEWS"
-    },
-    {
-      "title": "【26年11月記事ベスト30】KARTE情報漏洩で変わるマーケ、若者消費「ドパ」「セロ」って何だ？ - 日経クロストレンド",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVGpOVzQ5cXNmdm00a1dPOXYwanlnOEpHUUR5TDd3RmFlQ0laQ2RVQ0FVMDk2MFpmM3Jod295NkFFTmxXdXRXQW1OMnBwSjFhRFFQUWhBekM0T0VQWVBaZEZKdlZma2hWa1RQd1pybkR1WmpkQkhpeDJMakticDcyOWgzV0FxX1JzT1ow?oc=5",
-      "date": "Thu, 17 Dec 2026 15:00:00 GMT",
-      "source": "日経クロストレンド",
-      "description": "【26年11月記事ベスト30】KARTE情報漏洩で変わるマーケ、若者消費「ドパ」「セロ」って何だ？ 日経クロストレンド"
-    },
-    {
-      "title": "サイバー攻撃、経済界がコロナ禍並み対応要求 - NNAアジア",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAxcmpTMW9majcyQmlwZURxNzhyeTFja1VYdzFkcXlJV2lpREVzNElrdXFDaGRyVnpaMk5ad0RZYXNadGs5MEE?oc=5",
-      "date": "Thu, 17 Dec 2026 15:00:00 GMT",
-      "source": "NNAアジア",
-      "description": "サイバー攻撃、経済界がコロナ禍並み対応要求 NNAアジア"
     },
     {
       "title": "Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性対策について(CVE-2026-131524)",
@@ -1374,13 +1297,6 @@
       "description": ""
     },
     {
-      "title": "パーク24、行政指導「そのまま受け入れることは困難」 情報漏洩巡り - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JV1dwcmxfSDA4WnhLUVktby0tTDF3M2lDSjJ3TVpHWGVRb0FLQ3ZITVI2dWJ2RGxIRk1mT1dYUU1BRXVfMGw4NlRvVUpVa3k5QnV3MnoyTnVJTjZfTFhRSUV5OUNjcElwemY0Uw?oc=5",
-      "date": "Thu, 17 Dec 2026 14:06:59 GMT",
-      "source": "日本経済新聞",
-      "description": "パーク24、行政指導「そのまま受け入れることは困難」 情報漏洩巡り 日本経済新聞"
-    },
-    {
       "title": "ＳＢＩ傘下に不正アクセス、システム利用の地銀で顧客氏名や口座番号など漏えい - 読売新聞",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSMnVPS3V5S3Q5amN3MTZ3TmhySFJRLXEtN3ROMUdIRjJsOWY2c3NYOXFQbTAxcHdGUUtNWUVMU1dlcXVnR3pjZFZfMGVqZTlNbzJwTk1NV0U2VjQ4anlHRzRlY0o?oc=5",
       "date": "Thu, 17 Dec 2026 14:02:00 GMT",
@@ -1395,25 +1311,11 @@
       "description": "Oracleは現地時間2026年12月15日、月例のセキュリティ更新「Critical Security Patch Update（CSPU）」を公開した。のべ305件のセキュリティパッチを提供している。"
     },
     {
-      "title": "米新規失業保険申請、1960年代並み低水準－サイバー攻撃で手続き支障 複数州が推計値 - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5HMmppYlV1S0hRSzhnZ3BfYnd5VkEzc0lCNzJNR20tMDdWQnRHc29UWDhYTWhfU2cwY2pZdTMtN0xJTXVaTHctWW1OVi1UQVZ5amRpakdveko2Y0Y5NElrQXdpVmF3YXJFQzBTRlFZeGVtaW1Za1J3?oc=5",
-      "date": "Thu, 17 Dec 2026 13:47:45 GMT",
-      "source": "Bloomberg.com",
-      "description": "米新規失業保険申請、1960年代並み低水準－サイバー攻撃で手続き支障 複数州が推計値 Bloomberg.com"
-    },
-    {
       "title": "ECサイト「Just MyShop」で個人情報流出の可能性 - ジャストシステム",
       "link": "https://www.security-next.com/194213",
       "date": "Thu, 17 Dec 2026 13:31:32 +0000",
       "source": "Security NEXT",
       "description": "ジャストシステムは、公式通信販売サイト「Just MyShop」において、顧客の個人情報が流出した可能性があることを明らかにした。"
-    },
-    {
-      "title": "SBI子会社が情報漏えい 不正アクセス、地銀影響（共同通信） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13M25OYWFFTkZhWThvWG52RVY4N0I5enRzRUhHT1d1bktSZ1dqTXdpZzV1aHUydDJxVnV4WDdjNThRSUtDemw5b05SeVVHajViWXpMR003SlltOHlaeUlnZndXTXFQdW5pN2lpN0JoWjN6NXhiYWRBM1VEZVl3aHc?oc=5",
-      "date": "Thu, 17 Dec 2026 12:44:51 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "SBI子会社が情報漏えい 不正アクセス、地銀影響（共同通信） Yahoo!ニュース"
     },
     {
       "title": "タイムズカー会員情報漏えいのパーク２４、個人情報保護法に基づく行政指導「そのままの受け入れ困難」（読売新聞オンライン） - Yahoo!ニュース",
@@ -1430,20 +1332,6 @@
       "description": "全国健康保険協会は、委託先が業務委託契約に反して一部業務を外部業者へ再委託していたことを明らかにした。個人情報も提供されていたという。"
     },
     {
-      "title": "山口FG、情報流出か 銀行アプリに不正アクセス「4桁の暗証番号、絶対に教えないで」 - 中国新聞デジタル",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52ZlY4b0NBdGpKc0N2XzN6UmNVWlByRWFUX0NCMmFHb1Q5SXgwQ2FJb2o4Sl9IM2lmbjZILXBTN052N0ZabFBHdE1RU0hSRGlsdHNuYmtVS19DQQ?oc=5",
-      "date": "Thu, 17 Dec 2026 11:55:00 GMT",
-      "source": "中国新聞デジタル",
-      "description": "山口FG、情報流出か 銀行アプリに不正アクセス「4桁の暗証番号、絶対に教えないで」 中国新聞デジタル"
-    },
-    {
-      "title": "ソニー銀行、不正アクセスで顧客情報121件漏洩 氏名や口座番号など - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ud0U5NnQ2Z0VuV0VwRzBPdTU1YUZQSE9pb2RnOXZYbGZaODd0alpMZW8yRy1fUno1bXo4Z0kyVUdWcDBvV05CWE83Y2h4MW95TWVrc09mbHkweC1NVHI3TFhZS3lSM3NqMXVCTw?oc=5",
-      "date": "Thu, 17 Dec 2026 11:54:21 GMT",
-      "source": "日本経済新聞",
-      "description": "ソニー銀行、不正アクセスで顧客情報121件漏洩 氏名や口座番号など 日本経済新聞"
-    },
-    {
       "title": "12.4万人分の情報漏洩の可能性、全銀協会長が謝罪「深くおわび」 - 朝日新聞",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04NVJraU11QmtzRUltbktueXJ0ZExraXc5UVVySVdSWlpIS1VMYlg0dEk1X2xSMFlBNFNtM084a3AtV1ZEQjNKZGhIS0JzMXVCMmtmbHBvbTN5UHMyd3c1R3NFeU1GV1E?oc=5",
       "date": "Thu, 17 Dec 2026 11:44:54 GMT",
@@ -1458,32 +1346,11 @@
       "description": "SBIの地銀向けシステムに不正アクセス 愛媛銀など5行で個人情報漏洩 日本経済新聞"
     },
     {
-      "title": "副作用等報告の受付システムを再開 PMDA、情報漏洩は「確認できず」 | 日刊薬業 - 医薬品産業の総合情報サイト - 日刊薬業",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9CbVNnQmtZbHdWaHZpNjJaLVpnTW90bEQyaFMzRTdCMW91RWZ6aENpU2FKM09xZlF4VXBxLVo1bTZIX2w1R3BFZQ?oc=5",
-      "date": "Thu, 17 Dec 2026 11:20:31 GMT",
-      "source": "日刊薬業",
-      "description": "副作用等報告の受付システムを再開 PMDA、情報漏洩は「確認できず」 | 日刊薬業 - 医薬品産業の総合情報サイト 日刊薬業"
-    },
-    {
-      "title": "SBI子会社で不正アクセス（時事通信） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2cEtiTG1sZXpDem5DMTZhcE43V0hIZGtvWkFCRFROaThMQ3cwQUE1a0ZySE83NzZVZWhXYmtDa0o5Tm43b25lZTVTTzZDcWhnRkhQOEdmdHNCNEtYTUNsd19LQ1c2RU8xUFpOay1TTW1LbUR2UkNFdDZrZDdrbWc?oc=5",
-      "date": "Thu, 17 Dec 2026 11:00:47 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "SBI子会社で不正アクセス（時事通信） Yahoo!ニュース"
-    },
-    {
       "title": "ゴールドウイン、個人情報最大744万件漏えい疑い＝不正アクセス受け(時事通信) - Yahoo!ファイナンス",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcEt2Y3RoUVNrRElPelhVYTlIQmNvTlplQjU2dHBOdTVOUTRCai15b3hJbFVqZlVZQ3RseE5uaWhjek41ZmFfUVVuNU4xVVIweFhRZFNvbFI4ajhDOC1MaXBlbEx1blNNcE9NM01jcVNYYXJZajdTMjNscEg0V0VYSWRZcm1KR0U?oc=5",
       "date": "Thu, 17 Dec 2026 10:47:42 GMT",
       "source": "Yahoo!ファイナンス",
       "description": "ゴールドウイン、個人情報最大744万件漏えい疑い＝不正アクセス受け(時事通信) Yahoo!ファイナンス"
-    },
-    {
-      "title": "12万人分の成績・卒業証明書が流出 NTT西サービス利用の9大学 [情報漏洩・個人情報流出の最新ニュース] - 朝日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rSWFXTnBkaGRBT3BCR1NqN0F0eXBXMVVBbE8wbEtnMHBrejVHTjVVYWVHaG9BWVhyRktrNXdpY2Y5aWM1TmNaSkhCMHgyX0hhY1dVY2MxYzliUExyQzNYQXpFcG1PQk0?oc=5",
-      "date": "Thu, 17 Dec 2026 10:45:58 GMT",
-      "source": "朝日新聞",
-      "description": "12万人分の成績・卒業証明書が流出 NTT西サービス利用の9大学 [情報漏洩・個人情報流出の最新ニュース] 朝日新聞"
     },
     {
       "title": "浜松いわた信用金庫「未来塾」にサイバー攻撃、情報漏洩を確認-氏名・顔写真・取引店舗・役職などが漏洩した恐れ - 合同会社ロケットボーイズ",
@@ -1514,27 +1381,6 @@
       "description": "SBI子会社で不正アクセス＝地銀で個人情報漏えい(時事通信) Yahoo!ファイナンス"
     },
     {
-      "title": "韓国大手4銀行で個人情報流出 AIハッキングに対応苦慮 - 聯合ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rU3ZpR21ZWHc0THNhcTRpc0lfSlNseEhpMG1YbTdyR0FHRnRHMGp2TW1uOVRMTnB4ZnZkTjJfeFJJQ1dqYkVTN1ZNbEdQWWRPZk9mVWhUbjJJdw?oc=5",
-      "date": "Thu, 17 Dec 2026 09:47:36 GMT",
-      "source": "聯合ニュース",
-      "description": "韓国大手4銀行で個人情報流出 AIハッキングに対応苦慮 聯合ニュース"
-    },
-    {
-      "title": "銀のさら・釜寅・すし上等へのサイバー攻撃で停止していた3ブランドの公式注文も再開-個人情報漏洩の恐れが最大約650万件から約210万件に縮小 |セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQTd4TGwwUFNicHlUeUdmaTdjY3lrWFBNQmhmRTRrWWNvdnl6QnJFRzhpcHBsSG05SGtxTkZIUEJ6VHl2eEg0X0lrcTdBNHAwandvZ0luMkE3X0tvZEt4SU5TQ3JUdS1CU2txOW10QnpGdlJidm13UlAwRmpsSHY1WjYwd2kyRlREZnZCOTBiZy1jbTJkY2ZTX2hPaUgtdmxHMXVoZVRpUVRubFpPSzNtdVE3NA?oc=5",
-      "date": "Thu, 17 Dec 2026 09:45:23 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "銀のさら・釜寅・すし上等へのサイバー攻撃で停止していた3ブランドの公式注文も再開-個人情報漏洩の恐れが最大約650万件から約210万件に縮小 |セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
-    },
-    {
-      "title": "愛媛銀行提携先のシステムに不正アクセス 個人情報が漏えい（eat愛媛朝日テレビ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LZ0RIbmVkQ1N3dUE5cGtoTDdad0RoUTJIMEdfZEotbkNqWFVqMEpXb3RXQjBTbmRuSDFwaGd5ZlRlbkIySmtXbWdwVUsxSWlkbGtlSDZlNFl1d0wtWDhmc282ZWQ1VlJVanZqdUpEX0lCSWtMRFZEZWYtZHNiTUk?oc=5",
-      "date": "Thu, 17 Dec 2026 09:43:55 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "愛媛銀行提携先のシステムに不正アクセス 個人情報が漏えい（eat愛媛朝日テレビ） Yahoo!ニュース"
-    },
-    {
       "title": "ソニー銀行に不正アクセス、121人分の口座番号が漏えい 氏名や住所も - ITmedia",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yOWdza3o3V1d2dURDTFZKMEFFeU5zMnRuSGplcmdTZ19FNTdqOVEwbVpMWVhzRWRXWFVUY1MwM254QlI3cmhmRW9zYXEya2VTY1JNNG43UWpMLXlveTVrdjlra3RjVEwxOEE?oc=5",
       "date": "Thu, 17 Dec 2026 09:39:01 GMT",
@@ -1549,18 +1395,18 @@
       "description": "ナカトミショップにサイバー攻撃、最大7,628件の情報漏洩の恐れ Webスキミングで70名のクレジットカード情報も対象 合同会社ロケットボーイズ"
     },
     {
-      "title": "決算:アスクル、5〜11月の最終黒字1.3億円 サイバー攻撃後の業績悪化脱却 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YbW4yeFIwTlF5bUZtOERNYnAxNmhqc3E3M011NkhhNHZjdVhfTjlLUlhBWWt4NEZVNDR6NzFxbjJobC1KdmNFUXJtWFYwczRSZ3BjaGprZ3ktWkowOVc5enlEbUFfU1F1b3U0cw?oc=5",
-      "date": "Thu, 17 Dec 2026 09:20:22 GMT",
-      "source": "日本経済新聞",
-      "description": "決算:アスクル、5〜11月の最終黒字1.3億円 サイバー攻撃後の業績悪化脱却 日本経済新聞"
+      "title": "NTT西、不正アクセスで大学生ら12万人分の証明書漏洩 191校がサービス導入（産経新聞） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EWnFYVzJzMG9NdkFtRW1NRDd0VDlGcUhoaW1qVXM3VHhTa3hVT2wzVnFzV2ZkVFZnbHlBakY2VGJ6dXNweTFnWUx4YUwxVkFqblFrRkM2VDhGNHdkNTFWZFdpMUpmeTlOazRRRDdlTk9BdVppY0lKRmI3SDk1V28?oc=5",
+      "date": "Thu, 17 Dec 2026 09:24:53 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "NTT西、不正アクセスで大学生ら12万人分の証明書漏洩 191校がサービス導入（産経新聞） Yahoo!ニュース"
     },
     {
-      "title": "NTT西、不正アクセスで大学生ら12万人分の証明書漏洩 191校がサービス導入 - 産経ニュース",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43ZGxEWEtTWFlhQzF3dGk4VVZHVkJVd3VEV2hWWnB1XzgyWDBXU3RjVWNXN0s0TjU2UldQRDFIZ0liWUxuUlRoLWQ3VXRNVmtSSnJsX0REa3RucWF0VjZ3RUJCZl80S29DbE9Lck5qSHVsdGFhTHc?oc=5",
-      "date": "Thu, 17 Dec 2026 09:16:22 GMT",
-      "source": "産経ニュース",
-      "description": "NTT西、不正アクセスで大学生ら12万人分の証明書漏洩 191校がサービス導入 産経ニュース"
+      "title": "宮崎銀行「みやぎんアプリ」委託先に不正アクセス 個人情報が漏洩｜ニュース - UMKテレビ宮崎",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6OElzV1JOaUE5VloxbkFTeU84QmFKQWxQN05SMFhNTTZ2Z09URlhNd1NnM2JMN013TG5oMkVSYjVwM2s3YzlFUVJPZWc3S3lhbGZFMnhaa2lST3ZIa2tN?oc=5",
+      "date": "Thu, 17 Dec 2026 09:20:00 GMT",
+      "source": "UMKテレビ宮崎",
+      "description": "宮崎銀行「みやぎんアプリ」委託先に不正アクセス 個人情報が漏洩｜ニュース UMKテレビ宮崎"
     },
     {
       "title": "名鉄観光サービスの個人情報漏えい、岐阜県主催イベントでも情報漏れの可能性 - 中日新聞Web",
@@ -1584,13 +1430,6 @@
       "description": "全銀協会長、情報漏洩疑い「重く受け止め」 顧客対応など検討 日本経済新聞"
     },
     {
-      "title": "国交省「住宅省エネ2024」で個人情報漏洩のおそれ、対象は約3万4,400名に拡大 博報堂が運営する申請システムで約1万人増 - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTTRBWkluVzR2VnZMWFpWVzZaVEo3NnhRcThBX3N3Tkg3ajZXU1dSS2JXTkEyLWMzX3prRWk1d1NuNktwYzNwNzB0cWlFMFpiV1VFU3Y2LV94TXdPTDJNUUF4V0pMeVU4MTBmY0M2clltMzNZeXZwSUdnVFdRT3hidkdibXNrY0xZSkNNSXNzX2pfbWZaR2MzOEQ0WFViWng3dHU1d1d0SGZDQW8?oc=5",
-      "date": "Thu, 17 Dec 2026 08:00:26 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "国交省「住宅省エネ2024」で個人情報漏洩のおそれ、対象は約3万4,400名に拡大 博報堂が運営する申請システムで約1万人増 合同会社ロケットボーイズ"
-    },
-    {
       "title": "利用者約30万人「みやぎんアプリ」停止 業務委託先に不正アクセスで個人情報漏えいの可能性 宮崎銀行（MRT宮崎放送） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CdFJFaXZnVEdjOVJsR2Q3cmIxUDNVZUE3bXlxZ1hHc0prUl9leUdJT3ZuS0pZM3pBZkhVQTRzUnpyZjVaWGVDdkwtbThCRGVaaXFNS2k0VWpLbkxydjJxQW9xbk1jZTNsNXp3aUdkYUhBQVNqSkZ5NlpVQndubDg?oc=5",
       "date": "Thu, 17 Dec 2026 07:56:14 GMT",
@@ -1612,32 +1451,11 @@
       "description": "「みやぎんアプリ」利用停止 業務委託先が不正アクセス受け個人情報漏えいの可能性 宮崎銀行 TBS NEWS DIG"
     },
     {
-      "title": "東電パワーグリッド、チャットサービスに不正アクセス…２４０件の個人情報漏れた可能性 - 読売新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoUHU2Y1ZFYUFCMTRYcUg1WHAxMnh6aHhVYTZ2Y05hWjktcS00Wk1kM2VnbHRLWjRzc3NoSHA4cU5mMEQ5WC0yTXgxYldfSmJBbDg1dG5ONTUyemQ3NWZwZElwWWc?oc=5",
-      "date": "Thu, 17 Dec 2026 07:46:00 GMT",
-      "source": "読売新聞",
-      "description": "東電パワーグリッド、チャットサービスに不正アクセス…２４０件の個人情報漏れた可能性 読売新聞"
-    },
-    {
       "title": "【続報】オープンロジ／不正アクセスで個人情報漏えい、配送先マスタなど持ち出し - 物流ニュースのLNEWS",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZQ1k5MHdwZ241S3I3LWJhY25fdFMzVkVuOGlnSlJsTDVWRXYtc0pfVWptOXRiZnp6aGhDdnRzcnNsSlVGaURzdjFLNFhnNjFkUDUyeg?oc=5",
       "date": "Thu, 17 Dec 2026 07:24:38 GMT",
       "source": "物流ニュースのLNEWS",
       "description": "【続報】オープンロジ／不正アクセスで個人情報漏えい、配送先マスタなど持ち出し 物流ニュースのLNEWS"
-    },
-    {
-      "title": "サイバー攻撃の現状 (2026年12月17日 No.3756) - 日本経済団体連合会",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KSTBOZkJzeVQxS0JrNmVMSUEtNXg0NjZLWFVaNHUtNHB3Z2dBZjJfSTBpNVBrVnFoWkw1MnRuN2o2M2FCSnRGZlJkaFFybHpfSFRxUEJnamQtSThhYno0MFQtWFdFNUczZWRz?oc=5",
-      "date": "Thu, 17 Dec 2026 07:15:04 GMT",
-      "source": "日本経済団体連合会",
-      "description": "サイバー攻撃の現状 (2026年12月17日 No.3756) 日本経済団体連合会"
-    },
-    {
-      "title": "不正アクセス「個人情報漏えいなし」・森永 - 酪農乳業速報",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9DTEZFaE1ZOHNrcDgwczBmMjV1YjE3UFBCVFR0cjRWam5aWm1RYmc3a1Q2dzg1bDJkRF9Wbml6SEV6VkNzXzZXYWl2RFI?oc=5",
-      "date": "Thu, 17 Dec 2026 07:00:00 GMT",
-      "source": "酪農乳業速報",
-      "description": "不正アクセス「個人情報漏えいなし」・森永 酪農乳業速報"
     },
     {
       "title": "セコムトラスト、電子証明書約14万件が失効対象に - JPRSやNII分も",
@@ -1654,18 +1472,11 @@
       "description": ""
     },
     {
-      "title": "豪政府、買いだめ自粛訴え 大手スーパーがサイバー攻撃で品薄に - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSjA4LU9SUmlBNnhiUHlyWTRWZThNYWIwTGw4NE1WQWJkc3BUXzBmY003dzNsM3VIb05jMlgwaFVwYTNWd2FETG5VSi1peTFYcEx1NkVSeDhXbC1wdlFQdkdJeFdOY0tYdW9EVmlOU3Z1bm8xZmlBUFUyMGh2YzhjcHhERWNiQTBLRXFoTjRGc2ctdw?oc=5",
-      "date": "Thu, 17 Dec 2026 06:41:43 GMT",
-      "source": "Reuters",
-      "description": "豪政府、買いだめ自粛訴え 大手スーパーがサイバー攻撃で品薄に Reuters"
-    },
-    {
-      "title": "スイスのサイバー攻撃事案、12月も最多更新 2カ月連続 - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWEVQOGNweHZkQ0ZrblVBVlM3aG5pOUZsZnluSVdHR3RHMVJZc1dyVWFJZ281NnBDR3lPajhNQXlDdnRZajM0N2s5eElXcmJGcy12bmJCeVAyX1h3U2pweTZ1d0NzWnRkUUNadERERjNRRnFKb3BGSk1BTFAzTG8zLTlnODV3Z2k4SWFPRnRWVmlqQQ?oc=5",
-      "date": "Thu, 17 Dec 2026 06:28:12 GMT",
-      "source": "Reuters",
-      "description": "スイスのサイバー攻撃事案、12月も最多更新 2カ月連続 Reuters"
+      "title": "自動車学校の「教習予約システム」に不正アクセス システムを停止し原因を調査中 桑園自動車学校 札幌市 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HMndmOFB1LTlaWmdTWGZIZHhGeGtja0wwUVpTaW9lc0dBSEN5Y3FnNE1lOWNMb0pwbUNBUFU2VExQSW5vVFVNWFRfWTE1d19FWWFvS2xuOGFGT01NQ3h4YnQwQ3Y5el8xTEJVNFpyLUJmVXc4dFpxWkp4SDVxaEk?oc=5",
+      "date": "Thu, 17 Dec 2026 06:48:00 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "自動車学校の「教習予約システム」に不正アクセス システムを停止し原因を調査中 桑園自動車学校 札幌市 Yahoo!ニュース"
     },
     {
       "title": "バローHD、従業員の個人情報漏えいを公表 - 激流オンライン",
@@ -1675,13 +1486,6 @@
       "description": "バローHD、従業員の個人情報漏えいを公表 激流オンライン"
     },
     {
-      "title": "冷凍食品／2026年トレンド大賞に「サイバー攻撃被害」、冷凍物流への影響が話題に - 物流ニュースのLNEWS",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGZ2h5Y2hFZjdTRGRveTU1RThhS3k3VW96dlRLOUlKdXZRTmVocmlraHVqV1pZa1d2eXRnems0YmJENjZXWXd2ams2bzdQMmtNVVhFbQ?oc=5",
-      "date": "Thu, 17 Dec 2026 05:59:09 GMT",
-      "source": "物流ニュースのLNEWS",
-      "description": "冷凍食品／2026年トレンド大賞に「サイバー攻撃被害」、冷凍物流への影響が話題に 物流ニュースのLNEWS"
-    },
-    {
       "title": "「Barracuda ESG」に脆弱性、悪用も確認 - 修正や侵害調査を",
       "link": "https://www.security-next.com/194356",
       "date": "Thu, 17 Dec 2026 04:29:36 +0000",
@@ -1689,18 +1493,18 @@
       "description": "メールセキュリティ製品「Barracuda Email Security Gateway（ESG）」に深刻な脆弱性が判明した。すでに脆弱性が悪用されており、root権限の取得やログの削除が確認されている。"
     },
     {
-      "title": "個人情報保護委員会、不正アクセスの件を受けパーク24とタイムズモビリティに行政指導 - INTERNET Watch",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90SWpBTUphb254QjEzUDktb0IydVdsRHVCc3hhOVBvZkRfXzMyeXNraF8wODhUejhTajY5MnZoVFJMd09hWlZDeExNa1d6dUl3LUNmTHNNc0d4ZFR6YXNYTzNPYmd3YVl3Wmxv?oc=5",
-      "date": "Thu, 17 Dec 2026 04:03:58 GMT",
-      "source": "INTERNET Watch",
-      "description": "個人情報保護委員会、不正アクセスの件を受けパーク24とタイムズモビリティに行政指導 INTERNET Watch"
-    },
-    {
       "title": "愛媛銀、提携先への不正アクセスで情報漏えい アプリは利用停止 - ニッキンONLINE",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BdGJ5cnlNNWdwM2dfa0lHZlhwZlNjSjByR1V5UDlPZkNWa2RGLU56d2o1YXdOZkE3NEVWR2FyZ2pqQXhsczdMaG5PN3gzM3pWOUFXV0RB?oc=5",
       "date": "Thu, 17 Dec 2026 04:00:00 GMT",
       "source": "ニッキンONLINE",
       "description": "愛媛銀、提携先への不正アクセスで情報漏えい アプリは利用停止 ニッキンONLINE"
+    },
+    {
+      "title": "宮崎県道路情報提供システムが不正アクセスでサービス停止、復旧の見通し立たず…個人情報漏えいは確認されず - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TdFpnYUhSeWRHalJ1WXBsNjVrQlV1THJqekNaQk0tQ0tqX3V4aGozMkRfbmRZMmdISDdSdngxUHhfdHBKUjlVX3VoVDFVbEZQVDVFUE5LSzVoV0JxalpFUjUxM1J3MTY5aXFoVkI1a2ZrVGNBVHV1VEp0TlJyVEE?oc=5",
+      "date": "Thu, 17 Dec 2026 03:56:26 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "宮崎県道路情報提供システムが不正アクセスでサービス停止、復旧の見通し立たず…個人情報漏えいは確認されず Yahoo!ニュース"
     },
     {
       "title": "愛媛銀行がアプリ停止、委託先への不正アクセスで振込先の口座番号や金額も漏えい ｜FinTech Journal - ビジネス+IT",
@@ -1715,13 +1519,6 @@
       "date": "2026-12-17T12:30:00+09:00",
       "source": "JPCERT/CC",
       "description": "三菱電機株式会社が提供するGX Works3のブロックパスワード設定機能には、認証回避の脆弱性が存在します。"
-    },
-    {
-      "title": "電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される - ITmedia",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxM1dhaHdUR1hZYkRZUGlkZjNpSUZ1bEFmTEtjWTA2UFQwYklGWkxzaWlFTVVlbUdRLXRWLWJOel82V3FPOFhDMG1UallyNVVLU3N2LUQzMm9KblhCblRsSUcyLTJqUkxaSkE?oc=5",
-      "date": "Thu, 17 Dec 2026 03:18:42 GMT",
-      "source": "ITmedia",
-      "description": "電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される ITmedia"
     },
     {
       "title": "タイムズカーの個人情報漏えい等で2社に行政指導 対象は約679万人相当、身分証画像は235万人超 - NOVAIST",
@@ -1745,13 +1542,6 @@
       "description": "日本トータルシステム株式会社が提供するGroupSessionには、複数の脆弱性が存在します。"
     },
     {
-      "title": "愛媛銀行の提携先で不正アクセス 利用客の情報漏えい「ひめぎんアプリ」利用停止【愛媛】（テレビ愛媛） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PMG50WHFEVlgzOHA5OG5uaGQ1VUJiNU50LTVpRm5HVWtrVzkxdDY1SWpxaFZZQUdJNUZLQndCWnU3SWp4Q2V2Zl9RMEt6Yk1JVF9RX2lSZjVvWFpnUnBObmdHMWVQT01RV1lxdXJjSVpUc2p3eERQRFZoc2ZvRlE?oc=5",
-      "date": "Thu, 17 Dec 2026 02:37:02 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "愛媛銀行の提携先で不正アクセス 利用客の情報漏えい「ひめぎんアプリ」利用停止【愛媛】（テレビ愛媛） Yahoo!ニュース"
-    },
-    {
       "title": "「PHP」に深刻な脆弱性 - 12月17日に修正版を公開予定",
       "link": "https://www.security-next.com/194345",
       "date": "Thu, 17 Dec 2026 02:32:01 +0000",
@@ -1759,32 +1549,11 @@
       "description": "プログラミング言語「PHP」のセキュリティチームは、12月17日に深刻な脆弱性を修正するアップデートを公開する予定であることを明らかにした。利用者に注意を呼びかけている。"
     },
     {
-      "title": "AI時代のランサムウェア対策、侵入を前提としたデータ保護と復旧体制とは - ZDNET Japan",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzVnhrU3kwejRzTlFPWHBZeVpBZmxnZkpwbk9RQWlKZjNRLUhzUmNoMkhZelM4ODBuZUZ3clBkUExvWTZtRXNFbzl0RERwRU9DRUxXanRoR2cyNlBHZ1dKaGtiUHEyaTlIVDhuY1N6a3hxVjQ?oc=5",
-      "date": "Thu, 17 Dec 2026 02:00:00 GMT",
-      "source": "ZDNET Japan",
-      "description": "AI時代のランサムウェア対策、侵入を前提としたデータ保護と復旧体制とは ZDNET Japan"
-    },
-    {
-      "title": "病院が危ない 患者の生命に直結するサイバー攻撃をどう防ぐか - ASCII.jp",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DUWd6QjJQb09DZFFUdko0aURqTHBxaUR0bzcyeGFRSFZsVHdTT0tUM1FiOXVEVzU5MDNNUGhZMS03WTVBS2t2OFk4cC1xamNGV21PMQ?oc=5",
-      "date": "Thu, 17 Dec 2026 02:00:00 GMT",
-      "source": "ASCII.jp",
-      "description": "病院が危ない 患者の生命に直結するサイバー攻撃をどう防ぐか ASCII.jp"
-    },
-    {
       "title": "「Drupal」に脆弱性、悪用も - サポート終了直後の「同10」にも修正版",
       "link": "https://www.security-next.com/194335",
       "date": "Thu, 17 Dec 2026 01:59:07 +0000",
       "source": "Security NEXT",
       "description": "コンテンツ管理システム「Drupal」で、アクセスが制限された情報を認証なしに取得されるおそれがある脆弱性が明らかとなった。すでに攻撃への悪用が確認されている。"
-    },
-    {
-      "title": "GMO、不正アクセス受けたサーバーの貸し出し順次再開 2日遅れ - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1eEhYRW02RVpITUJoS0JUd0s5VDdoTVZPa25zbFpZaGJBMUt3MUp4eDdqQXdhaEZHczZYWWFlX0UxTEpGN1RuOHZScHRTbk9wa0hwU1VVTlhtd09WMGkyVDZDRTRRZEZKb0JKTA?oc=5",
-      "date": "Thu, 17 Dec 2026 01:30:59 GMT",
-      "source": "日本経済新聞",
-      "description": "GMO、不正アクセス受けたサーバーの貸し出し順次再開 2日遅れ 日本経済新聞"
     },
     {
       "title": "Cisco製FWのVPN機能に脆弱性、すでに悪用も - 9月の強化版で対処",
@@ -1808,13 +1577,6 @@
       "description": "りそな銀行 マンション管理組合 口座情報流出か（ABEMA TIMES） Yahoo!ニュース"
     },
     {
-      "title": "「ザ・ノース・フェイス」展開のゴールドウイン、最大744万件の個人情報漏えいか - ASCII.jp",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5eEpWTEw3ZllmdllOMnpCVElWelo2STZkb1lrNnpsazBIX3p5UlVvQ0JoWHBUMTAzV0FBYnQycExPOWEwT1kxVEVnVVBUSGhpSV9hbQ?oc=5",
-      "date": "Thu, 17 Dec 2026 00:30:00 GMT",
-      "source": "ASCII.jp",
-      "description": "「ザ・ノース・フェイス」展開のゴールドウイン、最大744万件の個人情報漏えいか ASCII.jp"
-    },
-    {
       "title": "米当局、悪用確認の脆弱性22件に注意喚起 - 18件は対応期限を3日後に",
       "link": "https://www.security-next.com/194322",
       "date": "Thu, 17 Dec 2026 00:14:00 +0000",
@@ -1822,25 +1584,18 @@
       "description": "米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は現地時間2026年12月16日、「悪用が確認された脆弱性カタログ（KEV）」に22件の脆弱性を追加した。このうち18件は対応期限を3日後とするなど早急な対応を求めている。"
     },
     {
-      "title": "忍者ツールズの「忍者ブログ」に不正アクセス、メアドや暗号化パスワード流出 - ITmedia",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZMjIwcEpWZEEyX1MzbEJ3TWo5Nm5pU0xNeWJaOHdqY3YwMDh2aUZWZkZRVHZCZ2xsSW92RG5VSm1pbVlrNDY2Rk9TazRvLVgtaEVMWnlTblpKRDRTcXZqZEI4R2FZR3EtQUE?oc=5",
-      "date": "Wed, 16 Dec 2026 23:17:01 GMT",
-      "source": "ITmedia",
-      "description": "忍者ツールズの「忍者ブログ」に不正アクセス、メアドや暗号化パスワード流出 ITmedia"
+      "title": "「m3.com」のポイント交換サービス「Point Club」委託先に不正アクセス - ScanNetSecurity",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5INmd5V29adlhNUGhWX2M5RV9FUy0waF8zckx6Q0FocnQ3SUhkUjBOX21wX3RsN0lLa0tiVk81a21RMl9pSU9udmJlVTk3bGFRd1VZOEhxUUpmWFNqd2c0bHlGT0RpdGhjOUwtcQ?oc=5",
+      "date": "Wed, 16 Dec 2026 23:05:11 GMT",
+      "source": "ScanNetSecurity",
+      "description": "「m3.com」のポイント交換サービス「Point Club」委託先に不正アクセス ScanNetSecurity"
     },
     {
-      "title": "サイバー攻撃に「AIで対抗」では手遅れに？ 基本に立ち返って確認すべき6つのポイント - キーマンズネット",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Zb2dEaFhRLS00VHpkSGhsSE5mb1dZRFZjNWd4enBjN2pUYzNrZnFRblFlRV9yU1R3aFp0a21SS1ZfbHZ5aTN1bmtIY1YxSnpkYWNwMlBVa29XcV9NX2dRcndyak55UQ?oc=5",
-      "date": "Wed, 16 Dec 2026 22:00:00 GMT",
-      "source": "キーマンズネット",
-      "description": "サイバー攻撃に「AIで対抗」では手遅れに？ 基本に立ち返って確認すべき6つのポイント キーマンズネット"
-    },
-    {
-      "title": "名古屋鉄道 最大約60万件の個人情報漏えいの可能性 ポイントサービスのシステムに不正アクセス（中京テレビＮＥＷＳ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EWjd3bzNoR3QtMmNHdUxyZlpsQWw0U1IyeU9LUzRIN2JIbTgzRk9kaWFXTXRPX0pTTmdodFBlYTdSMUZwRVhqRU0wM2VnVVlaVWxZUHVwMU91LTVacnAtS2lvM0pfSnZFYXRTOTl0LXgzUnBSZy1BVGhLMEVyMFE?oc=5",
-      "date": "Wed, 16 Dec 2026 22:00:00 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "名古屋鉄道 最大約60万件の個人情報漏えいの可能性 ポイントサービスのシステムに不正アクセス（中京テレビＮＥＷＳ） Yahoo!ニュース"
+      "title": "犬山市職員が児童生徒と保護者の個人情報が記載された文書ファイル1冊を紛失、戒告の処分に - ScanNetSecurity",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vWFVCWU1JM0h2S3BvWDMtbUNZT3VHSEtwYTdZeWNRY3JvMGNXQnZfclBuZWxfeVZrS2hXVVVETVBINE9YdXNxRUVFS0NXQWhlSDJSemcxV3l1M3VsYUU1WHhneThlSGV4ejJoTw?oc=5",
+      "date": "Wed, 16 Dec 2026 23:05:08 GMT",
+      "source": "ScanNetSecurity",
+      "description": "犬山市職員が児童生徒と保護者の個人情報が記載された文書ファイル1冊を紛失、戒告の処分に ScanNetSecurity"
     },
     {
       "title": "情報漏えい多発でECサイトの「退会手続き」は増えたのか 32社のデータで検証 - ITmedia",
@@ -1848,6 +1603,13 @@
       "date": "Wed, 16 Dec 2026 22:00:00 GMT",
       "source": "ITmedia",
       "description": "情報漏えい多発でECサイトの「退会手続き」は増えたのか 32社のデータで検証 ITmedia"
+    },
+    {
+      "title": "名古屋鉄道 最大約60万件の個人情報漏えいの可能性 ポイントサービスのシステムに不正アクセス（中京テレビＮＥＷＳ） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EWjd3bzNoR3QtMmNHdUxyZlpsQWw0U1IyeU9LUzRIN2JIbTgzRk9kaWFXTXRPX0pTTmdodFBlYTdSMUZwRVhqRU0wM2VnVVlaVWxZUHVwMU91LTVacnAtS2lvM0pfSnZFYXRTOTl0LXgzUnBSZy1BVGhLMEVyMFE?oc=5",
+      "date": "Wed, 16 Dec 2026 22:00:00 GMT",
+      "source": "Yahoo!ニュース",
+      "description": "名古屋鉄道 最大約60万件の個人情報漏えいの可能性 ポイントサービスのシステムに不正アクセス（中京テレビＮＥＷＳ） Yahoo!ニュース"
     },
     {
       "title": "名古屋鉄道 最大約60万件の個人情報漏えいの可能性 ポイントサービスのシステムに不正アクセス（2026年12月16日掲載） - 日テレNEWS NNN",
@@ -1864,46 +1626,11 @@
       "description": "相次ぐ情報漏えい報道で消費者の「使っていないアカウント整理」の動き？ 個人情報漏えいの公表が相次いだ2026年10月以降に加速（ネットショップ担当者フォーラム） Yahoo!ニュース"
     },
     {
-      "title": "日本ラッド「アタボー5」にランサムウェア攻撃、顧客2社の全データが利用不能に .NET Frameworkのリモートコード実行（CVE-2026-142748）とIISのアクセス制限回避（CVE-2026-105519）の脆弱性に言及|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYlBQeDJCQ0NUUHV2eVBYaHpTSXhRdXJkOEo0MTJNRWhGTFZDMUNWRjNjSms2ZE5tYVJrUk9KMEtsc3lJa3hQb1lZTXBFWGN2dGNlSzJvNUdBaUZTWGk5ZkJIOFRUNDlCOExEbW5yYkg0d2laYjcwVVpFeTRwZm1OUGc2NUV6ZXBMNHdpSlVTdTNMdw?oc=5",
-      "date": "Wed, 16 Dec 2026 21:40:49 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "日本ラッド「アタボー5」にランサムウェア攻撃、顧客2社の全データが利用不能に .NET Frameworkのリモートコード実行（CVE-2026-142748）とIISのアクセス制限回避（CVE-2026-105519）の脆弱性に言及|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ"
-    },
-    {
-      "title": "AIでサイバー攻撃の参入障壁が低下、攻撃規模も拡大へ ～ESETの2027年脅威予測 - INTERNET Watch",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52aEdSeE5oUExjWktaSVFhUDUtTEN5TlA0VFU0X1kzLTBaYUs2a2tmVTJINWt3UG1Yc2c2OGM5c0hyR1VNVURwUmRBRE1OSUY5bnp5dm11M0syeVJyTVRiYnlYQktnYU9uaTE4?oc=5",
-      "date": "Wed, 16 Dec 2026 21:30:00 GMT",
-      "source": "INTERNET Watch",
-      "description": "AIでサイバー攻撃の参入障壁が低下、攻撃規模も拡大へ ～ESETの2027年脅威予測 INTERNET Watch"
-    },
-    {
-      "title": "下関市上下水道局 個人情報漏えいか/決済サービスに不正アクセスで - 山口新聞 電子版",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mU2JncU8taWY2c0FGRGJjZkhEcGhGYTVHZmZGOFNkdmtpdUJPdk9VTnVNY3YzOEdaX1g5U0cySE5uMXhsSTJSamlIbFdoY3hqZUxEODdLd252eXo4dk5WU3J1XzlPNWFRb1E?oc=5",
-      "date": "Wed, 16 Dec 2026 21:00:00 GMT",
-      "source": "山口新聞 電子版",
-      "description": "下関市上下水道局 個人情報漏えいか/決済サービスに不正アクセスで 山口新聞 電子版"
-    },
-    {
       "title": "情報漏洩ラッシュ、必須の対策5カ条 システムの棚卸しから夜間対応まで - 日経クロステック Active",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVQ2c3QzF2cXR4cW1yUjlxREI2WnhZbG5IY2JPVDlHOHVHRklseVNfbHM4b1pSdGEtYjFEaFRpeWhYVmR3WWNSMzdVNXByVEJOS084clQwV04xdXQxLWNHM0trcWk0cXNaQ2c?oc=5",
       "date": "Wed, 16 Dec 2026 20:00:00 GMT",
       "source": "日経クロステック Active",
       "description": "情報漏洩ラッシュ、必須の対策5カ条 システムの棚卸しから夜間対応まで 日経クロステック Active"
-    },
-    {
-      "title": "コードネームは「レゴランド」 ロシアにサイバー攻撃 オランダと北欧情報機関 - テレ朝NEWS",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zLVhfYjZHanVzbWpOUklpbi02LU1CVHVPWFc5ZVJQaVMwc2d4c2FxS2N1QTdBVVEtMHlDeUdteDhDbloxYTZORjg4MjFnWXlBLUNVdUlYSllIVnFvdkhia3l0LW5HbGQ3S3k0X0FmZks2eTByX2FkX3NB?oc=5",
-      "date": "Wed, 16 Dec 2026 18:22:41 GMT",
-      "source": "テレ朝NEWS",
-      "description": "コードネームは「レゴランド」 ロシアにサイバー攻撃 オランダと北欧情報機関 テレ朝NEWS"
-    },
-    {
-      "title": "パーク24「脆弱性把握も対応とらず」ーーー個人情報保護委員会が指摘 社長「23年間の経験で新社長をサポート」 - 日テレNEWS NNN",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LRUxMNFJ4b0VlU1VJbmNscTU5RktQaVU1MVpYMlBGdzk0a1hRUFMyYU1IQVBqZERFLTVrTnJPSmp0ZFRlQmRkYXUtSmJZcldZLWpjZDMyeFdmTUdLMFVPOTJUc1l3cGpLckNQeG5EaDlTN1J3Sk1NRHlHX0w?oc=5",
-      "date": "Wed, 16 Dec 2026 15:19:00 GMT",
-      "source": "日テレNEWS NNN",
-      "description": "パーク24「脆弱性把握も対応とらず」ーーー個人情報保護委員会が指摘 社長「23年間の経験で新社長をサポート」 日テレNEWS NNN"
     },
     {
       "title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
@@ -1913,39 +1640,11 @@
       "description": ""
     },
     {
-      "title": "10月のフィッシングURL、約47％増 - 悪用ブランドは128件に",
-      "link": "https://www.security-next.com/193237",
-      "date": "Wed, 16 Dec 2026 13:44:31 +0000",
-      "source": "Security NEXT",
-      "description": "2026年10月におけるフィッシング攻撃の報告数は前月を上回り、3カ月連続で増加となった。悪用されたURL件数やブランド件数も増加している。"
-    },
-    {
       "title": "ゴールドウイン、最大744万件の顧客情報流出か 不正アクセスで - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGR05ibGVoRFJpdzJkNzd4Z1lfSjZKWVJfSGVQSE12WnVoUkhXcDN0NmN0NXlkSUJYR1pSMWFGWVNjQm5JS1lGNVFETldsQy15NWFCZko5OUdwNkl1M29MR3NGMEZUYTFuS3EzVw?oc=5",
       "date": "Wed, 16 Dec 2026 13:21:31 GMT",
       "source": "日本経済新聞",
       "description": "ゴールドウイン、最大744万件の顧客情報流出か 不正アクセスで 日本経済新聞"
-    },
-    {
-      "title": "ランサム被害の疑い、約30社の新聞番組表に影響 - 日刊スポーツ",
-      "link": "https://www.security-next.com/194011",
-      "date": "Wed, 16 Dec 2026 13:10:41 +0000",
-      "source": "Security NEXT",
-      "description": "日刊スポーツホールディングスは、日刊スポーツ新聞東京本社の新聞製作システムで障害が発生したことを明らかにした。"
-    },
-    {
-      "title": "個人情報保護委がパーク24を行政指導 タイムズカー情報漏えいで - 毎日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSMnM0US1MZlVIcDJoQ0xoVmppeG8yR2lyT2lmZVd3OFJGVHh4c2lycnZCQVk5SUdKNzJobHE4R21QbUJTcU8yN0RVSG1jbmduVnM0ZDF2VGxFemhrTElTUnd3V3Y4VHpV?oc=5",
-      "date": "Wed, 16 Dec 2026 12:15:04 GMT",
-      "source": "毎日新聞",
-      "description": "個人情報保護委がパーク24を行政指導 タイムズカー情報漏えいで 毎日新聞"
-    },
-    {
-      "title": "【更新中】ANA 会員向けサービス一時利用停止 全銀協の運営組織は約8000人分の借り入れ情報などが漏洩の恐れ 企業などへの“サイバー攻撃”による個人情報流出相次ぐ【関連ニュースまとめ】 - テレ朝NEWS",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xUkItUEFOeDg2OWNKZTI1NTBMVlVPcmhsQTFvXzlBamFjQS1vUHlnUkJxMWZYc2xnc3JIWUdBSHRWdEI3N2RsQzRlUmdVaUFNei13S2E2bkVCUThNcDJDQXFMZ0dwekxkOEpPdWU5bTBlZw?oc=5",
-      "date": "Wed, 16 Dec 2026 12:12:00 GMT",
-      "source": "テレ朝NEWS",
-      "description": "【更新中】ANA 会員向けサービス一時利用停止 全銀協の運営組織は約8000人分の借り入れ情報などが漏洩の恐れ 企業などへの“サイバー攻撃”による個人情報流出相次ぐ【関連ニュースまとめ】 テレ朝NEWS"
     },
     {
       "title": "りそな銀、マンション管理組合の情報漏洩か 振込先や支払額3万件も - 朝日新聞",
@@ -1967,13 +1666,6 @@
       "date": "Wed, 16 Dec 2026 11:33:04 GMT",
       "source": "日本経済新聞",
       "description": "サワイGHD、取引先情報漏洩の恐れ 委託サービスに不正アクセス 日本経済新聞"
-    },
-    {
-      "title": "「タイムズカー」会員情報漏えい、パーク２４と子会社に行政指導…脆弱性把握していたシステムを継続利用（読売新聞オンライン） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sbHM3eUhSV2YxZ2pKWjh1QlR2MmkwTjVQd3I5WWNfMmVZaTB5QV9hQ25ueE42Y1lMX1VKSG01a0w2c0JtTkNfVVBlUDRYczB6MjBLYlhPSENUVlJUNWlOQjhsSTI5ZDN4Q1NCTDJkeWNXU1A1TVZwUUg2RG1haWc?oc=5",
-      "date": "Wed, 16 Dec 2026 11:22:02 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "「タイムズカー」会員情報漏えい、パーク２４と子会社に行政指導…脆弱性把握していたシステムを継続利用（読売新聞オンライン） Yahoo!ニュース"
     },
     {
       "title": "藤田医大で個人情報漏えい恐れ 在学生や受験生、卒業生約2万件（共同通信） - Yahoo!ニュース",
@@ -2046,13 +1738,6 @@
       "description": "名鉄「ミューズポイント」に不正アクセス 個人情報漏洩の可能性 日本経済新聞"
     },
     {
-      "title": "パーク24西川社長、情報漏洩で陳謝 「再発防止策の実行が経営の責任」 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTeXM1QXIwcndVRUFLNDJxZ3k4X2xiNkp3a0dvay1QYi13aVdBN1V1aDJUbm5zRTBocjQtTS03eHRPZl91eENpX1lvYjg3dUctV2t4MlRwbU1TRG1wUGxUOEw1dFNQWEhPaTBfQw?oc=5",
-      "date": "Wed, 16 Dec 2026 09:31:05 GMT",
-      "source": "日本経済新聞",
-      "description": "パーク24西川社長、情報漏洩で陳謝 「再発防止策の実行が経営の責任」 日本経済新聞"
-    },
-    {
       "title": "りそな、マンション管理会社のサービスで情報漏洩か 不正アクセスで - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92SFctaGZ6Qmk2bzVpSTFEUGJmS19QVWpWT1Bmd2tFdDF1dGdQOVRJb2h2eFVPRDhFQ09xalBMYVBMV0JtRlExeGRpR3czWl9lSTBqWi1jNXJIelBjMHp0djlTWkcxYk1sTG9Feg?oc=5",
       "date": "Wed, 16 Dec 2026 09:30:00 GMT",
@@ -2072,13 +1757,6 @@
       "date": "Wed, 16 Dec 2026 09:10:00 GMT",
       "source": "朝日新聞",
       "description": "六花亭のカード情報流出、4897件と判明 「検知の仕組み不十分」 [北海道] [情報漏洩・個人情報流出の最新ニュース] 朝日新聞"
-    },
-    {
-      "title": "「AI時代のサイバー攻撃と情報漏えいへの対策に係る政府への提言」について - 参政党",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5QWnhCVGM1V3hfeEx5WERpRnpjWTVuQUt3Um1hZmFzTmlQT3Q3YWV3M1pyT21LeHBTR09wOUluMU56T0Y2RXRJ?oc=5",
-      "date": "Wed, 16 Dec 2026 08:25:00 GMT",
-      "source": "参政党",
-      "description": "「AI時代のサイバー攻撃と情報漏えいへの対策に係る政府への提言」について 参政党"
     },
     {
       "title": "NET119及び119RAIDEN運用管理事業者への不正アクセスによる個人情報漏洩の可能性について(続報) - 貝塚市",
@@ -2109,13 +1787,6 @@
       "description": "六花亭の不正アクセスで約5000件の情報流出確定と発表 カード再発行や不審メール、郵便物への注意呼びかけ HTB 北海道テレビ"
     },
     {
-      "title": "日本ピザハット、不正アクセスで407万4,382件の情報漏洩を確認 カード番号下4桁と有効期限も1万4,570件流出 - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS0Y2bVo4bEIxZDJtVkZNTm9HRlplWDU3OTEzS2pIOWhZQ3BoSkM1aHZ1a3JNMllxREZnSUIxbjk1dFlhTmVJakRxZk1aOGV6ZlhnVUxlbDJpWFhWZ29vYWUwbDF6dWliQVBxaVBvVWtlMl9pemlrNWJjNzBkR1B5ZEZid2VkUkM1aHNiSG5ibThXTkVB?oc=5",
-      "date": "Wed, 16 Dec 2026 06:24:02 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "日本ピザハット、不正アクセスで407万4,382件の情報漏洩を確認 カード番号下4桁と有効期限も1万4,570件流出 合同会社ロケットボーイズ"
-    },
-    {
       "title": "日本棋院、ネット対局「幽玄の間」で情報流出 謝罪 全会員のパスワードなども漏洩のおそれ（スポニチアネックス） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tU3V4bm9KcHFwV21mUnFBdmtjUEJuVUk2MV9zX1BHTG1MRVZxbVZRZlJJMnFGb0diak92UUNacnZPQnE3MTRVWUdFbnRJZDd6Qnd5TjZ0SFVTWUFrWEhROWttLWRpUVBJTU1uVjNxdHJUenpQbWtLSEZ4Y1JmbjQ?oc=5",
       "date": "Wed, 16 Dec 2026 05:32:15 GMT",
@@ -2123,43 +1794,8 @@
       "description": "日本棋院、ネット対局「幽玄の間」で情報流出 謝罪 全会員のパスワードなども漏洩のおそれ（スポニチアネックス） Yahoo!ニュース"
     },
     {
-      "title": "豪、サイバー攻撃巡り犯罪組織の関与調査 首相がＡＩ安全策訴え - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQazFQVmpnNmZwTHM1aFJHMk00T3NKUzhFVnlNTVJhM3dyZVVLNHZHSVRwTUJmR1RuSWtkQXJnT0xTUjZSckt5Z1dnUFk2SHFwN183TjZpaERmc21IbVVUWlFOZk1yVDg4WVo5N1d1VnpkZEpmYV9xUHVZVmFVSmVJYUgyZnFiOXV0bkE?oc=5",
-      "date": "Wed, 16 Dec 2026 05:13:43 GMT",
-      "source": "Reuters",
-      "description": "豪、サイバー攻撃巡り犯罪組織の関与調査 首相がＡＩ安全策訴え Reuters"
-    },
-    {
-      "title": "豪州でサイバー攻撃拡大、電力・保険も被害－首相が州首脳会議招集へ - TBS NEWS DIG",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mdWE0N05PbVlrNXcwSkxwUHpla3ZSWVRzbEVvR3RzdDk1M3h4R3hKb0lhZXR3T0d4MWVPWk1pZDVKaWVHdzRMQmI2eVJWUldxUm1fSnlCaERZX04wdFlfWTF4clgwem8?oc=5",
-      "date": "Wed, 16 Dec 2026 05:08:00 GMT",
-      "source": "TBS NEWS DIG",
-      "description": "豪州でサイバー攻撃拡大、電力・保険も被害－首相が州首脳会議招集へ TBS NEWS DIG"
-    },
-    {
-      "title": "AI-Hulud：コーディングエージェントを狙った新しいタイプのサイバー攻撃 - 株式会社マキナレコード",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdzE1c2M2dnJTOHlpRnJubWlmcExRWXQzdUdQLV9sZ0tWNXR4cDRKRnNCLW9VTFZEMEpfQ3RKZU1Zc0p2VHF1Z0pGcjhjRGpCZHcyNnNBNVZBZmtvNkxVM0xHZHp3Q3pKREx6Q0I5YjdQaTNkRGF0b0d6T2s1ank0SmNWZFQ?oc=5",
-      "date": "Wed, 16 Dec 2026 02:57:28 GMT",
-      "source": "株式会社マキナレコード",
-      "description": "AI-Hulud：コーディングエージェントを狙った新しいタイプのサイバー攻撃 株式会社マキナレコード"
-    },
-    {
-      "title": "タイムズカーシェアの個人情報流出、金銭的な実害も補償へ - ASCII.jp",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GQ3IwWmZ5aTdnLTBzZVpJZUNLcF9lbDB6MHZPekFsWWE2azFfUG90NDZVbnR5M01FTkY0czJxbE9mWVpEaVNDd0JIQXBlcjJlU1F6cw?oc=5",
-      "date": "Wed, 16 Dec 2026 02:45:00 GMT",
-      "source": "ASCII.jp",
-      "description": "タイムズカーシェアの個人情報流出、金銭的な実害も補償へ ASCII.jp"
-    },
-    {
       "title": "漏えいした個人情報はどこへ？ ダークウェブで出回る日本のデータ、攻撃はより悪質に 専門家が警鐘（ITmedia NEWS） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GZHNqal93VklNcTItXzh4WVJlZmJBdGtFY0RxOEVicjdhSGFhdDdJb3prQmROU2ZRbWEtelE1MDA1eHZmVXllbE44Tk1BUGJMbnNUaThIMGZXTS1fNGFHQ2FldFM4WGJESHRiZVhUMXV0SXBlLWtnME4wR2N3Ums?oc=5",
-      "date": "Wed, 16 Dec 2026 02:25:09 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "漏えいした個人情報はどこへ？ ダークウェブで出回る日本のデータ、攻撃はより悪質に 専門家が警鐘（ITmedia NEWS） Yahoo!ニュース"
-    },
-    {
-      "title": "漏えいした個人情報はどこへ？ ダークウェブで出回る日本のデータ、攻撃はより悪質に 専門家が警鐘（ITmedia NEWS） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdGZQX2NuVkNtSTlDSXZJTm5PUVJWcTFUNjUzazJOYWxJQS1sRzlKZE5qUjA4dTFfR25qb0Izcnc1REl6Q2lncUNDNnZOZUZPVENFRVRSbGN5RXR1T1RnMll1TE9CN3dWZXBYMTAxZmtFVVluQWR6VEFQdFlpcTNIdHJFbGlPcXVC?oc=5",
       "date": "Wed, 16 Dec 2026 02:25:09 GMT",
       "source": "Yahoo!ニュース",
       "description": "漏えいした個人情報はどこへ？ ダークウェブで出回る日本のデータ、攻撃はより悪質に 専門家が警鐘（ITmedia NEWS） Yahoo!ニュース"
@@ -2191,13 +1827,6 @@
       "date": "Wed, 16 Dec 2026 01:30:29 GMT",
       "source": "合同会社ロケットボーイズ",
       "description": "休暇村にサイバー攻撃、23,385件の個人情報漏洩の恐れ 12年以上前の予約者データがテスト環境に残存、パスワードも対象 合同会社ロケットボーイズ"
-    },
-    {
-      "title": "米メットライフ、サイバー攻撃で個人情報流出 不正利用確認されず - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWFhQaFUwVV83c05pTE81T2NkS1ZseG14X3RhWWRWMy10MHB2NTBadzlHVFJjRFNpdFdqcFdkTmRZZXR0cWdYdloxMGkzQmV5MjZNUndvWS1TN1phejNvc1lQR29zYXRYUEFkdkJoNzBFUE9odkxTNk5aejhxNU9rU3B2RXZIVGl1bTlKaXpNWUY?oc=5",
-      "date": "Wed, 16 Dec 2026 00:56:07 GMT",
-      "source": "Reuters",
-      "description": "米メットライフ、サイバー攻撃で個人情報流出 不正利用確認されず Reuters"
     },
     {
       "title": "「VMware vCenter」と「ONLYOFFICE」の脆弱性を悪用に注意",
@@ -2375,20 +2004,6 @@
       "description": "JPCERT/CCは、「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開しました。JPCERT/CCでは、2026年10月に日本の組織を狙った攻撃を確認しています。本ブログ記事では、標的型攻撃メールからクラウドストレージ上の圧縮ファイルをダウンロードさせ、PDFファイルのアイコンを使ったリンクファイルの実行を経て、VBSやBATファイル、PowerShell、AnyDeskを用いて端末を遠隔操作するまでの流れを解説しています。"
     },
     {
-      "title": "ヨドバシカメラ、不正アクセスで1043万件超のメールアドレス流出――フィッシング詐欺への警戒呼びかけ、メルマガを一時停止し「BIMI」導入へ（ネットショップ担当者フォーラム） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VVm4tVGExZTdabGFGSkxwQWo3Z183QlNEY3QwdjAzQmlPZHRNWGt1Ry1PS01UVkFGdnI5Zk5fMy12TEt2ZGtObHBVUnE1cHFpVWp2N0t5YnFweEl4UE5oZWhMZ2RpREREUUd1WG44bnBxZl9UNjI1OGFsWmhocDg?oc=5",
-      "date": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "ヨドバシカメラ、不正アクセスで1043万件超のメールアドレス流出――フィッシング詐欺への警戒呼びかけ、メルマガを一時停止し「BIMI」導入へ（ネットショップ担当者フォーラム） Yahoo!ニュース"
-    },
-    {
-      "title": "他人の資源にタダ乗りするARTEXにより「サイバー攻撃の経済学」が崩壊──防御側に対抗手段はあるのか - EnterpriseZine",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mYTV5RVFPOTZlR2RJeHo1RFFYZExJbWtjUnEtbmZURFYwNGQyUllEU3VhWWRTSkFGYkwtQU8wLVRzckdHNTNlS2dCU01XVUlTdTA5dmNmZ3hSZw?oc=5",
-      "date": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "source": "EnterpriseZine",
-      "description": "他人の資源にタダ乗りするARTEXにより「サイバー攻撃の経済学」が崩壊──防御側に対抗手段はあるのか EnterpriseZine"
-    },
-    {
       "title": "保育ICTサービス「ルクミー」への不正アクセスに関するお知らせ - 加古川市",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY2lMa0R3eUg2X0RGWkpZZmR1azFfVVhpUEFSc1FxanBqR0w0bGU0emxlY1ZsaFZzSmNUdnhOWHlyN2p1N2JPU09DTVdndTUyS3JYLWcycGZjbl8yVXpha210amZjUFVhQ3REOEEzLWY0bFhEcXExUnpXMmJvdDFtTw?oc=5",
       "date": "Tue, 15 Dec 2026 23:53:01 GMT",
@@ -2410,13 +2025,6 @@
       "description": "「アカウント情報の更新を」…実は詐欺のワナ？ 「個人情報」漏えいの通知が来たら取るべき行動とは（オトナンサー） Yahoo!ニュース"
     },
     {
-      "title": "ランサムウェアグループ「AKIRA」インフラ運営者の身柄を国際共同捜査により拘束、警察庁が発表 - INTERNET Watch",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RVkdMcmJKSzBkMHJ3TzQ5QjhRRmhOSTVlNEJaYXpvVVRzUTNoSkFheDlsY0wxUHRjYms2ckdJNWoxWE5PQWhwelFqREJWZFhrS1pGUzR1MjEwbWQteWlxUHJLMEVxVG53U053?oc=5",
-      "date": "Tue, 15 Dec 2026 21:15:00 GMT",
-      "source": "INTERNET Watch",
-      "description": "ランサムウェアグループ「AKIRA」インフラ運営者の身柄を国際共同捜査により拘束、警察庁が発表 INTERNET Watch"
-    },
-    {
       "title": "名鉄観光サービス、顧客情報流出の可能性 調査対象は最大約400万件でパスポート番号も - ビジネス+IT",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LR1ZMNklieDhyT1dQc0xBTUdSTnZ3aGdPWHFCSWYwZ254anpoQ091bGhsM1YxMXVhQjJzMEJWMEZ4OUZxMzdqWlJIZEhuYkNGc0JZ?oc=5",
       "date": "Tue, 15 Dec 2026 11:45:00 GMT",
@@ -2431,25 +2039,11 @@
       "description": "コーセー、個人情報漏えい（時事通信） Yahoo!ニュース"
     },
     {
-      "title": "サイバー攻撃対策へ脆弱性情報共有 政府とオープンAIが協力覚書 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jRkRGeUYxNmd4Skk5dFZWdmVrSzJ1cFd2R2lRdGJVdWd1d2VHbWEyNGczbVJaNURxdS1nbURrRzNiZGpJN1FBcEN1N1czTjgxUU9aM25qLTdJVl9UUzBUSUJ2ZTBQY1doalI4Mg?oc=5",
-      "date": "Tue, 15 Dec 2026 10:30:00 GMT",
-      "source": "日本経済新聞",
-      "description": "サイバー攻撃対策へ脆弱性情報共有 政府とオープンAIが協力覚書 日本経済新聞"
-    },
-    {
       "title": "コーセー オンラインカウンセリング利用者の個人情報漏えい - NHKニュース",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAycUpvdk0zZmI4M3pXSVZXZE1obmluTkpRSmZ1LVdiTHhtbHI3M3ZCSTkzSEl2MnIzWi1QWnBpVEN6QWVzd1BiVHFQbUZmTzV2SzRaam43VFN0dnVQNjFB?oc=5",
       "date": "Tue, 15 Dec 2026 10:21:00 GMT",
       "source": "NHKニュース",
       "description": "コーセー オンラインカウンセリング利用者の個人情報漏えい NHKニュース"
-    },
-    {
-      "title": "パーク24社長が引責辞任 「タイムズカー」の個人情報漏えいで - 毎日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84NkxNd0pDOHd0XzE3NTFjVkU2YmJHeUZ3VlJMdDVjTTVjX2VvT2JKVlk3ZkJyQkp4SllxMjA3eXNramg1dEZnMVZ1eWZOTUY1TFg2Q25OZDBmR2kta1JMQ2tWVWh2YlNo?oc=5",
-      "date": "Tue, 15 Dec 2026 09:55:27 GMT",
-      "source": "毎日新聞",
-      "description": "パーク24社長が引責辞任 「タイムズカー」の個人情報漏えいで 毎日新聞"
     },
     {
       "title": "「タイムズカー」親会社の「パーク24」社長が退任 個人情報漏えい問題で 「ガバナンス強化策を実行していくため」 - TBS NEWS DIG",
@@ -2466,13 +2060,6 @@
       "description": "ゴルフ・ドゥ：不正アクセスによる個人情報漏えいに関するお詫びとお知らせ 日本経済新聞"
     },
     {
-      "title": "「パーク２４」社長が辞任、個人情報漏えいで「経営上の責任取る」…２３年ぶり社長交代・創業家以外から初 - 読売新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YWWRjaW0tWUNsZTVCMXlVY2VJaEdLWUo0NkRBUW9QajYxSW9DV255Um5Ec2Q0YU91bmJtVDFyYks4SFQ0dGQ2akxjRzJ1RmpSaFR3ZVJ4Sk1wT29MSHBSZzRjUmw?oc=5",
-      "date": "Tue, 15 Dec 2026 09:00:00 GMT",
-      "source": "読売新聞",
-      "description": "「パーク２４」社長が辞任、個人情報漏えいで「経営上の責任取る」…２３年ぶり社長交代・創業家以外から初 読売新聞"
-    },
-    {
       "title": "個人情報漏えいの「タイムズカー」、再発防止策を発表 2027年2月に専用相談窓口を設置、実害補償も表明（ITmedia Mobile） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mY2FHdWVUbXVVb3pabTRTcTJuVU5tQzhHcHBIazFrZ0VNTDFFRVJEeGQtUXpPVlF4VHVuS19ZU25vVnMyS09OTE5XbUMyWG5pT1ViRU83dzVpMFI1UjJCa2RIVGs3Zk5yVG85TEFYUEY3ckpSWnFlb0lyYWx4Sjg?oc=5",
       "date": "Tue, 15 Dec 2026 08:44:42 GMT",
@@ -2485,41 +2072,6 @@
       "date": "Tue, 15 Dec 2026 08:39:00 GMT",
       "source": "ITmedia",
       "description": "個人情報漏えいの「タイムズカー」、再発防止策を発表 2027年2月に専用相談窓口を設置、実害補償も表明 - ITmedia Mobile ITmedia"
-    },
-    {
-      "title": "個人情報漏えいで元郵便局員と元探偵の初公判即日結審、追徴金も求刑（HTB北海道ニュース） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Sb0dZMFZ5eEhpUDl5MVFLbEFqX0RCakhQN21PaXBRS1ZaeFhiVGpPYV9Tb2luWWZCM1JKSEdvbEZZalItVW9NaXowU0NvMDV2X19IbThucFlUZExKV0VBNDVGeXVWek45WG5pME5ESHQtSFByUVNVVWE5alpFWm8?oc=5",
-      "date": "Tue, 15 Dec 2026 08:37:55 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "個人情報漏えいで元郵便局員と元探偵の初公判即日結審、追徴金も求刑（HTB北海道ニュース） Yahoo!ニュース"
-    },
-    {
-      "title": "個人情報漏えいで元郵便局員と元探偵の初公判即日結審、追徴金も求刑 - HTB 北海道テレビ",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ONURBWS1pWExYbDBGQm9jMDJ5cnRrVUo3SVZuSmVHSVlPR0w0QW10dWEzNTdleHBKYVNMaW85R2ZtaXdaZkVwTDc4cVk2b3dQN2NmQ3hFX3AwQQ?oc=5",
-      "date": "Tue, 15 Dec 2026 08:37:00 GMT",
-      "source": "HTB 北海道テレビ",
-      "description": "個人情報漏えいで元郵便局員と元探偵の初公判即日結審、追徴金も求刑 HTB 北海道テレビ"
-    },
-    {
-      "title": "婚活システム「ハートマッチにいがた」個人情報漏えい問題、花角知事が陳謝…会員1人のプロフィル写真も漏えいの可能性 - 新潟日報",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96Z3g2UDlLRkhtMlQ1ZWEyOE1obHNybVFWMjBfZFlvQkZjeDJleFlaUW85Z1MtTTZ2ZUlDbDU3LWI2MUlhWGpvR1VVU1RYUS1nNWR6VGoyOXVmNU1hRWc?oc=5",
-      "date": "Tue, 15 Dec 2026 08:30:00 GMT",
-      "source": "新潟日報",
-      "description": "婚活システム「ハートマッチにいがた」個人情報漏えい問題、花角知事が陳謝…会員1人のプロフィル写真も漏えいの可能性 新潟日報"
-    },
-    {
-      "title": "タイムズカー運営のパーク24、西川社長交代へ 個人情報流出で引責 - 朝日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sZXA2cGdfZ2JpRmJsOFNNcDRFRWtVclEzTjZOc2pYd1JGWlJCdHkxWXVqcHIyX0k5MFdTWFZjbjFSVGxISFNSU1F4MUlRNmJBM0lGQW45RGZLR3BhME5XYVFBbkxmMVE?oc=5",
-      "date": "Tue, 15 Dec 2026 08:22:00 GMT",
-      "source": "朝日新聞",
-      "description": "タイムズカー運営のパーク24、西川社長交代へ 個人情報流出で引責 朝日新聞"
-    },
-    {
-      "title": "6月のサイバー攻撃、「ほぼ確実」にロシアが関与と英首相 エネルギー部門が標的に - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ITWV4WGVWdmsxdlRNVW4xZWlKcjlwdVJhRE9GbFVIaHFGa2V6NFZPb2k5eDBQUDFYNi1IMmgySHBMMXVDVk1GYnpUY0xmSFZBNEpVdV9FQWZ4QXBpY1psbNIBZkFVX3lxTE12VmRlVENWMnBvd1FQaEo2ZWtfTmF2Y0RJUE1zZkNreTlrS1RySU9tc2dMb05yNGdtU3c2S1FDYWxEemk5dTJobXd2cEpwa1F0cExBek15cGZJOE9jbVdFMEsyWGpLZw?oc=5",
-      "date": "Tue, 15 Dec 2026 07:23:20 GMT",
-      "source": "BBC",
-      "description": "6月のサイバー攻撃、「ほぼ確実」にロシアが関与と英首相 エネルギー部門が標的に BBC"
     },
     {
       "title": "北海道マラソン公式アプリで個人情報漏えい 委託先のイベント運営サービス「eventos」管理システムに不正アクセス - 株式会社アクト",
@@ -2564,20 +2116,6 @@
       "description": "1Passwordに不正アクセス 18年使う筆者が「乗り換えない」理由と、本当に怖い点：半径300メートルのIT ITmedia"
     },
     {
-      "title": "カクヤスの通販サイトに不正アクセス、129万アカウントの氏名や住所が流出 事前のテストでは不備を検出できず（テクノエッジ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wQXBIM3ZYY1RaNXVRaVlxcS03Y05QT3EwTUZ2Mk9GWEdWRXdFNUFEOWhsdDdvRmQ1bzAxNTR1c0IxdTBJX25qQzBSV1l3TG1DYksza1NBWFk2QjNpSVpuSEdUbTNmRmZING9jS2lZamVJaDQyekt4TXVZd29Sb0k?oc=5",
-      "date": "Tue, 15 Dec 2026 00:41:27 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "カクヤスの通販サイトに不正アクセス、129万アカウントの氏名や住所が流出 事前のテストでは不備を検出できず（テクノエッジ） Yahoo!ニュース"
-    },
-    {
-      "title": "昭和女子大学でランサムウェア被害か、個人情報漏洩の恐れ DNSや認証システムに影響 - 合同会社ロケットボーイズ",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkduWTRYZ1pvSi1xTU1qVVF5MmlNWTl4cGR4ZmZvUTAzdTktai1lQ0xQYkJuSGtNZUU2aG5HVTA1RWVtQTVSREpYc3hQajljODNUWWNLV0JsVnUxTDVLb19iS1lWT3R4eUtOcTlSZEtwdUF2eEFfakgwWjZJaUNjS1ZrcEsxMXhQYlZBR0xUZmVCMFRHR1ZKMjdWZXVJYTQ?oc=5",
-      "date": "Tue, 15 Dec 2026 00:13:12 GMT",
-      "source": "合同会社ロケットボーイズ",
-      "description": "昭和女子大学でランサムウェア被害か、個人情報漏洩の恐れ DNSや認証システムに影響 合同会社ロケットボーイズ"
-    },
-    {
       "title": "「カクヤス」通販サイトに不正アクセス、129万件分の個人情報漏えい 「7月のセキュリティテストで発見されなかった不備」突かれ - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45bEpPcGxzYTRsS0hkMkprNjZ2SDNBdzd4eVQzMGE1RkJaYUVPblhsYU1nUmwzRHVDOVFHYTRCWXlFQnMtTDh6VFhtaG5hRmhhSGJOOW1oTmlGckhIaDE0TUh1eDZVbExpeHZodldRbmZQYjY2Wjl6NWZBSWtGeGc?oc=5",
       "date": "Mon, 14 Dec 2026 23:48:18 GMT",
@@ -2597,27 +2135,6 @@
       "date": "Mon, 14 Dec 2026 21:37:42 GMT",
       "source": "ITmedia",
       "description": "ジャストシステム直販サイトに不正アクセス 最大148万件の会員情報が閲覧可能な状態に ITmedia"
-    },
-    {
-      "title": "コーセー、個人情報漏えい＝顔写真など、不正アクセス被害 - リスク対策.com",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrZlNhc1E4LU0zLWxDZ095N09PektZX3RtbHhXcEN3cWN1QWtNRlFuZEFoSWx6SUZOUWNtZWlyS01ZVDc3MXliOW9GRFlncVdvTUExNG9DWU1sZ0w5WFE?oc=5",
-      "date": "Mon, 14 Dec 2026 15:00:00 GMT",
-      "source": "リスク対策.com",
-      "description": "コーセー、個人情報漏えい＝顔写真など、不正アクセス被害 リスク対策.com"
-    },
-    {
-      "title": "楽天証券の情報流出で集団訴訟へ 来年2月中の提訴目指すと表明 資産情報漏洩は11万円、それ以外は1.1万円の賠償請求へ - TBS NEWS DIG",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81ZGNaZTZNR3k3aWhfTlRsMEp4LVNGbFRxekJCaE5OdmdoenhzeU5YelZGQVo2WnJOT2twVzg3eGdKZFpJYU5oSFAxSUI0ZDZKV3ZGQlQ4RQ?oc=5",
-      "date": "Mon, 14 Dec 2026 14:57:27 GMT",
-      "source": "TBS NEWS DIG",
-      "description": "楽天証券の情報流出で集団訴訟へ 来年2月中の提訴目指すと表明 資産情報漏洩は11万円、それ以外は1.1万円の賠償請求へ TBS NEWS DIG"
-    },
-    {
-      "title": "サイバー攻撃に備えたBCP、診療所の策定率29.4％と遅れ - 日経メディカル",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRTldQYlAwb3d2OWtiSzJMMDNvV0VyMi1zQi1zOVllem5KRWlVbnJKVUROdWVqRGVzbzRISU1rdFVsTnV3cFhMMkNFbzJ6VU5qVXpoemF4T3VxRDFOTVdXUC1GNVU5aWpRRnp6Q040ZWluMVk2a2xKV19UaW5BR1E?oc=5",
-      "date": "Mon, 14 Dec 2026 14:45:04 GMT",
-      "source": "日経メディカル",
-      "description": "サイバー攻撃に備えたBCP、診療所の策定率29.4％と遅れ 日経メディカル"
     },
     {
       "title": "北海道マラソンアプリで個人情報漏えい確認 不正アクセス - 毎日新聞",
@@ -2648,13 +2165,6 @@
       "description": "証明書コンビニ発行サービスへの不正アクセスについて（速報） 熊本大学"
     },
     {
-      "title": "【オンライン】フロンティアAIの進化で変わるランサムウェアの脅威 ～事業停止を防ぐ 新たな防御と迅速な復旧 - ビジネス+IT",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vbEZvV1Q5ZjJGclhOdWlybTdrU0hxeUYyTzFpOWtfV0ZFMzZuaVlnNENsaVlFRldMWktTNTdwQlI2UWg3TXpGQnBRUEY?oc=5",
-      "date": "Mon, 14 Dec 2026 09:50:55 GMT",
-      "source": "ビジネス+IT",
-      "description": "【オンライン】フロンティアAIの進化で変わるランサムウェアの脅威 ～事業停止を防ぐ 新たな防御と迅速な復旧 ビジネス+IT"
-    },
-    {
       "title": "「モンベル」ポータルサイトへの不正アクセスによる個人情報漏えいについて - 加美町",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTTFGTl9XcWFMQUdaZER6ZU9WQ244V0pEdzNYUjVRQ1UxRHRBTmxKRDhyWmRmM3FuRjVSMWloaFFlenRHc1drN2x3OEFnNS04bzQ0a1QwdEs1UjVKOVRDQWhJdzJuRE1VcGFiUFYxNVJzUUtoeXNIUGxHaFE5Vm1MTTFNMFlGRzVKd09HSmpVd20?oc=5",
       "date": "Mon, 14 Dec 2026 08:26:13 GMT",
@@ -2662,46 +2172,11 @@
       "description": "「モンベル」ポータルサイトへの不正アクセスによる個人情報漏えいについて 加美町"
     },
     {
-      "title": "ヨドバシカメラ 不正アクセス受け約1043万件の顧客メールアドレス流出 氏名・住所・パスワード・クレジットカード情報などの流出なし（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xOVRqaURLbXRPdjNxdEdVR3NmYmxLVTJlZVVPYnJOTnViQnpnWmxoWVJBLWF1amNFM2gzTG0zeGFaTzZJcWJTbFFSNHZ6YnFaRlYwODN2SXFLZ3N2dE5sZV9McGNvSjRySVNtU2VWbnkwQnJLb1dqWGhxN0lzRXc?oc=5",
-      "date": "Mon, 14 Dec 2026 07:17:36 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "ヨドバシカメラ 不正アクセス受け約1043万件の顧客メールアドレス流出 氏名・住所・パスワード・クレジットカード情報などの流出なし（TBS NEWS DIG Powered by JNN） Yahoo!ニュース"
-    },
-    {
-      "title": "ヨドバシカメラに不正アクセス、顧客のメールアドレス約1043万件が流出 外部連携システムが標的に（ITmedia Mobile） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wUjRna3htM0l4WjFlZ1hZT1VpUTdvQlRxQ3k1b1RtZ3AtUVFJWUtGNklvNEk3SmVHYVFISlROR2YweFVwUFlwbXF6dHV6OG5GSGhwbnh5QlpHWGE0bGxIcWlYSHdHTjV2Yjg3bzhOU1QwTHNVRXBQSG1HR19UUjA?oc=5",
-      "date": "Mon, 14 Dec 2026 07:17:26 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "ヨドバシカメラに不正アクセス、顧客のメールアドレス約1043万件が流出 外部連携システムが標的に（ITmedia Mobile） Yahoo!ニュース"
-    },
-    {
-      "title": "ヨドバシカメラに不正アクセス、顧客のメールアドレス約1043万件が流出 外部連携システムが標的に - ITmedia Mobile - ITmedia",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Nb0hHU2YwTjA0bEhQNURyRHFtTUh3UUcwcDdfMGsyYWpnR0EtakU3OEd1YXFyNVlMTV9FNHZGLXpnSWhBdGk3X0pnXzhSZ01qTnBtZTJEVm9MTXdMUWVWVHF2ZHg5eDhtQ1I1dTI1WdIBaEFVX3lxTE5TOHluVWhfRHYzaVJjRkVObVNOUUpNOVZlbXd5VFRuRXBrSkhVUlc5V0VwcndtclVRRXJmLTlFY3V1VUVJVFRKT2ZtNFpWdEhhNHNmOTJTYWNYU202ZnF3dUR0VkZZQk5y?oc=5",
-      "date": "Mon, 14 Dec 2026 07:13:00 GMT",
-      "source": "ITmedia",
-      "description": "ヨドバシカメラに不正アクセス、顧客のメールアドレス約1043万件が流出 外部連携システムが標的に - ITmedia Mobile ITmedia"
-    },
-    {
       "title": "リベロ[9245]：当社サービスへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ 2026年12月14日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DNlpyNEZCdko5M3pHVDc2M1J1QWVrVFRiZTRzQU5kdHhJemptRnpzY2p5cGx2WWRoMUZlYl9wQ1NWX2lPTmNYczJhZlVjQUI1aTNqQVlqR013cm9NdXhmNklFTWZGcTRzeGc?oc=5",
       "date": "Mon, 14 Dec 2026 07:10:00 GMT",
       "source": "日本経済新聞",
       "description": "リベロ[9245]：当社サービスへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ 2026年12月14日(適時開示) ：日経会社情報DIGITAL 日本経済新聞"
-    },
-    {
-      "title": "ヨドバシカメラ、不正アクセスでメールアドレス1043万件漏えい（Impress Watch） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyamI1bzJwbnRwUFNYQno4cF84SE5nYVFEVnphZjIwVnZhVWUxTWhMR3VjM25FbHZMbTNLN0pQdmMwOWFnX2ZRNHdmcFgxenRYZ2pfNmZkaENIUjRPbWYxT1Byd2paaVJwN0w4X1NVX1doc3laUXFZSnlDYXpJVFE?oc=5",
-      "date": "Mon, 14 Dec 2026 06:42:24 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "ヨドバシカメラ、不正アクセスでメールアドレス1043万件漏えい（Impress Watch） Yahoo!ニュース"
-    },
-    {
-      "title": "ジャストシステムに不正アクセス、最大148万件の顧客情報流出のおそれ（アスキー） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14RmltdzFzR0o3Tk9DUE5pblhtWWoxTHNQemEzVkFlZXoyeDVjT2JiVEdIS0dfTXRyUGtVdkZSSXhEOEhxN3ZMX0E0RjRGYjdWVzNrYXkyQ3JyaVRXSWFWdTBUbmhZcW1IdkxuR3JZY1RhbFRBbUdqWF92cjhaMFk?oc=5",
-      "date": "Mon, 14 Dec 2026 06:35:00 GMT",
-      "source": "Yahoo!ニュース",
-      "description": "ジャストシステムに不正アクセス、最大148万件の顧客情報流出のおそれ（アスキー） Yahoo!ニュース"
     },
     {
       "title": "委託先へのサイバー攻撃で個人情報漏えい急増 企業の管理責任は？ 専門家は「丸投げ」に警鐘 - 時事ドットコム",
@@ -2713,13 +2188,6 @@
     {
       "title": "委託先へのサイバー攻撃で個人情報漏えい急増 企業の管理責任は？ 専門家は「丸投げ」に警鐘 - 時事ドットコム",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT0FWNlRmZXlPZHUwTnNaZktLU3hLVmJRT01MYUgzTW13QTlOUzRsSU0tdks5RWlUX2JrWF9pN3BGRGtCdDJNSkd2c0I3aTlVT3lUQ0tTZldXalp0SjBZRzE3a2JSNldkYVM2QnJGYkJBVUZXS2V1TGU5Y3NrSTE4Yks2Q0VVbFpSbVNDV3R2OWlnMDhZdTg4bF9EVUpPbUNqNzd3SUxxZWtXQQ?oc=5",
-      "date": "Mon, 14 Dec 2026 05:59:35 GMT",
-      "source": "時事ドットコム",
-      "description": "委託先へのサイバー攻撃で個人情報漏えい急増 企業の管理責任は？ 専門家は「丸投げ」に警鐘 時事ドットコム"
-    },
-    {
-      "title": "委託先へのサイバー攻撃で個人情報漏えい急増 企業の管理責任は？ 専門家は「丸投げ」に警鐘 - 時事ドットコム",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNazZRRUMwd255dzBYNkd2N1JMVTktRDBWRFg2SEhlaWk0dXFJdVBKYS0xczZENmVEWllaQ3MtR0FCWGhTXzBPVzFtbDBkOWFaY3NfcU40eEliMzVGdUczOS1BQ2dBVnJMd29tNElZZ0JjYXV2WnhCSGs4VEFQTnpnU21UbS1McVFiTUNCWEoxRXVfZ29yTndRdFY0clVUTXNZcWJNZVJTUGU3QQ?oc=5",
       "date": "Mon, 14 Dec 2026 05:59:35 GMT",
       "source": "時事ドットコム",
       "description": "委託先へのサイバー攻撃で個人情報漏えい急増 企業の管理責任は？ 専門家は「丸投げ」に警鐘 時事ドットコム"
@@ -2739,6 +2207,13 @@
       "description": "「個人情報漏えいはプライバシー問題を超えて日本の治安の問題に」楽天証券情報漏えい問題で集団訴訟へ 準備サイト立ち上げの弁護士が表明（TBS NEWS DIG Powered by JNN） Yahoo!ニュース"
     },
     {
+      "title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか 法人向けAIクラウド「PFCP」停止 - ITmedia",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTbGNsdGdQMkE5RlBrX0NzZVRaTF9JOXJwMjVGWU9kN1Y4cFBoaHpKSGhtaXdtdF9yc2Jfd20yZjhNRHVjeXMxZFdiM1g2cXNPOEFTX2hsTnRIYVJNT0tYbzR0ZG90czJlVV9mag?oc=5",
+      "date": "Mon, 14 Dec 2026 04:14:43 GMT",
+      "source": "ITmedia",
+      "description": "PFNに不正アクセス、ソースコードや顧客情報漏えいか 法人向けAIクラウド「PFCP」停止 ITmedia"
+    },
+    {
       "title": "お知らせ：JPCERT/CC Eyes「AIエージェントを用いた.NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」",
       "link": "https://blogs.jpcert.or.jp/ja/2026/12/ai_using_nemesiis.html",
       "date": "2026-12-14T13:09+09:00",
@@ -2746,25 +2221,11 @@
       "description": ""
     },
     {
-      "title": "カインズ、会員情報流出の可能性 不正アクセスで約38万件 - 日本経済新聞",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQdDlpV1N4Yk1WRjJQMUtkQjRRcFZ6XzVvd2RJOW5GYlhDcTU4SEVsdFVmX19ka0djblp5b3VCNUNTTjNESlpQbEFtZkRJUDI4MndrdXB3OHJDUkc1WXlpWmJwcDFQLW00WlVxNQ?oc=5",
-      "date": "Mon, 14 Dec 2026 01:36:58 GMT",
-      "source": "日本経済新聞",
-      "description": "カインズ、会員情報流出の可能性 不正アクセスで約38万件 日本経済新聞"
-    },
-    {
-      "title": "求人マッチング「Wantedly」不正アクセスで全サービス停止 名刺管理や採用管理も - ITmedia",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kWGwyNkZ2RmhuNHU5QUlZb3JKclJvNjhZalZVRXRsZEU3T29NSjVZdFpMTDBpTXotcklONlRObDdoOUtSSW1lMWxtejY3NEpFcE1FUEN0TmdNY2l3LU1rZE0tSk5sSEZKSFE?oc=5",
-      "date": "Sun, 13 Dec 2026 22:24:54 GMT",
-      "source": "ITmedia",
-      "description": "求人マッチング「Wantedly」不正アクセスで全サービス停止 名刺管理や採用管理も ITmedia"
-    },
-    {
-      "title": "VPN脆弱性を放置しない！ ランサムウェアを防ぐ緊急対策と優先順位 - NTTドコモビジネス",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT291cm1GY3VEVi15RHVITG9lWDdMNGVvSHdOZXB5aVRGQ3FFRTI3S0hLUjN5emFCeENLX3o0Ny1GMHpaSXRCelBHWDdkLWtwaW9mejNwNVQzbUthQjBrVmVwUHdERkpSS3p6UWt1dHVOWUhMUzE3YmdVczNmZk1la1pR?oc=5",
-      "date": "Sun, 13 Dec 2026 15:00:00 GMT",
-      "source": "NTTドコモビジネス",
-      "description": "VPN脆弱性を放置しない！ ランサムウェアを防ぐ緊急対策と優先順位 NTTドコモビジネス"
+      "title": "「モンベル・ウェブサイト」に不正アクセス、のべ約439万件の個人情報漏えい - ScanNetSecurity",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BLXV3Si1hS1RiSFY5SzlYUGJSSk95NnhzMnliM3ZOLWNKTm05aU1IdmRQOEF6cWg4aERMWjZjZVVQLTRqUDhxTno2V1habFExcUl0RU4zWVpwSVRjOFc0YUdOcEJWcHdw?oc=5",
+      "date": "Sun, 13 Dec 2026 23:05:13 GMT",
+      "source": "ScanNetSecurity",
+      "description": "「モンベル・ウェブサイト」に不正アクセス、のべ約439万件の個人情報漏えい ScanNetSecurity"
     },
     {
       "title": "「チャリロト」アプリサービスへの不正アクセスに伴う個人情報漏えいに関するお知らせについて - 川口オートレース",
@@ -2795,6 +2256,13 @@
       "description": ""
     },
     {
+      "title": "楽天証券、個人情報156万件漏えい 外部委託先に不正アクセス - ニッキンONLINE",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IelBhVmFoV3lrVFFQb1k5UFlfaU5uM2MzaUVVWGNMMWU2VWEwR3NPNVhvZlhfUGllcUpFZ21oc18zZHJ5b09iQ01FaFNIbHFjQXUtbXln?oc=5",
+      "date": "Fri, 11 Dec 2026 00:36:00 GMT",
+      "source": "ニッキンONLINE",
+      "description": "楽天証券、個人情報156万件漏えい 外部委託先に不正アクセス ニッキンONLINE"
+    },
+    {
       "title": "お知らせ：2027年度「リース（機材）契約の業者選定」に関する入札のご案内",
       "link": "https://www.jpcert.or.jp/solicitation/",
       "date": "2026-12-11T09:32+09:00",
@@ -2814,6 +2282,13 @@
       "date": "Thu, 10 Dec 2026 22:26:27 GMT",
       "source": "ITmedia",
       "description": "全銀協、12万人分の個人情報漏えいの恐れ 一部借り入れ情報も 「タイムズカー」漏えいの申告者にも影響か ITmedia"
+    },
+    {
+      "title": "全銀協、不正アクセスで個人情報漏えいの恐れ 12万人規模 借り入れ情報8000人分も - ニッキンONLINE",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yTk5ScXkzN0lFdkZpeHByOGtRdU5KZkNGbFQxSkY5b25PbDMtbjR0VVVPVl9nVFQ5blRVWEZzekgzUG9BQkJwX180ZGRBZnJWTzZfLTFR?oc=5",
+      "date": "Thu, 10 Dec 2026 15:07:00 GMT",
+      "source": "ニッキンONLINE",
+      "description": "全銀協、不正アクセスで個人情報漏えいの恐れ 12万人規模 借り入れ情報8000人分も ニッキンONLINE"
     },
     {
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -2851,18 +2326,18 @@
       "description": "個人情報漏えい6億件 被害は“異次元“、AIによる攻撃は“初級編” Impress Watch"
     },
     {
-      "title": "モンベルに不正アクセス、個人情報が漏えい 対象は延べ約439万件 - Impress Watch",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pOEVnRVoyQ0V0LWpqS0FOYnBoY1d6eXFWdi13RG5fNzVDUGpzSFE3cFZ4bjdobEItZ0RpNmlNQTg3aVJEOFRiblVTSTR3SElRT29lTGh2U3lSQ3hpX08tdzY1WUI?oc=5",
-      "date": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "source": "Impress Watch",
-      "description": "モンベルに不正アクセス、個人情報が漏えい 対象は延べ約439万件 Impress Watch"
-    },
-    {
       "title": "個人情報漏えい6億件 被害は“異次元“、AIによる攻撃は“初級編”（Impress Watch） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UbTBfYXlZZW9BMEV4N19rcmg5alpRT3VRODNwRXhySThWMG5zRDBhMDNrV3VTcnBwT0REcl9neDBhaExvRFE0ZHI1QU5lNTRDaXZzYUhLOGZESmZUR1dFR0dYOUpEMGVZeEFPX2kwV3JuWld5Q19TSkt5eUkyZ0E?oc=5",
       "date": "Wed, 09 Dec 2026 08:00:00 GMT",
       "source": "Yahoo!ニュース",
       "description": "個人情報漏えい6億件 被害は“異次元“、AIによる攻撃は“初級編”（Impress Watch） Yahoo!ニュース"
+    },
+    {
+      "title": "モンベルに不正アクセス、個人情報が漏えい 対象は延べ約439万件 - Impress Watch",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pOEVnRVoyQ0V0LWpqS0FOYnBoY1d6eXFWdi13RG5fNzVDUGpzSFE3cFZ4bjdobEItZ0RpNmlNQTg3aVJEOFRiblVTSTR3SElRT29lTGh2U3lSQ3hpX08tdzY1WUI?oc=5",
+      "date": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "source": "Impress Watch",
+      "description": "モンベルに不正アクセス、個人情報が漏えい 対象は延べ約439万件 Impress Watch"
     },
     {
       "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起 (公開)",
@@ -2970,25 +2445,11 @@
       "description": "【独自】検察、個人情報漏えい事例が急増 「要配慮情報」25年度61件（共同通信） Yahoo!ニュース"
     },
     {
-      "title": "NHK文化センターで個人情報漏えい 121万人分か - NHKニュース",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5UmZPRTAwNkVtRC1HZnhlQURkSTIxU2QyRG5FOHkxY1BIUG84UjBLV3pmZVpleGMyV195aTMzOUJjcU9CQWFyT2dsdElrUTNDN3JMaEg5U2paNFNqOEU0?oc=5",
-      "date": "Sun, 29 Nov 2026 08:00:00 GMT",
-      "source": "NHKニュース",
-      "description": "NHK文化センターで個人情報漏えい 121万人分か NHKニュース"
-    },
-    {
       "title": "委託事業者における個人情報漏えいについて - 大阪大学",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84TE0xU3psS09xT0VmTDI3Q1d3MEVsR2w4d3FTSEhkWUFZTlM5ajUtRm9NUFRkS080VUxLTUVzZ3d2b1lSWlVxZVZGeHdSS1NyTU1zQkEzNFJOclk1QldFSUgxT1o?oc=5",
       "date": "Thu, 26 Nov 2026 08:00:00 GMT",
       "source": "大阪大学",
       "description": "委託事業者における個人情報漏えいについて 大阪大学"
-    },
-    {
-      "title": "アディーレ法律事務所 不正アクセスで個人情報漏えい - NHKニュース",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1panpvRW8wcW83Smw4T0FyOFJjaFVySmtwNGNzUkxBUFZ6bUtHVmtOdlpBOTlqYjV4dVlyWDRyTHZzaXFaVkpuR3BmX1M4UTVMeUhIZ09HdndwOHdjWklj?oc=5",
-      "date": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "source": "NHKニュース",
-      "description": "アディーレ法律事務所 不正アクセスで個人情報漏えい NHKニュース"
     },
     {
       "title": "＜追記＞【お詫び】当社システムへの不正アクセスによる個人情報漏えいのおそれについて - 株式会社ヤマップ / YAMAP",
@@ -3054,6 +2515,13 @@
       "description": ""
     },
     {
+      "title": "委託事業者における個人情報漏えいについて - 大阪大学",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yX29uY2R4V2FsaXJqM2VBdGlVSlFDMFNLQVoyb2g0MmRQYkZfZ2EwTG1hMDA1RENHTmUzbkF1WTFiRnAxdjRwd2otLTlVMVVvMlBsM3dkWUMwOVZGbHI1M2ZCdkk?oc=5",
+      "date": "Wed, 21 Oct 2026 07:00:00 GMT",
+      "source": "大阪大学",
+      "description": "委託事業者における個人情報漏えいについて 大阪大学"
+    },
+    {
       "title": "【事前準備のお願い】PHPのセキュリティリリース公開予定について",
       "link": "https://www.ipa.go.jp/security/security-alert/2026/pre-alert20261021.html",
       "date": "2026-10-21T00:00:00+09:00",
@@ -3066,13 +2534,6 @@
       "date": "2026-10-21T00:00:00+09:00",
       "source": "IPA",
       "description": ""
-    },
-    {
-      "title": "委託事業者における個人情報漏えいについて - 大阪大学",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yX29uY2R4V2FsaXJqM2VBdGlVSlFDMFNLQVoyb2g0MmRQYkZfZ2EwTG1hMDA1RENHTmUzbkF1WTFiRnAxdjRwd2otLTlVMVVvMlBsM3dkWUMwOVZGbHI1M2ZCdkk?oc=5",
-      "date": "Tue, 20 Oct 2026 07:00:00 GMT",
-      "source": "大阪大学",
-      "description": "委託事業者における個人情報漏えいについて 大阪大学"
     },
     {
       "title": "Microsoft 製品の脆弱性対策について(2026年10月)",
